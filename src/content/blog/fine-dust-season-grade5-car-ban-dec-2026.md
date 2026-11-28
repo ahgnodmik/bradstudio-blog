@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'runda choo'
   creditUrl: 'https://unsplash.com/@rundachoo'
 
-status: draft
+status: published
 
 category: living
 tags:
