@@ -1,0 +1,86 @@
+제목: 오픈AI 애플 소송 앞으로 볼 일정·쟁점 체크리스트 14개: 반소 이후 가처분·공급업체·시리 연동까지
+
+오픈AI 애플 소송이 반소로 커졌는데, 다음 소식이 나올 때 무엇부터 확인해야 할지 체크리스트 14개로 묶었습니다.
+
+※ 11월 28일 기준입니다. 소송 내용은 모두 당사자 주장이며 법원 판단이 아닙니다.
+※ 투자·매매 판단 기준이 아닙니다. 뉴스를 읽는 일반 요령입니다.
+
+■ 지금까지 확정된 사실 5가지
+- 7월 10일: 애플이 오픈AI·io 프로덕츠·탕 탄·창 리우를 상대로 영업비밀 소송 제기(테크크런치·액시오스)
+- 법원: 캘리포니아 북부 연방지방법원(새너제이), 다빌라 판사 담당(블룸버그로·9to5맥)
+- 10월 14일: 가처분 심리, 오픈AI가 해당 정보 사용 중단 약속(블룸버그로·9to5맥)
+- 11월 27일: 오픈AI 측 반소 12건 제출(CNN·CBS·테크크런치)
+- 같은 날: 애플이 "관심 돌리기"라며 반박(유나이트AI·말레이메일)
+
+■ 체크 1부: 법원 일정 (5개)
+□ 1. 애플이 반소에 답변서를 냈나요?
+반소를 받은 원고는 답변하거나 기각을 요청할 수 있습니다. 제출 기한은 보도로 확인하지 못했습니다(확인 필요).
+
+□ 2. 정식 가처분 명령이 나왔나요?
+10월에는 판사가 인용 가능성을 높게 봤고, 오픈AI가 사용 중단을 약속했습니다. 정식 명령 여부는 확인 필요입니다. 가처분을 피하는 합의가 이뤄졌다는 법률 전문지 보도도 있습니다(데일리저널, 확인 필요).
+
+□ 3. 다음 심리 날짜가 잡혔나요?
+반소 이후 심리 일정은 아직 보도되지 않았습니다. 미확정입니다.
+
+□ 4. 본안 재판 날짜가 확정됐나요?
+2027년 7월로 잡혔다는 일부 보도가 있습니다. 2곳 이상에서 확인되지 않아 확인 필요로 둡니다.
+
+□ 5. 배심원 재판으로 가나요?
+양측이 배심원 재판을 요청했다는 보도는 확인 필요입니다.
+
+■ 체크 2부: 쟁점 (5개)
+□ 6. 다투는 영업비밀이 무엇인지 특정됐나요?
+양측 모두 어떤 설계·부품 정보인지 공개 보도로는 드러나지 않았습니다. 미확정입니다. 구체 목록이 나오면 사건 무게가 달라질 수 있습니다.
+
+□ 7. 애플로 복귀한 직원 문제에 새 사실이 나왔나요?
+오픈AI는 이 직원이 6개월 근무 뒤 6월 애플로 돌아가며 시제품 문서 수십 건을 개인 휴대전화로 보냈다고 주장합니다(CNN·말레이메일). 이름은 공개되지 않았습니다. 애플은 뒷받침할 증거를 찾지 못했다고 했습니다.
+
+□ 8. 공급업체 이름이 공개됐나요?
+오픈AI는 애플이 공통 공급업체를 압박했다고 주장합니다(CNN·테크크런치). 반소장은 업체 이름을 밝히지 않았습니다. 업체가 직접 입장을 내는지 보세요.
+
+□ 9. 퇴직자 채용 제한 조항에 대한 판단이 나왔나요?
+애플 퇴직자의 1년간 옛 동료 영입 금지 조항이 다툼 대상입니다(테크크런치·말레이메일). 캘리포니아 주법 근거 보도는 확인 필요입니다.
+
+□ 10. 증거개시에서 새 자료가 공개됐나요?
+10월에 직원 14명 기기 포렌식 이미지 확보가 합의됐습니다(블룸버그로·9to5맥). 이 자료가 법정 서류에 인용되는지 보세요.
+
+■ 체크 3부: 사업 영향 (4개)
+□ 11. 시리 속 ChatGPT 연동에 변화가 있나요?
+애플은 2024년 12월 ChatGPT를 시리·애플 인텔리전스에 넣었습니다. 이번 소송이 연동에 영향을 준다는 발표는 없습니다. 미확정입니다.
+
+□ 12. 연동 계약을 둔 별도 분쟁이 커지나요?
+5월에는 오픈AI가 연동 계약 관련 법적 조치를 검토한다는 보도가 있었습니다(맥루머스·더스타). 9월 서류에는 성과가 기대에 못 미친다는 내용이 있었습니다(맥루머스·9to5맥).
+
+□ 13. 오픈AI 첫 기기 일정이 바뀌었나요?
+오픈AI는 2027년 2월 말 이전에는 기기를 배송하지 않는다고 밝혔습니다(맥루머스·디지트). 실제 출시일은 미확정입니다.
+
+□ 14. 합의 소식이 나왔나요?
+미국 기업 소송은 재판 전 합의로 끝나는 일이 흔합니다. 합의 보도가 나오면 양측 공식 발표가 있는지 함께 보세요.
+
+■ 기사 읽을 때 3초 점검
+- '주장'인가, '법원 판단'인가
+- 원천 보도가 어디인가(여러 매체가 한 보도를 옮긴 것일 수 있음)
+- 날짜가 현지시간인가, 한국시간인가
+
+■ 이번 주 할 일
+코트리스너(courtlistener.com)에서 사건을 찾아 즐겨찾기에 넣고, 사이트의 도켓 알림 기능도 켜 두세요. 매주 한 번 서류 목록의 최신 날짜만 확인해도 충분합니다. 위 14개 중 답이 바뀐 항목만 표시하면 다음 소식의 의미를 빨리 잡을 수 있습니다.
+
+이 글은 11월 28일 기준으로 7월 소송·10월 심리·11월 반소·협력 관계 보도를 2곳 이상 대조해 정리했습니다. 법원 서류 원문은 직접 확인하지 못했습니다. 한 곳에서만 확인된 일정은 확인 필요로 표시했습니다.
+
+■ 출처·참고
+- TechCrunch(7월 소송): https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/
+- Axios: https://www.axios.com/2026/07/10/apple-sues-openai-trade-secret-theft
+- Bloomberg Law: https://news.bloomberglaw.com/litigation/apple-openai-head-to-court-in-high-stakes-ai-trade-secret-fight
+- 9to5Mac(10월 심리): https://9to5mac.com/2026/10/14/openai-agrees-not-to-use-alleged-apple-trade-secrets-amid-ongoing-lawsuit/
+- Daily Journal: https://dailyjournal.com/article/395378-openai-apple-reach-deal-to-avert-injunction-in-trade-secrets-case
+- CNN: https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit
+- CBS News: https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/
+- TechCrunch(반소): https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- Unite.AI: https://www.unite.ai/openai-countersues-apple-over-alleged-hardware-trade-secret-theft/
+- Malay Mail: https://www.malaymail.com/news/money/2026/11/28/openai-hits-back-at-apple-with-trade-secrets-countersuit/245050
+- MacRumors(5월): https://macrumors.com/2026/05/14/openai-considering-legal-action-against-apple/
+- The Star: https://www.thestar.com.my/tech/tech-news/2026/05/15/openai-considers-legal-action-against-apple-in-strained-relationship
+- MacRumors(9월): https://www.macrumors.com/2026/09/24/openai-siri-chatgpt-underperforming/
+- 9to5Mac(9월): https://9to5mac.com/2026/09/23/openai-says-apple-intelligence-users-showed-little-interest-in-chatgpt-integration/
+- MacRumors(기기 일정): https://www.macrumors.com/2026/02/10/openais-jony-ive-designed-device-delayed-to-2027/
+- Digit: https://www.digit.in/news/general/openais-ai-hardware-device-launch-reportedly-delayed-to-2027-heres-why.html

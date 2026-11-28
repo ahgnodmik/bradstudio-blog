@@ -1,0 +1,90 @@
+제목: 오픈AI 애플 반소 12건 제기, 7월 애플 영업비밀 소송에 맞선 오픈AI 주장과 애플 반박 정리(11월 27일)
+
+오픈AI 애플 반소 소식이 쏟아지는데, 누가 먼저 소송을 걸었고 무엇을 다투는지 한눈에 정리했습니다.
+
+※ 11월 28일 기준입니다. 아래 내용은 모두 소송 당사자의 주장입니다. 법원은 어느 쪽 주장도 사실로 판단하지 않았습니다.
+
+■ 오픈AI 애플 반소, 핵심 4줄
+- 11월 27일(현지시간) 오픈AI 측이 미국 캘리포니아 북부 연방지방법원(새너제이)에 애플을 상대로 반소를 냈습니다(CNN·CBS·테크크런치).
+- 반소를 낸 쪽은 오픈AI, 하드웨어 자회사 io 프로덕츠, 애플 출신 탕 탄·창 리우 4곳입니다.
+- 청구는 모두 12건입니다. 반소장 분량은 81쪽으로 보도됐습니다(CNN·유나이트AI).
+- 애플은 같은 날 "관심을 돌리려는 시도"라며 반박했습니다(유나이트AI·말레이메일).
+
+■ 먼저 소송을 건 쪽은 애플(7월 10일)
+순서를 먼저 짚어야 합니다. 첫 소송은 애플이 냈습니다.
+애플은 7월 10일 같은 법원에 오픈AI, io 프로덕츠, 탕 탄, 창 리우를 피고로 소장을 접수했습니다(테크크런치·액시오스·코트하우스뉴스).
+근거 법률은 미국 연방 영업비밀보호법(DTSA)과 계약 위반입니다.
+
+애플 소장에 담긴 주장은 이렇습니다.
+- 창 리우가 퇴사 뒤 반납하지 않은 회사 기기로 하드웨어 기밀 파일에 접근했다는 주장입니다(테크크런치·액시오스).
+- 탕 탄이 오픈AI 면접을 보던 애플 직원들에게 부품 실물을 가져오라고 권했다는 주장입니다(톰스하드웨어·포천).
+- 애플 출신 400명 이상이 오픈AI에서 일한다고 적었습니다. 개인 피고는 2명뿐입니다(테크크런치·포천).
+
+애플은 영업비밀 사용 금지, 자료 반환, 손해배상을 요구했습니다. 청구 금액은 확인하지 못했습니다(확인 필요).
+
+■ 10월 심리에서 무슨 일이 있었나
+사건 담당은 에드워드 다빌라 판사입니다. 그는 10월 14일 심리에서 애플의 가처분 요청을 받아들일 가능성이 "매우 높다"고 말했습니다(블룸버그로·9to5맥).
+오픈AI는 이 자리에서 애플이 영업비밀이라 주장하는 정보를 소송 중 쓰지 않겠다고 약속했습니다. 직원 14명 기기의 포렌식 이미지 확보에도 동의했습니다. 법원이 이 약속을 집행할 수 있습니다(블룸버그로·9to5맥).
+판사는 애플이 요구한 전면 포렌식 검사는 과하다는 취지로 말했습니다(블룸버그로).
+
+■ 반소 12건, 오픈AI가 내세운 주장 3가지
+청구 12건은 오픈AI·io 4건, 창 리우 5건, 탕 탄 3건으로 나뉩니다(CNN·유나이트AI).
+
+1) 애플로 돌아간 직원의 문서 전송 주장
+오픈AI는 애플 출신 직원 1명이 오픈AI에서 6개월 일한 뒤 6월 애플로 복귀했다고 적었습니다.
+이 직원이 시제품 관련 오픈AI 문서 수십 건을 개인 휴대전화로 보냈다는 주장입니다(CNN·말레이메일·다카트리뷴).
+7월에는 애플 요청으로 애플 고위 직원들 앞에서 오픈AI 계획을 발표했다고도 주장했습니다. 직원 이름은 공개되지 않았습니다.
+
+2) 공급업체 압박 주장
+오픈AI는 애플이 두 회사와 함께 거래하는 공급업체를 압박하고 위협했다고 주장합니다(CNN·테크크런치).
+일부 업체가 애플 눈을 피하려고 오픈AI와의 회의 일정이나 장소를 바꿨다는 내용입니다. 업체 이름은 나오지 않았습니다.
+야간 근무 전환, 작업 취소 같은 세부 사례도 보도됐지만 확인 필요로 둡니다.
+
+3) 퇴직자 채용 제한 조항 문제 제기
+애플 퇴직자가 1년간 옛 동료를 데려가지 못하게 한 조항을 문제 삼았습니다(테크크런치·말레이메일).
+탕 탄은 계약이 공개 정보나 일반 역량까지 묶을 수 없다는 확인을 법원에 구했습니다(유나이트AI).
+캘리포니아 경쟁제한 금지 조항을 근거로 댔다는 보도는 확인 필요입니다.
+
+■ 애플 반박: "소송 본질에서 눈 돌리기"
+애플 대변인은 반소를 애플 소송의 본질에서 관심을 돌리려는 뻔한 시도라고 불렀습니다(유나이트AI·말레이메일).
+애플은 이 사건이 우연히 자료를 가진 문제가 아니라 의도적인 기밀 유출 문제라는 입장입니다.
+오픈AI의 절도 주장을 뒷받침할 증거를 찾지 못했다고도 했습니다(CNN·말레이메일).
+오픈AI가 반소와 별도로 공식 성명을 냈는지는 확인 필요입니다.
+
+■ 배경: ChatGPT 시리 협력에서 하드웨어 경쟁으로
+두 회사는 협력사로 출발했습니다. 애플은 2024년 12월 시리와 애플 인텔리전스에 ChatGPT를 연동했습니다.
+올해 5월에는 오픈AI가 연동 계약을 두고 법적 조치를 검토한다는 보도가 나왔습니다(맥루머스·더스타).
+9월에는 오픈AI가 다른 소송 서류에 시리 속 ChatGPT 성과가 기대에 못 미친다고 적었습니다(맥루머스·9to5맥).
+갈등의 다른 축은 기기입니다. 오픈AI는 2025년 io를 인수했습니다. 인수 금액은 매체마다 달라 확인 필요입니다.
+오픈AI는 첫 기기를 2027년 2월 말 이전에는 배송하지 않는다고 법원 서류에서 밝혔습니다(맥루머스·디지트).
+
+■ 아직 정해지지 않은 것
+- 본안 재판 날짜: 미확정. 2027년 7월로 잡혔다는 일부 보도가 있습니다(확인 필요).
+- 정식 가처분 명령이 나왔는지: 확인 필요.
+- 다투는 영업비밀의 구체 내용: 미확정.
+- 시리 ChatGPT 연동에 미칠 영향: 두 회사 모두 밝히지 않아 미확정.
+
+■ 오늘 할 일
+이 소송을 직접 따라가려면 미국 법원 기록 공개 사이트 코트리스너(courtlistener.com)에서 'Apple v. OpenAI' 또는 'Apple v. Liu'(보도상 사건명, 확인 필요)를 검색해 북마크해 두세요. 새 서류가 올라오면 날짜와 문서 제목부터 보면 됩니다. 국내 기사를 읽을 때는 '주장'인지 '법원 판단'인지 먼저 구분하세요.
+
+이 글은 11월 28일 기준으로 반소 보도(CNN·CBS·테크크런치·유나이트AI·말레이메일·다카트리뷴), 7월 소송 보도, 10월 심리 보도를 대조해 정리했습니다. 소장·반소장 원문은 직접 보지 못했습니다. 한 곳에서만 확인된 내용은 확인 필요로 표시했습니다.
+
+■ 출처·참고
+- CNN: https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit
+- CBS News: https://www.cbsnews.com/news/openai-countersues-apple-trade-secrets-lawsuit/
+- TechCrunch(반소): https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- Unite.AI: https://www.unite.ai/openai-countersues-apple-over-alleged-hardware-trade-secret-theft/
+- Malay Mail: https://www.malaymail.com/news/money/2026/11/28/openai-hits-back-at-apple-with-trade-secrets-countersuit/245050
+- Dhaka Tribune: https://www.dhakatribune.com/world/north-america/426008/openai-countersues-apple-in-row-over-trade
+- TechCrunch(7월 소송): https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/
+- Axios: https://www.axios.com/2026/07/10/apple-sues-openai-trade-secret-theft
+- Courthouse News: https://courthousenews.com/apple-sues-openai-over-trade-secret-theft/
+- Fortune: https://fortune.com/2026/07/13/apple-lawsuit-against-openai-stolen-trade-secrets-wildest-claims/
+- Tom's Hardware: https://www.tomshardware.com/tech-industry/big-tech/apple-sues-openai-over-alleged-theft-of-trade-secrets-claims-company-mentored-incoming-employees-on-bringing-confidential-information
+- Bloomberg Law: https://news.bloomberglaw.com/litigation/apple-openai-head-to-court-in-high-stakes-ai-trade-secret-fight
+- 9to5Mac: https://9to5mac.com/2026/10/14/openai-agrees-not-to-use-alleged-apple-trade-secrets-amid-ongoing-lawsuit/
+- MacRumors(5월): https://macrumors.com/2026/05/14/openai-considering-legal-action-against-apple/
+- The Star: https://www.thestar.com.my/tech/tech-news/2026/05/15/openai-considers-legal-action-against-apple-in-strained-relationship
+- MacRumors(9월): https://www.macrumors.com/2026/09/24/openai-siri-chatgpt-underperforming/
+- MacRumors(기기 일정): https://www.macrumors.com/2026/02/10/openais-jony-ive-designed-device-delayed-to-2027/
+- Digit: https://www.digit.in/news/general/openais-ai-hardware-device-launch-reportedly-delayed-to-2027-heres-why.html
