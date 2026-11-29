@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Suhyeon Choi'
   creditUrl: 'https://unsplash.com/@by_syeoni'
 
-status: draft
+status: published
 
 category: living
 tags:

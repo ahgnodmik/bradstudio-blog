@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Linda Pomerantz Zhang"
   creditUrl: "https://unsplash.com/@lindapz"
 
-status: draft
+status: published
 
 category: world
 tags:

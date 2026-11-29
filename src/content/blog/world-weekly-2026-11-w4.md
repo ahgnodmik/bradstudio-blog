@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'John Cardamone'
   creditUrl: 'https://unsplash.com/@john_cardamone'
 
-status: draft
+status: published
 
 category: world
 tags:

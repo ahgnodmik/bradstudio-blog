@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/11/28/metmos-steel-sphere-looks-like-a-tiny-death-star-until-you-pull-it-apart/'
 
-status: draft
+status: published
 
 category: world
 tags:
