@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Core77'
   creditUrl: 'https://www.core77.com/posts/146013/Curtains-Made-Out-of-Aluminum-or-Wood'
 
-status: draft
+status: published
 
 category: world
 tags:

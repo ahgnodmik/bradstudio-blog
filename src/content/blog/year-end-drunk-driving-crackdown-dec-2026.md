@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Gabe Pierce'
   creditUrl: 'https://unsplash.com/@gaberce'
 
-status: draft
+status: published
 
 category: living
 tags:

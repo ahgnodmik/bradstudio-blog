@@ -9,7 +9,7 @@ thumbnail:
   creditName: "chen zy"
   creditUrl: "https://unsplash.com/@czy48"
 
-status: draft
+status: published
 
 category: world
 tags:
