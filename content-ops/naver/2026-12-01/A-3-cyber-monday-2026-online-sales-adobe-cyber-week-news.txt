@@ -12,7 +12,7 @@
 
 ■ 어도비 전망 151억달러 대비, 무엇이 바뀌었나
 전망을 올린 배경은 앞선 날들의 실적입니다.
-추수감사절과 블랙프라이데이가 모두 9월 전망을 넘었습니다. 추수감사절은 71억달러, 블랙프라이데이는 131억달러였습니다(로이터 인용 보도·체인스토어에이지).
+추수감사절과 블랙프라이데이가 모두 9월 전망을 넘었습니다. 추수감사절은 71억달러, 블랙프라이데이는 131억달러였습니다(NTD·체인스토어에이지·워싱턴포스트).
 이 두 날의 상세 내용은 전날 정리한 블랙프라이데이 결과 글에서 다뤘습니다. 이 글은 사이버먼데이와 사이버위크 숫자만 봅니다.
 
 | 항목 | 9월 전망 | 11/30 상향 전망 | 실제 |
@@ -68,6 +68,7 @@ AI 쇼핑 트래픽은 챗봇이나 AI 브라우저가 보여준 링크를 눌�
 - 라디오코리아: https://www.radiokorea.com/news/article.php?uid=511032
 - 라디오서울: https://www.radioseoul1650.com/archives/164140
 - 체인스토어에이지: https://chainstoreage.com/black-friday-breaks-records-and-forecasts-online-spend
+- NTD: https://www.ntd.com/thanksgiving-online-spending-hits-record-7-1-billion-as-shoppers-hunt-for-deals-adobe_1187827.html
 - 어도비(2026 시즌 전망): https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record
 - PPC랜드: https://ppc.land/adobe-puts-us-online-holiday-spend-at-275-1-billion-up-6-7/
 - 어도비(2025 사이버먼데이 결과): https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record
