@@ -29,17 +29,17 @@
 
 <h3>The hardware</h3>
 
-<p>According to the SIPLAB project page, the device uses a custom flexible circuit board housed in a biocompatible, 3D-printed dental brace that fits around a back molar. The brace holds a voice-pickup sensor against the tooth. A small embedded microcontroller collects the signal and sends it out over Bluetooth. Tom's Hardware described the result as a 3D-printed molar clip. The lab has also published hardware files publicly on GitHub.</p>
+<p>According to the SIPLAB project page, the device uses a custom flexible circuit board housed in a biocompatible, 3D-printed dental brace that fits around a back molar. The brace holds a voice-pickup sensor against the tooth. A small embedded microcontroller collects the signal and sends it out over Bluetooth. Tom's Hardware described the result as a 3D-printed molar clip.</p>
 
 <h3>From mouth movement to command</h3>
 
-<ol>
+<ul>
 <li>You mouth a command, such as asking for the weather, without voicing it.</li>
 <li>The movement of your tongue, jaw and mouth produces very small vibrations that travel through the tooth.</li>
 <li>The sensor on the molar picks up those vibrations.</li>
 <li>The device sends the raw signal over Bluetooth to a phone or computer.</li>
 <li>On that device, an adapted version of Whisper interprets the signal and matches it to the closest command on its list.</li>
-</ol>
+</ul>
 
 <p>The heavy processing happens on the paired device, not in the mouth. That keeps the intraoral part small.</p>
 
@@ -47,11 +47,11 @@
 
 <p>In the team's study, 15 participants used the system with a set of 50 predefined English commands. ETH Zurich and New Atlas report that it recognised around 90% of them. Tom's Hardware gives the more precise figure of 91.54%, and says that result applies when the system has been calibrated to the individual and the user is silent and stationary. The paper's abstract, as indexed online, describes recognition accuracy of up to 91.5%.</p>
 
-<p>Each user needed only a brief calibration, according to Electronics For You. Accuracy while walking or moving around was not reported with a confirmed figure in the coverage reviewed here. Treat performance in everyday motion as unconfirmed.</p>
+<p>Coverage describes the per-user calibration as brief. Accuracy while walking or moving around was not reported with a confirmed figure in the coverage reviewed here. Treat performance in everyday motion as unconfirmed.</p>
 
 <h3>What "50 commands" means in practice</h3>
 
-<p>The system does not transcribe free speech. It picks the best match from a fixed list. That is a big difference. Matching one of 50 known phrases is a far easier task than understanding any sentence a person might mouth. The researchers have pointed to longer and more open-ended speech as future work.</p>
+<p>The system does not transcribe free speech. It picks the best match from a fixed list. That is a big difference. Matching one of 50 known phrases is a far easier task than understanding any sentence a person might mouth. Whether later versions will handle open-ended speech has not been announced.</p>
 
 <h2>InvisiSpeech compared with other silent speech approaches</h2>
 
@@ -103,5 +103,4 @@
 <li><a href="https://www.inelectronics.co.uk/eth-zurich-develops-intraoral-sensor-for-silent-speech/" target="_blank" rel="noopener">inElectronics — ETH Zurich develops intraoral sensor for silent speech</a></li>
 <li><a href="https://roboticsandautomationnews.com/2026/11/27/eth-zurich-develops-tiny-sensor-that-enables-silent-communication-with-ai/107773/" target="_blank" rel="noopener">Robotics &amp; Automation News — ETH Zurich develops InvisiSpeech sensor for silent AI communication</a></li>
 <li><a href="https://www.galaxus.ch/en/page/tongue-movements-instead-of-speech-eth-zurich-wants-to-control-ai-silently-44549" target="_blank" rel="noopener">Galaxus — Tongue movements instead of speech: ETH Zurich wants to control AI silently</a></li>
-<li><a href="https://github.com/TaitingLu/InvisiSpeech-Hardware" target="_blank" rel="noopener">GitHub — InvisiSpeech-Hardware repository</a></li>
 </ul>
