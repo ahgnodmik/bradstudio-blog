@@ -8,6 +8,9 @@
 (비어 있음)
 
 ## 완료
+- (2026-12-01) 연준 12월 9일 FOMC 금리결정 미리보기 — bs-20261201-004 (fomc-december-2026-rate-decision) [출처: hot-keywords/2026-11-w3-thu #9·이월 — FOMC 12/8~9, 마감 12/8]
+- (2026-12-01) 수능 성적 12/11 발표 & 정시 지원 일정 — bs-20261201-005 (suneung-2027-grade-release-guide) [출처: hot-keywords/2026-11-w3-thu 이월 — 수능 성적 12/11, 마감 12/11]
+- (2026-12-01) 연말 의료비 세액공제 완전정리 2026 — bs-20261201-006 (year-end-medical-expense-tax-credit-2026) [출처: 큐 비어 시의성 선택 — 연말정산 12/18 미리보기 마감 전]
 - (2026-11-24) 11월 26일 금통위 금리인상 전망 — bs-20261124-005 (bok-rate-hike-november-2026) [출처: hot-keywords/2026-11-w3-thu #8 — 마감 11/24, 금통위 2일 전]
 - (2026-11-24) 블랙프라이데이 2026 직구 면세한도 — bs-20261124-006 (black-friday-2026-direct-purchase-guide) [출처: hot-keywords/2026-11-w3-mon #12 — 마감 11/24, 블프 3일 전]
 - (2026-11-24) 12월 10일 철도노조 총파업 KTX 환불 — bs-20261124-007 (railway-strike-december-2026-ktx) [출처: hot-keywords/2026-11-w2-thu #9·w3-thu 이월 — 파업 예고 지속]
