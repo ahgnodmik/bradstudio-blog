@@ -581,5 +581,13 @@
   "why-only-now/delivered/191-adaptive-eyeglasses-that-automatically-a.json": {
     "skipped": "bs-20261126-002과 같은 제품(비비포칼 S1)",
     "date": "2026-12-02"
+  },
+  "abroad-now/pending/2026-12-01-slopaganda-oxford-word-2026.json": {
+    "contentId": "bs-20261202-001",
+    "date": "2026-12-02"
+  },
+  "why-only-now/delivered/193-tiny-tooth-clip-lets-you-speak-without-m.json": {
+    "contentId": "bs-20261202-002",
+    "date": "2026-12-02"
   }
 }
