@@ -577,5 +577,9 @@
   "why-only-now/delivered/190-curtains-made-out-of-aluminum-or-wood.json": {
     "contentId": "bs-20261201-002",
     "date": "2026-12-01"
+  },
+  "why-only-now/delivered/191-adaptive-eyeglasses-that-automatically-a.json": {
+    "skipped": "bs-20261126-002과 같은 제품(비비포칼 S1)",
+    "date": "2026-12-02"
   }
 }
