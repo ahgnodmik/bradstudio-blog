@@ -1,0 +1,101 @@
+제목: 슬로파간다 뜻과 유래 Q&A 8문 8답 — 옥스퍼드 올해의 단어 선정 방식, 슬롭·브레인 롯과 무슨 관계?
+
+'슬로파간다'라는 낯선 단어가 무슨 뜻이고 왜 하필 올해의 단어가 됐는지 궁금한 분을 위한 원리 Q&A입니다.
+
+※ 12월 2일(한국시간) 기준입니다. 발표 원문 대신 여러 매체의 인용 보도를 대조했습니다.
+
+Q1. 슬로파간다 뜻은 무엇인가요?
+A. 생성형 AI로 만든 질 낮은 선전물이라는 뜻입니다.
+옥스퍼드대 출판부(OUP)는 AI로 제작돼 온라인, 특히 소셜미디어에서 널리 퍼지는 저품질 선전물로 정의했습니다(야후뉴스·더스테이츠먼).
+영어 철자는 slopaganda입니다.
+OUP는 12월 1일(현지시간) 이 단어를 2026년 올해의 단어로 발표했습니다(ABC뉴스·워싱턴포스트).
+
+Q2. 단어는 어떻게 만들어졌나요?
+A. 두 단어를 합친 말입니다.
+앞부분은 '슬롭(slop)', 뒷부분은 '프로파간다(propaganda)'입니다.
+슬롭은 본래 질척한 음식 찌꺼기 같은 것을 뜻합니다.
+요즘 온라인에서는 AI가 대량으로 뽑아낸 저질 콘텐츠를 부르는 말로 굳었습니다.
+여기에 '정치적 선전'을 붙여 의도를 가진 AI 저질물을 가리키게 됐습니다.
+
+Q3. 완전히 새로 생긴 말인가요?
+A. 아닙니다. 기록은 1920년대까지 거슬러 갑니다.
+당시에는 조잡한 것을 가리키는 표현으로 쓰인 기록이 있다고 보도됐습니다(기즈모도·파이낸셜뉴스).
+지금처럼 'AI 선전물'이라는 뜻이 붙은 것은 최근입니다.
+이 새 뜻이 처음 쓰인 정확한 시점은 확인 필요입니다.
+
+Q4. 왜 올해 이 단어였나요?
+A. 사용량이 1년 사이 크게 뛰었기 때문입니다.
+OUP 집계로 쓰임이 약 1,300% 늘었습니다(ABC뉴스·더넥스트웹).
+여러 매체는 미국 중간선거 기간 AI 정치 광고가 쏟아진 것을 배경으로 꼽았습니다(더아웃포스트·세계일보).
+사회가 많이 이야기한 현상일수록 단어 사용량이 늘고, 그 흐름이 선정에 반영됩니다.
+
+Q5. 옥스퍼드 올해의 단어 선정 방식은 어떻게 되나요?
+A. 데이터, 투표, 전문가 판단을 함께 씁니다.
+순서는 이렇습니다(NBC뉴스·ABC뉴스).
+1) OUP 사전 편찬자들이 언어 데이터를 보고 후보를 추립니다.
+2) 웹사이트에서 공개 투표를 엽니다.
+3) 투표 결과, 대중 반응, 언어 데이터 분석을 합쳐 최종 결정합니다.
+올해 최종 후보는 doomerism, microdrama, post-literate, slopaganda였습니다(더스테이츠먼·경향신문).
+투표 참여자 수는 공개되지 않았습니다. 투표 기간은 보도마다 달라 확인 필요입니다.
+
+Q6. 꼭 그해 새로 생긴 말만 뽑나요?
+A. 아닙니다. 그해 쓰임이 크게 늘고 시대 분위기를 담은 말이면 후보가 됩니다.
+슬로파간다도 100년 전 기록이 있는 말입니다.
+2024년 단어 '브레인 롯(brain rot)'도 오래된 표현이 다시 뜬 사례로 소개됐습니다.
+핵심은 '새로움'보다 '올해 얼마나, 왜 많이 쓰였나'입니다.
+
+Q7. 슬롭, 브레인 롯과는 어떤 관계인가요?
+A. 같은 줄기에서 나온 단어들입니다.
+| 연도 | 사전 | 단어 | 핵심 |
+| 2024 | 옥스퍼드 | brain rot | 저질 콘텐츠를 과하게 보며 생기는 정신적 퇴화 |
+| 2025 | 메리엄웹스터 | slop | AI가 찍어낸 저질 콘텐츠 |
+| 2025 | 옥스퍼드 | rage bait | 분노를 일부러 자극하는 콘텐츠 |
+| 2026 | 옥스퍼드 | slopaganda | AI 저질 콘텐츠 + 선전 목적 |
+메리엄웹스터의 2025년 단어가 slop이었습니다(PBS·액시오스).
+옥스퍼드 2025년 단어는 rage bait였습니다(PBS·NPR).
+쉽게 말하면 이렇습니다.
+브레인 롯은 '보는 사람에게 생기는 결과'입니다.
+슬롭은 '콘텐츠의 질'입니다.
+레이지 베이트는 '감정을 건드리는 수법'입니다.
+슬로파간다는 이 셋에 '누군가의 의도'가 더해진 형태로 볼 수 있습니다.
+이 연결은 보도 내용을 바탕으로 한 풀이입니다.
+
+Q8. 다른 사전들은 올해 무엇을 골랐나요?
+A. 콜린스는 mogging, 케임브리지는 human, 딕셔너리닷컴은 maxxing입니다.
+콜린스는 11월 초에 발표했습니다(NBC시카고·KRDO).
+케임브리지는 11월 18일 AI 시대에 사람을 말하는 방식이 바뀌었다며 human을 골랐습니다(케임브리지 잉글리시·ITV).
+딕셔너리닷컴 발표일은 확인 필요입니다(딕셔너리닷컴·데일리사바).
+메리엄웹스터 2026년 단어는 미확정입니다. 2025년에는 12월 15일 무렵 발표했습니다(액시오스·PBS).
+
+■ 한 줄 정리
+슬로파간다는 '저질 AI 콘텐츠'와 '선전'을 합친 말입니다. 옥스퍼드는 데이터와 투표를 합쳐 이 단어를 골랐습니다.
+
+■ 이렇게 써 보세요
+오늘 본 정치 영상 하나를 떠올려 보세요.
+AI로 만들었는지, 질이 낮은지, 누군가를 설득하려는지 세 칸으로 나눠 체크해 보세요.
+세 칸이 모두 채워지면 그게 슬로파간다입니다.
+
+이 글은 해외·국내 언론 보도를 2곳 이상 대조해 썼습니다. 한 곳에서만 나온 내용은 '확인 필요', 발표 전 내용은 '미확정'으로 표시했습니다. 단어 사이 관계 풀이는 보도 내용을 바탕으로 한 설명입니다.
+
+■ 출처·참고
+- ABC News(호주): https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432
+- The Washington Post: https://www.washingtonpost.com/style/2026/12/01/slopaganda-is-oxford-english-dictionarys-2026-work-year/
+- NBC News: https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152
+- Yahoo News: https://www.yahoo.com/news/world/article/oxfords-2026-word-of-the-year-is-slopaganda-heres-what-it-means-230700477.html
+- The Statesman: https://www.thestatesman.com/world/slopaganda-is-oxford-word-of-the-year-for-2026-what-it-means-and-why-it-beat-doomerism-microdrama-post-literate-1503669192.html
+- Gizmodo: https://gizmodo.com/slopaganda-is-oxford-dictionaries-2026-word-of-the-year-2000847536
+- The Next Web: https://thenextweb.com/news/slopaganda-oxford-word-of-the-year-2026
+- The Outpost: https://theoutpost.ai/news-story/slopaganda-wins-oxford-s-word-of-the-year-and-the-midterms-are-why-34303/
+- 파이낸셜뉴스: https://www.fnnews.com/news/202612011632507180
+- 세계일보: https://www.segye.com/newsView/20261201518185
+- 경향신문: https://www.khan.co.kr/article/202612012045005/
+- PBS NewsHour(2025 rage bait): https://www.pbs.org/newshour/world/oxford-university-press-names-rage-bait-as-2025-word-of-the-year
+- NPR: https://www.npr.org/2025/12/01/nx-s1-5627179/rage-bait-oxford-word-of-the-year
+- PBS NewsHour(메리엄웹스터 slop): https://www.pbs.org/newshour/nation/merriam-websters-word-of-the-year-for-2025-is-ais-slop
+- Axios: https://www.axios.com/2025/12/15/slop-ai-merriam-webster-word-of-the-year-2025
+- NBC Chicago(AP): https://www.nbcchicago.com/entertainment/entertainment-news/collins-dictionary-mogging-2026-word-of-the-year/4011387/
+- KRDO(CNN): https://krdo.com/news/2026/11/03/mogging-is-collins-word-of-the-year-but-what-does-it-mean/
+- Cambridge English: https://www.cambridgeenglish.org/news/view/human-is-the-cambridge-dictionary-word-of-the-year-2026/
+- ITV News: https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year
+- Dictionary.com: https://www.dictionary.com/e/word-of-the-year-2026/
+- Daily Sabah: https://www.dailysabah.com/life/dictionarycom-picks-maxxing-as-its-2026-word-of-the-year/news/amp
