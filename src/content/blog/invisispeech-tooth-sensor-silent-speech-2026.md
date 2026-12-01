@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/wearables/invisispeech-tooth-sensor-silent-speech-ai/'
 
-status: draft
+status: published
 
 category: world
 tags:

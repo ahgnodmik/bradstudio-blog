@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Romain Vignes"
   creditUrl: "https://unsplash.com/@rvignes"
 
-status: draft
+status: published
 
 category: world
 tags:
