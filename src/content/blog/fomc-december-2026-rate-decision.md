@@ -2,14 +2,14 @@
 contentId: "bs-20261201-004"
 title: '연준 12월 9일 금리결정 미리보기: 인상 확률 90%대, 달러예금·주담대 체크리스트'
 description: '2026년 12월 8~9일(미국 시간) FOMC에서 연방기금금리 목표 범위 3.75~4.00%가 0.25%p 오를지 시장이 주목합니다. CME FedWatch 기준 인상 확률은 11월 하순 보도마다 90%대였습니다. 발표 시각, 10월 반대표, 한국 코픽스·주담대와 연결되는 지점을 정리했습니다.'
-pubDate: 2026-12-01
+pubDate: 2026-12-02
 thumbnail:
   url: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080'
   alt: '미국 연방준비제도 건물'
   creditName: 'Maxim Hopman'
   creditUrl: 'https://unsplash.com/@nampoh'
 
-status: draft
+status: published
 
 category: money
 tags:
