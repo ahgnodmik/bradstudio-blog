@@ -1,0 +1,107 @@
+<p>Voice assistants are useless in a quiet office, on a crowded train or next to a sleeping baby, because you have to speak out loud. Researchers at ETH Zurich have built a tiny tooth-mounted sensor, called InvisiSpeech, that aims to fix that: you mouth a command without making a sound, and your phone or computer works out what you said. This page covers how the InvisiSpeech silent speech sensor works, how accurate it was in testing, where the research was published, and what it cannot do yet.</p>
+
+<h2>InvisiSpeech at a glance</h2>
+
+<table>
+<tr><th>Item</th><th>Detail</th><th>Status</th></tr>
+<tr><td>Developer</td><td>Sensing, Interaction &amp; Perception Lab (SIPLAB), ETH Zurich, led by Professor Christian Holz</td><td>Confirmed by ETH Zurich and several outlets</td></tr>
+<tr><td>Where it sits</td><td>Clipped around a back molar, between the teeth and the cheek</td><td>Confirmed</td></tr>
+<tr><td>What it senses</td><td>Tiny vibrations carried through the tooth when you mouth words silently</td><td>Confirmed</td></tr>
+<tr><td>Recognition model</td><td>A version of OpenAI's Whisper speech model, adapted to the sensor signal</td><td>Confirmed</td></tr>
+<tr><td>Test group</td><td>15 participants</td><td>Confirmed</td></tr>
+<tr><td>Vocabulary</td><td>50 predefined English commands</td><td>Confirmed</td></tr>
+<tr><td>Accuracy</td><td>About 90%; 91.5% in silent, stationary conditions after per-user calibration</td><td>Confirmed</td></tr>
+<tr><td>Paper</td><td>ACM UIST 2026</td><td>Confirmed</td></tr>
+<tr><td>Price, release date, sale plans</td><td>None announced</td><td>Research prototype only</td></tr>
+</table>
+
+<h2>Who built InvisiSpeech?</h2>
+
+<p>InvisiSpeech comes from ETH Zurich's Sensing, Interaction &amp; Perception Lab, known as SIPLAB, in the Department of Computer Science. The lab is run by Professor Christian Holz. ETH Zurich announced the work in a news story titled "A gadget straight out of a James Bond film", and the same framing was picked up by TechXplore and others.</p>
+
+<p>The research paper is titled "InvisiSpeech: Making Silent Speech Invisible through a Miniature Intraoral Sensor". It appears in the ACM Digital Library as part of the ACM Symposium on User Interface Software and Technology (UIST) 2026, one of the main academic venues for new ways of interacting with computers. The lab's project page lists the same title.</p>
+
+<h2>How does the tooth-mounted silent speech sensor work?</h2>
+
+<h3>The problem with earlier silent speech devices</h3>
+
+<p>Silent speech interfaces are not new. Earlier research prototypes have used throat bands, skin electrodes on the face and jaw, and sensors on glasses or behind the ear. They can work without sound, but the hardware is visible. Anyone looking at you can see the device, and often your exaggerated mouth movements too. InvisiSpeech moves the hardware inside the mouth so there is nothing to see.</p>
+
+<h3>The hardware</h3>
+
+<p>According to the SIPLAB project page, the device uses a custom flexible circuit board housed in a biocompatible, 3D-printed dental brace that fits around a back molar. The brace holds a voice-pickup sensor against the tooth. A small embedded microcontroller collects the signal and sends it out over Bluetooth. Tom's Hardware described the result as a 3D-printed molar clip. The lab has also published hardware files publicly on GitHub.</p>
+
+<h3>From mouth movement to command</h3>
+
+<ol>
+<li>You mouth a command, such as asking for the weather, without voicing it.</li>
+<li>The movement of your tongue, jaw and mouth produces very small vibrations that travel through the tooth.</li>
+<li>The sensor on the molar picks up those vibrations.</li>
+<li>The device sends the raw signal over Bluetooth to a phone or computer.</li>
+<li>On that device, an adapted version of Whisper interprets the signal and matches it to the closest command on its list.</li>
+</ol>
+
+<p>The heavy processing happens on the paired device, not in the mouth. That keeps the intraoral part small.</p>
+
+<h2>How accurate is InvisiSpeech?</h2>
+
+<p>In the team's study, 15 participants used the system with a set of 50 predefined English commands. ETH Zurich and New Atlas report that it recognised around 90% of them. Tom's Hardware gives the more precise figure of 91.54%, and says that result applies when the system has been calibrated to the individual and the user is silent and stationary. The paper's abstract, as indexed online, describes recognition accuracy of up to 91.5%.</p>
+
+<p>Each user needed only a brief calibration, according to Electronics For You. Accuracy while walking or moving around was not reported with a confirmed figure in the coverage reviewed here. Treat performance in everyday motion as unconfirmed.</p>
+
+<h3>What "50 commands" means in practice</h3>
+
+<p>The system does not transcribe free speech. It picks the best match from a fixed list. That is a big difference. Matching one of 50 known phrases is a far easier task than understanding any sentence a person might mouth. The researchers have pointed to longer and more open-ended speech as future work.</p>
+
+<h2>InvisiSpeech compared with other silent speech approaches</h2>
+
+<table>
+<tr><th>Approach</th><th>Where the hardware sits</th><th>Visible to others?</th></tr>
+<tr><td>Throat-worn strain sensors</td><td>Around the neck</td><td>Yes</td></tr>
+<tr><td>Skin electrodes</td><td>Face and jaw</td><td>Yes</td></tr>
+<tr><td>Glasses or ear-worn sensors</td><td>On the head</td><td>Partly; looks like ordinary eyewear or earbuds</td></tr>
+<tr><td>InvisiSpeech</td><td>Inside the mouth, on a molar</td><td>No</td></tr>
+</table>
+
+<p>The table is a general comparison of approaches described in published research. It does not compare accuracy, because each study used different words, users and test conditions.</p>
+
+<h2>Can you buy InvisiSpeech?</h2>
+
+<p>No. InvisiSpeech is a research prototype presented at an academic conference. ETH Zurich has not announced a product, price, release date or commercial partner in the reports reviewed. Any website selling an "InvisiSpeech" device or asking for pre-orders or investment should be treated with suspicion.</p>
+
+<h2>What InvisiSpeech cannot do yet</h2>
+
+<ul>
+<li><b>Free conversation.</b> It recognises a fixed list of 50 English commands, not open speech.</li>
+<li><b>Other languages.</b> Testing covered English only.</li>
+<li><b>Proven everyday use.</b> The headline accuracy was measured in quiet, stationary conditions with calibration.</li>
+<li><b>Long-term wear.</b> Battery life, comfort over a full day and durability have not been confirmed by multiple sources.</li>
+<li><b>Medical use.</b> The study tested healthy participants. No results for people with speech impairments were found, and the device makes no medical claims. It is not a treatment or an approved assistive device.</li>
+</ul>
+
+<h2>Privacy questions worth asking</h2>
+
+<p>Any sensor that reads mouth movements raises fair questions, even at the prototype stage. Who stores the signal? Is it processed only on your own phone, or sent to a server? Could the device pick up words you did not mean as commands? The coverage reviewed here does not answer those questions in detail. If InvisiSpeech or something like it ever reaches the market, those are the first things to check in the privacy policy.</p>
+
+<h2>Why this research matters</h2>
+
+<p>The practical appeal is easy to see. People already talk to voice assistants and AI chatbots on their phones, but many avoid it in public because it feels awkward or exposes what they are asking. A hidden, silent input method could make that kind of interaction private. The research also shows how general-purpose speech models like Whisper can be adapted to unusual signals, not just audio from a microphone.</p>
+
+<p>Here is a simple way to judge whether this technology would help you. For one day, note every moment you wanted to use a voice assistant but did not because you would have had to speak aloud. Then ask whether those requests could fit on a short, fixed list of commands. If most of them could, a device like InvisiSpeech solves a real problem for you. To read the research in full, search the ACM Digital Library for the paper title.</p>
+
+<p>This article was compiled on 2 December 2026 by cross-checking the ACM Digital Library listing, the SIPLAB project page, ETH Zurich News, New Atlas, Tom's Hardware, TechXplore, Electronics For You and inElectronics. Details found in only one source, including device weight, battery life, partner universities and walking accuracy, were left out or marked unconfirmed. This article makes no medical claims.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://dl.acm.org/doi/full/10.1145/3830398.3830550" target="_blank" rel="noopener">ACM Digital Library — InvisiSpeech: Making Silent Speech Invisible through a Miniature Intraoral Sensor</a></li>
+<li><a href="https://siplab.org/projects/InvisiSpeech" target="_blank" rel="noopener">Sensing, Interaction &amp; Perception Lab (ETH Zurich) — InvisiSpeech project page</a></li>
+<li><a href="https://ethz.ch/en/news-and-events/eth-news/news/2026/11/a-gadget-straight-out-of-a-james-bond-film.html" target="_blank" rel="noopener">ETH Zurich News — A gadget straight out of a James Bond film</a></li>
+<li><a href="https://newatlas.com/wearables/invisispeech-tooth-sensor-silent-speech-ai/" target="_blank" rel="noopener">New Atlas — Tiny tooth clip lets you talk to AI without saying a word</a></li>
+<li><a href="https://www.tomshardware.com/peripherals/wearable-tech/this-tooth-mounted-device-recognizes-silent-speech-and-could-be-a-discreet-way-to-use-voice-commands-or-talk-to-ai-early-invisispeech-tests-finds-the-device-correctly-recognizes-speech-over-90-percent-of-the-time" target="_blank" rel="noopener">Tom's Hardware — 3D-printed molar clip turns silent mouth movements into AI prompts</a></li>
+<li><a href="https://techxplore.com/news/2026-11-gadget-straight-james-bond-tiny.html" target="_blank" rel="noopener">TechXplore — A gadget straight out of a James Bond film: Tiny tooth-mounted sensor recognizes silent speech</a></li>
+<li><a href="https://www.electronicsforu.com/news/tooth-mounted-sensor-enables-silent-ai-communication" target="_blank" rel="noopener">Electronics For You — Tooth-Mounted Sensor Enables Silent AI Communication</a></li>
+<li><a href="https://www.inelectronics.co.uk/eth-zurich-develops-intraoral-sensor-for-silent-speech/" target="_blank" rel="noopener">inElectronics — ETH Zurich develops intraoral sensor for silent speech</a></li>
+<li><a href="https://roboticsandautomationnews.com/2026/11/27/eth-zurich-develops-tiny-sensor-that-enables-silent-communication-with-ai/107773/" target="_blank" rel="noopener">Robotics &amp; Automation News — ETH Zurich develops InvisiSpeech sensor for silent AI communication</a></li>
+<li><a href="https://www.galaxus.ch/en/page/tongue-movements-instead-of-speech-eth-zurich-wants-to-control-ai-silently-44549" target="_blank" rel="noopener">Galaxus — Tongue movements instead of speech: ETH Zurich wants to control AI silently</a></li>
+<li><a href="https://github.com/TaitingLu/InvisiSpeech-Hardware" target="_blank" rel="noopener">GitHub — InvisiSpeech-Hardware repository</a></li>
+</ul>
