@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Tim Umphreys"
   creditUrl: "https://unsplash.com/@timumphreys"
 
-status: draft
+status: published
 
 category: world
 tags:

@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/drones/eagle-x-flapping-wing-drone/'
 
-status: draft
+status: published
 
 category: world
 tags:

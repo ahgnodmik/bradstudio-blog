@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Scott Warman'
   creditUrl: 'https://unsplash.com/@scottiewarman'
 
-status: draft
+status: published
 
 category: money
 tags:
