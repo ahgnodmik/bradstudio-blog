@@ -1,0 +1,105 @@
+제목: 대사관 공격 국제법 Q&A 8문 8답 — 빈 협약 22조 '공관 불가침'은 키이우 독일 대사관 피해에도 적용될까
+
+전쟁 중 대사관이 공습에 부서지면 국제법 위반인지 헷갈리는 분이 많습니다.
+대사관 공격 국제법 문제를 빈 협약 조문과 국제인도법 원칙으로 나눠 답해 드립니다.
+계기는 12월 2일(현지시간) 키이우 독일 대사관 피해입니다. 러시아 드론이 대사관 입구 가까이 떨어져 창문과 외벽이 손상됐습니다(유로뉴스·워싱턴포스트).
+
+■ Q1. 이번에 어떤 외교공관이 피해를 입었나요?
+A. 확인된 곳은 독일 대사관과 영국 대사관저입니다.
+12월 2일 독일 대사관 창문이 깨지고 외벽이 손상됐습니다. 직원은 대피소에 있어 다치지 않았습니다(유로뉴스·CNBC).
+하루 전인 12월 1일에는 영국 대사관저가 드론 파편에 맞았습니다. 부상자는 없었습니다(ABC뉴스·키이우포스트).
+11월 19일에는 네덜란드·오스트리아 대사관이 피해를 입었습니다(유로인테그레이션·유나이티드24).
+
+■ Q2. 빈 협약은 대사관을 어떻게 보호하나요?
+A. 공관 지역은 '불가침'입니다.
+1961년 외교관계에 관한 빈 협약 제22조 1항은 공관 지역이 불가침이라고 정합니다(유엔 국제법 시청각도서관).
+접수국 관리는 공관장 동의 없이 공관에 들어갈 수 없습니다.
+제22조 2항은 접수국에 특별한 의무를 지웁니다. 침입과 손상에서 공관을 보호하고, 공관의 평온과 위엄을 지킬 조치를 해야 합니다.
+미주기구(OAS) 법률위원회 문서는 이 불가침 규정에 예외가 없다고 해석합니다(OAS 미주법률위원회).
+
+■ Q3. 그럼 러시아의 공습은 빈 협약 위반인가요?
+A. 빈 협약만으로 바로 단정하기는 어렵습니다.
+빈 협약은 기본적으로 파견국과 접수국 사이 관계를 규율합니다(오피니오 유리스).
+키이우 독일 대사관의 접수국은 우크라이나입니다. 러시아는 이 관계의 당사자가 아닙니다.
+그래서 제3국의 공격은 일반 국제법과 국제인도법으로 따져야 한다는 분석이 있습니다(오피니오 유리스·알자지라).
+다만 학계 해석은 하나로 모이지 않았습니다. 이 부분은 법적 평가가 갈리는 영역입니다.
+
+■ Q4. 국제인도법에서는 어떻게 보나요?
+A. 대사관은 민간 대상물로 봅니다.
+외교공관은 주택·학교처럼 국제법상 민간 대상물로 여겨진다는 설명이 있습니다(알자지라).
+국제인도법의 기본은 구별 원칙입니다.
+분쟁 당사자는 군사 목표와 민간 대상물을 늘 구별하고 군사 목표만 공격해야 합니다(국제적십자위원회).
+이 원칙은 제네바협약 제1추가의정서 제48조·제51조와 관습국제인도법 규칙 7에 담겨 있습니다(국제적십자위원회).
+민간 대상물인지 의심스러우면 민간 대상물로 추정해 보호합니다(국제적십자위원회).
+
+■ Q5. 일부러 노린 게 아니면 괜찮은가요?
+A. 아닙니다. 고의가 아니어도 따져 볼 원칙이 있습니다.
+국제인도법은 군사 목표를 공격할 때도 민간 피해를 줄일 예방 조치를 요구합니다(국제적십자위원회).
+예상되는 군사적 이익에 비해 지나친 민간 피해는 비례성 원칙에 어긋날 수 있습니다.
+이번 독일 대사관 피해가 의도적이었는지는 아직 확인되지 않았습니다(인테르팍스우크라이나).
+바데풀 독일 외무장관도 고의 여부는 분명하지 않다고 말했습니다(모스크바타임스).
+위반 여부의 최종 판단은 사실관계 조사가 먼저입니다. 이 글에서는 단정하지 않습니다.
+
+■ Q6. 각국은 실제로 어떻게 대응했나요?
+A. 주로 '대사 초치'로 항의했습니다.
+| 나라 | 대응 |
+| 영국 | 러시아 대리대사 초치(12월 1일 대사관저 피해 뒤) |
+| 독일 | 12월 3일 세르게이 네차예프 주독 러시아 대사 초치 |
+| EU | 11월 19일 공관 피해 뒤 러시아 대표 초치 방침 발표 |
+| 우크라이나 | 대통령·외무장관이 의도적 공격이라고 비난 |
+출처는 키이우포스트·ABC뉴스(영국), 모스크바타임스·인테르팍스우크라이나(독일), TVP월드·유로인테그레이션(EU), 가나웹·유로뉴스(우크라이나)입니다.
+초치는 상대국 외교관을 불러 공식 항의를 전달하는 외교 절차입니다.
+12월 2일 피해에 대한 EU 차원 별도 조치는 확인 필요입니다.
+
+■ Q7. 러시아는 뭐라고 하나요?
+A. 민간시설은 노리지 않는다는 입장입니다.
+러시아는 외교공관을 포함한 순수 민간시설은 공격하지 않는다고 주장했습니다(폭스뉴스·CNBC).
+영국 대사관저 피해에는 증거가 제시되지 않았다고 반박했습니다.
+러시아 외무부는 외국 공관에 키이우 철수를 다시 요구했습니다(벨가통신·CNBC).
+군사 목표에 대한 대규모 보복 타격을 이어 가겠다고도 밝혔습니다.
+
+■ Q8. 전쟁 중이면 외교 관계 자체가 끊기지 않나요?
+A. 꼭 그렇지는 않습니다.
+1965년과 1971년 인도·파키스탄 분쟁 때도 외교 관계가 유지된 사례가 있습니다(미국국제법학회 ASIL 인사이트).
+빈 협약은 전쟁 상황에서도 공관 보호 의무를 다룹니다.
+빈 협약 제45조는 외교 관계가 끊기거나 공관이 철수할 때 접수국이 공관 지역을 존중·보호해야 한다고 정합니다(유엔 국제법 시청각도서관).
+이번 사례에서 독일과 영국은 키이우 공관 철수를 발표하지 않았습니다.
+
+■ 정리 표
+| 질문 | 짧은 답 |
+| 공관은 보호받나 | 빈 협약 22조상 불가침 |
+| 보호 의무는 누구에게 | 1차로 접수국(우크라이나) |
+| 제3국 공격은 | 국제인도법 구별·비례성 원칙으로 판단 |
+| 이번 고의 여부 | 확인되지 않음 |
+| 각국 대응 | 러시아 외교관 초치 |
+
+■ 더 알아보려면
+빈 협약 원문은 유엔 사이트에서 무료로 볼 수 있습니다.
+제22조와 제45조를 직접 읽어 보세요.
+국제적십자위원회 관습국제인도법 데이터베이스에서 규칙 7도 함께 확인해 보세요.
+
+※ 이 글은 12월 3일까지의 유로뉴스·CNBC·모스크바타임스·키이우포스트 보도와 유엔·국제적십자위원회·OAS 자료, 국제법 분석 글을 대조해 정리했습니다. 법적 해석이 갈리는 부분은 그렇게 표시했고, 위법 여부를 단정하지 않았습니다.
+
+■ 출처·참고
+- 유엔 국제법 시청각도서관(외교관계에 관한 빈 협약): https://legal.un.org/avl/HA/vcdr/vcdr.html
+- 유엔(빈 협약 영문 원문 PDF): https://legal.un.org/avl///pdf/ha/vcdr/vcdr_e.pdf
+- OAS 미주법률위원회(공관 불가침 해석): https://www.oas.org/en/sla/iajc/docs/CJI-dec_03_CI-O-22_corr1_ENG.pdf
+- 미국국제법학회 ASIL 인사이트(무력분쟁과 빈 협약): https://asil.org/insights/volume-8-issue-15-2/
+- 오피니오 유리스(외교공관 불가침 분석): https://opiniojuris.org/2024/05/07/reassuring-the-inviolability-of-diplomatic-premises-worrying-trends-from-ecuador-to-syria/
+- 알자지라(대사관 공격이 논란인 이유): https://www.aljazeera.com/news/2024/4/8/mexico-to-iran-why-are-attacks-on-embassies-so-controversial
+- 국제적십자위원회(적대행위 주요 규칙): https://blogs.icrc.org/ilot/2017/08/13/main-ihl-rules-governing-hostilities/
+- 국제적십자위원회(군사 목표 개념 보고서): https://www.icrc.org/en/article/icrc-report-concept-military-objective-under-international-humanitarian-law
+- 유로뉴스(독일 대사관 피해): https://www.euronews.com/2026/12/02/russian-drone-crashes-near-german-embassy-in-kyiv-damaging-nearby-opera-house
+- 워싱턴포스트(키이우 중심부 공습): https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/
+- CNBC(러시아 외교관 철수 요구): https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html
+- ABC뉴스(영국 대사관저 피해): https://abcnews.com/International/british-ambassador-ukraines-home-kyiv-damaged-russian-shrapnel/story?id=138560869
+- 키이우포스트(영국, 러시아 외교관 초치): https://www.kyivpost.com/post/91792
+- 모스크바타임스(독일, 러시아 대사 초치): https://www.themoscowtimes.com/2026/12/03/germany-summons-russian-ambassador-after-provocative-attack-near-embassy-in-kyiv-a812442
+- 인테르팍스우크라이나(독일 초치): https://en.interfax.com.ua/news/general/1246922.html
+- 인테르팍스우크라이나(공격 의도 불명확): https://en.interfax.com.ua/news/general/1246490.html
+- 폭스뉴스(러시아 경고·영국 대사관저): https://www.foxnews.com/world/russia-warns-diplomats-flee-kyiv-deadly-strikes-damage-british-ambassadors-home
+- 벨가통신(러시아 철수 요구): https://www.belganewsagency.eu/press-releases/37235/russia-again-urges-diplomats-and-foreign-nationals-to-leave-kyiv/
+- 가나웹(우크라이나 반응): https://www.ghanaweb.com/GhanaHomePage/NewsArchive/German-embassy-in-Kyiv-damaged-as-25-killed-in-Russian-attacks-across-Ukraine-2064181
+- TVP월드(EU 등 러시아 대표 초치): https://tvpworld.com/96586484/eu-netherlands-sweden-summon-russian-envoys
+- 유로인테그레이션(네덜란드 대사관 피해): https://www.eurointegration.com.ua/eng/news/2026/11/19/7250379/
+- 유나이티드24(오스트리아 대사관 피해): https://united24media.com/war-in-ukraine/austrian-embassy-damaged-in-russian-strike-on-kyiv-as-sybiha-calls-for-strong-response-24538
