@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Matt Boitor"
   creditUrl: "https://unsplash.com/@mattboitor"
 
-status: draft
+status: published
 
 category: world
 tags:

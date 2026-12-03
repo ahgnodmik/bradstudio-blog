@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/03/intrepids-accordion-like-camera-lets-you-shift-the-lens-instead-of-tilting-the-camera/'
 
-status: draft
+status: published
 
 category: world
 tags:
