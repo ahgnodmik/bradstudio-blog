@@ -9,7 +9,7 @@ thumbnail:
   creditName: "EcoNaturalist.com"
   creditUrl: "https://unsplash.com/@michael_steinman"
 
-status: draft
+status: published
 
 category: world
 tags:

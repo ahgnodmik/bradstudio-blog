@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Erwin Bosman'
   creditUrl: 'https://unsplash.com/@erwinbosman'
 
-status: draft
+status: published
 
 category: living
 tags:
