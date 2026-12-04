@@ -14,7 +14,7 @@ A. 법으로 정해진 목표에 고용이 들어 있기 때문입니다.
 
 ■ Q2. 고용이 강하면 왜 금리 인상 쪽으로 해석되나요?
 A. 일자리와 소득이 늘면 소비가 버티고, 물가 압력이 남을 수 있다고 보기 때문입니다.
-물가가 목표보다 높은 상황에서 고용까지 강하면 금리를 올려 수요를 누를 여지가 커진다는 해석이 나옵니다(토스뱅크·CME그룹 해설).
+물가가 목표보다 높은 상황에서 고용까지 강하면 금리를 올려 수요를 누를 여지가 커진다는 해석이 나옵니다(토스뱅크 해설).
 고용이 약하면 반대로 긴축 필요성이 줄었다는 해석이 힘을 얻습니다.
 어디까지나 '해석의 방향'입니다. 연준은 물가·임금·금융 여건을 함께 봅니다.
 
@@ -39,7 +39,7 @@ A. 미국 금리 기대가 오르면 달러 강세, 내리면 달러 약세 쪽�
 
 ■ Q6. 원·달러 환율에는 어떤 경로로 닿나요?
 A. 달러 자체의 강약과 한·미 금리 차이를 거쳐 간접적으로 닿습니다.
-미국 금리 기대가 오르면 달러가 강해지고, 원화는 상대적으로 약해지는 흐름이 자주 나타납니다(토스뱅크·CME그룹 해설).
+미국 금리 기대가 오르면 달러가 강해지고, 원화는 상대적으로 약해지는 흐름이 자주 나타난다는 설명이 일반적입니다(토스뱅크 해설).
 여기에 한국의 수출입, 외국인 주식 매매, 유가, 한국은행 정책이 겹칩니다.
 그래서 같은 고용 숫자에도 원·달러 환율 반응은 날마다 다를 수 있습니다.
 고용지표 하나로 환율 방향을 단정하기는 어렵습니다.
@@ -73,7 +73,7 @@ BLS는 매달 직전 두 달 수치를 다시 냅니다(BLS 기술 노트).
 몇 달만 기록해도 '숫자 → 금리 → 환율' 연결이 눈에 들어옵니다.
 환전이나 해외 결제 계획이 있다면 하루 반응보다 몇 주 흐름을 보고 나눠서 진행하는 편이 마음이 편합니다.
 
-이 글의 원리 설명은 연준·세인트루이스 연은·BLS의 공개 자료와 토스뱅크·CME그룹 해설을 바탕으로 정리했습니다. 11월 수치와 시장 반응은 BLS 발표문과 CNBC·칼킨·로이터 인용 보도를 대조했고, 12월 FOMC 결정은 미확정입니다.
+이 글의 원리 설명은 연준·세인트루이스 연은·BLS의 공개 자료와 토스뱅크 해설을 바탕으로 정리했습니다. 11월 수치와 시장 반응은 BLS 발표문과 CNBC·칼킨·로이터 인용 보도를 대조했고, 12월 FOMC 결정은 미확정입니다.
 
 ■ 출처·참고
 - 연방준비제도(통화정책 목표 FAQ): https://www.federalreserve.gov/faqs/what-economic-goals-does-federal-reserve-seek-to-achieve-through-monetary-policy.htm
@@ -81,7 +81,6 @@ BLS는 매달 직전 두 달 수치를 다시 냅니다(BLS 기술 노트).
 - 미국 노동통계국(BLS) 고용보고서 기술 노트: https://www.bls.gov/news.release/empsit.tn.htm
 - 미국 노동통계국(BLS) 11월 고용보고서: https://www.bls.gov/news.release/archives/empsit_12042026.htm
 - 토스뱅크(미국 고용지표 해설): https://www.tossbank.com/articles/usa-NFP-sep
-- CME그룹(미국 고용 데이터 해설, 한국어): https://www.cmegroup.com/ko/insights/economic-research/2024/a-look-into-us-employment-data-reveals-warnings.html
 - CNBC(11월 고용보고서): https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html
 - CNBC(국채 금리 반응): https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html
 - 칼킨(11월 고용 정리): https://kalkine.com/news/general-news/november-jobs-report-recap-payrolls-fell-6000-and-the-jobless-rate-slipped-to-40-percent
