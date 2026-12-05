@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Tucker Good'
   creditUrl: 'https://unsplash.com/@tuckergood'
 
-status: draft
+status: published
 
 category: living
 tags:

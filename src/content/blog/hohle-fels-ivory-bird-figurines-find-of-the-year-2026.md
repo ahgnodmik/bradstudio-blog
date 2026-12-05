@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Dan Bolton"
   creditUrl: "https://unsplash.com/@teajourney"
 
-status: draft
+status: published
 
 category: world
 tags:

@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Core77'
   creditUrl: 'https://www.core77.com/posts/146084/Fugat-A-Cargo-Bike-That-Breaks-Down-Into-a-Rolling-Suitcase'
 
-status: draft
+status: published
 
 category: world
 tags:
