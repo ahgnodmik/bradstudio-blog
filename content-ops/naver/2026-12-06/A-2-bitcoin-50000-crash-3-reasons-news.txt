@@ -1,0 +1,95 @@
+제목: 비트코인 5만 달러 붕괴 이유 3가지 — NSA 양자 경고·나스닥 2.37% 급락·ETF 유출, 업비트 6,000만 원선도 깨졌다
+
+비트코인이 왜 이틀 만에 이렇게 빠졌는지, 숫자와 이유만 빠르게 정리했습니다.
+
+비트코인 5만 달러 붕괴는 12월 3~4일(미국 시간)에 일어났습니다. 5만 달러 아래 거래는 2024년 8월 이후 처음입니다(크립토포테이토·서울경제).
+하락은 5만 달러에서 멈추지 않았습니다. 미국 시간 4일 밤부터 5일 새벽 사이 4만 2천 달러 선까지 밀렸습니다(비트코인매거진·크립토슬레이트).
+국내에서는 업비트 원화 가격이 5일 6,000만 원 아래로 내려갔습니다(뉴스1·파이낸셜뉴스).
+
+※ 투자 권유가 아닙니다. 보도된 사실만 정리했고, 앞으로의 가격 방향은 다루지 않습니다.
+
+■ 한눈에 보는 비트코인 급락 숫자
+- 5만 달러 이탈: 12월 3~4일(미국 시간), 2024년 8월 이후 처음
+- 장중 저점: 4만 2천 달러 안팎(거래소·집계 시점별 차이)
+- 이후 거래 구간: 4만 3천~4만 4천 달러대(크립토타임스·이데일리)
+- 업비트: 5일 오후 9시 10분 5,922만 2천 원(뉴스1), 장중 5,800만 원대까지 하락(파이낸셜포스트·IT타임스)
+- 24시간 전체 청산: 약 37억~41억 달러(코인글래스 인용, 집계 시점별 차이)
+- 미국 현물 ETF: 12월 3일 하루 7억 1,561만 달러 순유출(소소밸류 인용)
+
+■ 이유 1. NSA 양자내성암호 전환 권고와 암호 보안 우려
+첫 번째 계기는 미국 국가안보국(NSA)의 권고입니다.
+12월 2일 NSA는 국가안보 시스템 운영자에게 양자내성암호(PQC) 전환을 서두르라고 권고했습니다(야후파이낸스·CBS).
+빅테크 8개사가 이를 지지하는 공동 성명을 냈다는 보도도 이어졌습니다(세계일보·이데일리).
+시장은 이 권고를 '비트코인 암호도 위험할 수 있다'는 신호로 받아들였습니다.
+코인데스크는 이 경고가 어떤 시스템이 위험한지 특정하지 않았다고 짚었습니다.
+
+여기에 소문이 불을 붙였습니다.
+마틴 슈크렐리가 'OpenAI가 암호를 무력화할 수 있는 수학 증명을 했다'는 취지의 글을 올렸습니다.
+OpenAI 연구진은 X에서 이런 결과가 없다고 부인했습니다(더디코더·비트코인닷컴).
+'사토시 지갑에서 비트코인이 움직였다'는 루머도 돌았습니다. 뉴스1은 블록체인 분석업체 아캄이 초기 채굴자 지갑일 가능성을 높게 봤다고 전했습니다(단일 보도, 확인 필요).
+
+■ 이유 2. OpenAI 실적 목표 미달 보도와 나스닥·엔비디아 급락
+두 번째는 미국 기술주 급락입니다.
+월스트리트저널은 OpenAI가 4분기 내부 매출 목표에 못 미치고 있다고 보도했습니다(CNBC·인베스팅닷컴 인용).
+같은 날 엔비디아 주가는 약 8% 내렸습니다(서울경제·와이식).
+12월 4일 나스닥종합지수는 2.37% 내린 24,186.78에 마감했습니다(서울경제·JKN).
+AI 기대가 꺾이면 위험자산 전반에서 돈이 빠지는 흐름이 나타납니다. 비트코인도 이 흐름에 같이 묶였다는 해석이 많았습니다.
+
+■ 이유 3. 비트코인 현물 ETF 유출과 레버리지 청산
+세 번째는 돈의 흐름입니다.
+미국 현물 비트코인 ETF에서 12월 3일 하루 7억 1,561만 달러가 순유출됐습니다(토큰포스트·크립토노미스트).
+이 중 블랙록 IBIT 유출이 4억 2,039만 달러로 가장 컸습니다.
+12월 4일까지 한 주 동안 유출액은 약 18억 달러로 집계됐습니다(크립토뉴스·CEO이코노미).
+
+가격이 빠지자 선물 시장의 강제 청산이 낙폭을 키웠습니다.
+코인글래스 인용 보도를 보면 24시간 전체 청산은 약 37억~41억 달러입니다. 롱(상승 베팅) 비중이 84~85%였습니다(블루밍비트·체인캐처).
+바이낸스 BTCUSDT에서 약 5,200만 달러 규모의 단일 청산도 나왔습니다(내외일보·코인글래스 인용 해외 보도).
+청산 인원은 보도마다 33만~55만 명으로 갈립니다. 집계 시점이 다르기 때문입니다.
+'약 44만 8천 명'이라는 수치는 한 매체만 보도해 확인 필요입니다.
+
+■ 국내 시장 반응: 업비트 위험 경보와 6,000만 원선
+업비트는 12월 4일 비트코인·이더리움·솔라나를 시장경보 '위험' 종목으로 지정했습니다(이데일리·뉴스1).
+거래량이 직전 3일 평균의 500% 이상으로 늘었기 때문입니다.
+같은 날 빗썸도 비트코인 등을 위험 종목으로 지정했다는 보도가 있습니다(이데일리 단일 보도, 확인 필요).
+5일 업비트 원화 가격은 6,000만 원 아래로 내려갔습니다.
+뉴스1은 2024년 2월 이후 약 2년 10개월 만이라고 전했습니다(단일 보도, 확인 필요).
+
+■ 아직 확인되지 않은 것
+- 양자컴퓨터가 실제로 비트코인 암호를 깰 수 있다는 공개 시연은 보도되지 않았습니다.
+- 슈크렐리 주장의 근거 논문이나 증명은 공개되지 않았습니다.
+- 청산 인원·금액은 집계 시점마다 달라 최종 수치는 미확정입니다.
+
+■ 지금 할 일
+보유 중이라면 오늘 업비트·빗썸 앱의 공지사항과 시장경보 표시부터 열어 보세요. 레버리지 포지션이 있다면 청산 가격을 숫자로 적어 두고, 뉴스 숫자는 코인글래스 화면과 직접 대조해 보세요.
+
+※ 12월 5일(한국 시간) 기준으로 국내외 보도와 코인글래스 인용 수치를 대조해 정리했습니다. 원문은 검색 결과로 확인했고, 한 곳에서만 확인된 숫자는 '확인 필요'로 표시했습니다. 시세는 시각·거래소마다 다릅니다.
+
+■ 출처·참고
+- 크립토포테이토(5만 달러 이탈 보도): https://cryptopotato.com/bitcoin-plummets-below-50k-for-the-first-time-since-august-2024-as-liquidations-skyrocket/
+- 서울경제 영문판(나스닥 2.4% 하락·비트코인 5만 달러 이탈): https://en.sedaily.com/world/2026/12/05/nasdaq-falls-24-percent-on-nvidia-openai-woes-bitcoin
+- JKN(나스닥 2.37% 하락 보도): https://news.jkn.co.kr/editions/english/post/1146560
+- CNBC(OpenAI 매출 목표 우려 보도): https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html
+- 인베스팅닷컴(OpenAI 내부 목표 미달 보도): https://www.investing.com/news/economy-news/openai-reportedly-trails-internal-targets-bitcoin-slumps--whats-moving-markets-5066513
+- 야후파이낸스(NSA 경고 후 5만 달러 이탈): https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-50-000-194856632.html
+- CBS뉴스(NSA 경고 해설): https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/
+- 코인데스크(암호 경고 해설): https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk
+- 더디코더(OpenAI 루머 부인): https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/
+- 비트코인닷컴(OpenAI 루머 부인): https://news.bitcoin.com/security/openai-denies-martin-shkreli-claim-of-bitcoin-breaking-math/
+- 와이식(엔비디아 8% 하락): https://wiseek.ai/ticker/nvda/news/nvidia-s-8-slide-drags-nasdaq-down-2-4-as-ai-selloff-returns-9294bf216114a5c13c3e4cfa3cc324c1cd4a87d3e6afebd6c1b5a890a9dd6b26/
+- 비트코인매거진(4만 2천 달러 급락): https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000
+- 크립토슬레이트(4만 2천 달러 하회·청산): https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/
+- 크립토타임스(4만 3천 달러대·청산 37억 9천만 달러): https://www.cryptotimes.io/2026/12/05/bitcoin-price-crash-btc-plunges-17-to-43k-as-quantum-panic-3-79b-liquidations-hit/
+- 토큰포스트(ETF 7억 1,561만 달러 유출): https://www.tokenpost.com/news/investing/68168
+- 크립토노미스트(ETF 유출 보도): https://en.cryptonomist.ch/2026/12/04/bitcoin-etfs-outflows/
+- 크립토뉴스(주간 ETF 18억 달러 유출): https://crypto.news/bitcoin-etf-outflows-december-4-2026/
+- CEO이코노미(ETF 18억 달러 유출 해설): https://ceoeconomy.com/article/bitcoin-crash-quantum-fears-etf-outflows-strategy-treasuries
+- 블루밍비트(39억 2천만 달러 청산): https://bloomingbit.io/feed/news/125984
+- 체인캐처(24시간 청산 집계): https://www.chaincatcher.com/en/article/2310593
+- 내외일보(청산 인원·단일 최대 청산 보도): https://www.naewoeilbo.com/news/articleView.html?idxno=2470783
+- 뉴스1(업비트 6,000만 원 하회): https://www.news1.kr/finance/blockchain-fintech/6377277
+- 파이낸셜뉴스(6,000만 원선 하회): https://www.fnnews.com/news/202612051225154906
+- 인베스팅닷컴 한국(업비트 52주 최저): https://kr.investing.com/news/stock-market-news/article-2200457
+- IT타임스(업비트 시세·김치 프리미엄): https://www.ittimes.com/news/articleView.html?idxno=88347
+- 이데일리(업비트·빗썸 위험 경보): https://marketin.edaily.co.kr/News/ReadE?newsId=02965126645675240
+- 뉴스1(국내 거래대금·위험 경보): https://www.news1.kr/finance/blockchain-fintech/6376306
+- 세계일보(빅테크 공동 성명·손실권 보도): https://www.segye.com/newsView/20261205502633
