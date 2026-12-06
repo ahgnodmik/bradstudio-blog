@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Thorium"
   creditUrl: "https://unsplash.com/@232_038t"
 
-status: draft
+status: published
 
 category: world
 tags:

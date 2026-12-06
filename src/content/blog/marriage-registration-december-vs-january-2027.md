@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Mariano Rivas'
   creditUrl: 'https://unsplash.com/@colormono'
 
-status: draft
+status: published
 
 category: money
 tags:

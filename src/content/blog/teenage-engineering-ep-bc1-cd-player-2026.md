@@ -9,14 +9,14 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/home-entertainment/teenage-engineering-epbc1-cd-player/'
 
-status: draft
+status: published
 
 category: world
 tags:
   - '왜이제나옴'
   - '틴에이지 엔지니어링'
   - 'Teenage Engineering'
-  - 'EP/BC-1'
+  - 'EP-BC1'
   - 'CD 플레이어'
   - 'DJ 장비'
 

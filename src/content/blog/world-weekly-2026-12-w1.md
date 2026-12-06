@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Kyle Glenn'
   creditUrl: 'https://unsplash.com/@kylejglenn'
 
-status: draft
+status: published
 
 category: world
 tags:
