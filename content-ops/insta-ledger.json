@@ -625,5 +625,13 @@
   "why-only-now/delivered/199-lego-built-dune-s-sandworm-and-it-comes-.json": {
     "skipped": "팬 제작 IP 레고 작품, 구매 가능한 신제품 아님",
     "date": "2026-12-06"
+  },
+  "abroad-now/pending/2026-12-06-intel-hyper-threading-bug-unfixable.json": {
+    "contentId": "bs-20261207-002",
+    "date": "2026-12-07"
+  },
+  "why-only-now/delivered/200-snap-on-audio-deck-lets-you-get-creative.json": {
+    "contentId": "bs-20261207-003",
+    "date": "2026-12-07"
   }
 }
