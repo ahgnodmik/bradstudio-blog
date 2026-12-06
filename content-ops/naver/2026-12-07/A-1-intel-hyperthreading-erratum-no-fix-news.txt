@@ -1,0 +1,81 @@
+제목: 인텔 하이퍼스레딩 버그 '수정 계획 없음' 정리 — 12~14세대·메테오레이크 해당, 문서 번호 ADL095·RPL081·MTL085와 BIOS 완화 가능성
+
+내 PC가 인텔 12~14세대인데 "못 고치는 결함"이라는 말에 불안하다면, 이번 인텔 하이퍼스레딩 버그가 무엇이고 무엇이 아직 모르는 부분인지부터 정리해 드립니다.
+
+※ 요점부터: 보도 기준으로 보안 취약점이 아닌 기능 오류(에라타)입니다. 실제 성능 영향은 확인되지 않았습니다. 인텔은 하이퍼스레딩 끄기를 해결책으로 내놓지 않았습니다.
+
+■ 무슨 일이 있었나
+인텔이 2026년 11월자 사양 업데이트 문서에 하이퍼스레딩 관련 오류 항목을 추가했습니다(노트북체크·비디오카즈).
+항목 제목은 'Unexpected System Software Behavior on Systems With Intel Hyper-Threading Technology Enabled'입니다.
+우리말로 옮기면 "하이퍼스레딩이 켜진 시스템에서 시스템 소프트웨어가 예상과 다르게 동작할 수 있음" 정도입니다.
+상태 표시는 'No Fix'입니다. 인텔이 이 오류를 칩에서 고칠 계획이 없다는 뜻입니다(하드웨어버스터즈·PC센트럴).
+
+■ 해당 CPU와 문서 번호
+같은 내용이 제품군마다 다른 번호로 실렸습니다(노트북체크·비디오카즈·WCCF테크).
+| 제품군 | 대표 이름 | 문서 번호 |
+| 12세대 코어 | 앨더레이크 | ADL095 |
+| 13·14세대 코어 | 랩터레이크·리프레시 | RPL081 |
+| 코어 울트라 시리즈 1 | 메테오레이크 | MTL085 |
+| 일부 코어 울트라 200U | - | 번호 배정 확인 필요 |
+일부 매체는 코어 시리즈 1·2(울트라 아닌 제품)와 제온 E-2400·6300도 대상이라고 적었습니다. 이 범위는 아직 확인 필요입니다.
+하이퍼스레딩이 없는 애로우레이크-S/H/HX와 루나레이크는 대상이 아닙니다(비디오카즈·노트북체크).
+
+■ 오류 내용은 무엇인가
+하이퍼스레딩을 켜면 물리 코어 하나가 논리 스레드 두 개로 일합니다.
+인텔 문서에 따르면 특정 조건에서 한쪽 스레드가 옆 스레드의 명령 실행을 늦출 수 있습니다(노트북체크·비디오카즈).
+처리 시간이 긴 명령과 특정 내부 조건이 겹칠 때라고 합니다.
+어떤 명령인지, 얼마나 자주 생기는지, 지연이 몇 % 수준인지는 공개되지 않았습니다(노트북체크·PC센트럴).
+하이퍼스레딩이 꺼진 시스템에는 해당하지 않습니다.
+
+■ BIOS 완화 가능성
+인텔 문서에는 BIOS로 이 오류를 완화할 수 있을 가능성이 적혀 있습니다(노트북체크·WCCF테크·하드웨어버스터즈).
+어느 BIOS 버전에, 어떤 설정으로 들어갈지는 나오지 않았습니다. 미확정입니다.
+메인보드·노트북 제조사가 이번 문서 번호를 언급한 업데이트도 12월 6일 검색에서는 찾지 못했습니다.
+
+■ 보안 취약점인가
+보도들은 이 항목을 보안 취약점이 아닌 기능 오류로 다룹니다.
+12월 6일 기준 검색에서 이 건의 CVE 번호나 인텔 보안 권고(INTEL-SA) 번호는 찾지 못했습니다.
+개인정보 유출 같은 위험으로 연결된다는 발표도 없습니다.
+
+■ 퍼진 소문과 확인된 내용
+SNS 일부에서는 "영구 미해결", "하이퍼스레딩을 끄는 수밖에 없다"는 요약이 돌았습니다.
+확인된 내용과 차이가 있습니다.
+- No Fix: 칩 회로를 고치지 않겠다는 표준 표기입니다. 소프트웨어 대응을 막는 말은 아닙니다(하드웨어버스터즈·네오테오).
+- 하이퍼스레딩 끄기: 인텔 문서의 해결책 목록에 없습니다. 일부 논평의 의견입니다(하드웨어버스터즈·네오테오).
+- 성능 저하: 일상 앱이나 게임에서 체감된다는 근거는 아직 없습니다(PC센트럴·노트북체크).
+
+■ 과거 사례와 2024년 문제와의 관계
+2017년 6월 6·7세대(스카이레이크·카비레이크)에서도 하이퍼스레딩 오류가 알려졌습니다(더레지스터·톰스하드웨어).
+당시 데비안은 하이퍼스레딩을 끄라고 권했고, 이후 마이크로코드·BIOS 업데이트로 대응했습니다.
+2024년 13·14세대 불안정 문제는 별개입니다. 당시 인텔은 높은 전압을 원인으로 밝히고 마이크로코드를 배포했습니다(톰스하드웨어 등).
+그때 업데이트를 적용했어도 이번 항목이 해결된 것은 아닙니다. 인텔은 두 문제의 관련성을 밝히지 않았습니다.
+
+■ 국내 상황
+12~14세대 코어는 국내 조립 PC와 사무용 데스크톱, 노트북에 널리 쓰였습니다.
+12월 6일 검색 기준 인텔코리아나 국내 PC 제조사의 별도 공지는 찾지 못했습니다.
+국내 제조사 BIOS 업데이트 일정은 미확정입니다.
+
+■ 앞으로 볼 것
+1) 메인보드·노트북 제조사가 BIOS 업데이트 설명에 ADL095·RPL081·MTL085를 적는지
+2) 실제 성능 영향을 잰 측정 결과가 나오는지
+3) 제온·코어 시리즈 1·2·코어 울트라 200U의 정확한 대상 범위
+
+■ 오늘 할 일
+윈도우 설정 → 시스템 → 정보에서 '프로세서' 이름을 확인하세요.
+숫자 첫머리가 12·13·14이거나 코어 울트라 100번대라면, 메인보드나 노트북 제조사 지원 페이지를 즐겨찾기에 넣어 두세요.
+하이퍼스레딩은 지금 그대로 두고, 업데이트 공지에 문서 번호가 보이면 그때 적용하면 됩니다.
+
+※ 12월 6일 검색 기준으로 노트북체크·비디오카즈·WCCF테크·메이크유즈오브·하드웨어버스터즈·PC센트럴·윈도우즈포럼·네오테오 보도를 대조해 정리했습니다. 인텔 사양 업데이트 원문은 직접 열람하지 못했습니다. 두 곳 이상에서 확인되지 않은 내용은 '확인 필요', 발표되지 않은 내용은 '미확정'으로 적었습니다.
+
+■ 출처·참고
+- 노트북체크(인텔 하이퍼스레딩 버그 보도): https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html
+- 비디오카즈(12~14세대·코어 울트라 대상 보도): https://videocardz.com/newz/intel-confirms-hyper-threading-bug-affecting-12th-13th-14th-gen-core-and-core-ultra-cpus-no-fix-planned
+- WCCF테크(No Fix·BIOS 완화 가능성 보도): https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/
+- 메이크유즈오브(여러 세대 영향 보도): https://www.makeuseof.com/intel-finds-a-new-hyper-threading-bug-affecting-several-cpu-generations-but-admits-it-has-no-fix/
+- 하드웨어버스터즈(랩터레이크 에라타 보도): https://hwbusters.com/news/intel-lists-a-hyper-threading-erratum-for-raptor-lake-with-no-fix-on-every-affected-chip/
+- PC센트럴(No Fix 표기 보도): https://pccentral.net/intel-hyper-threading-erratum-no-fix-12th-14th-gen-core-ultra/
+- 윈도우즈포럼(칩 수정 계획 없음 정리): https://windowsforum.com/news/intel-hyper-threading-erratum-no-silicon-fix-planned-for-12th-14th-gen-core-and-some-core-ultra-cpus.455539/
+- 네오테오(No Fix 의미 해설): https://www.neoteo.com/en/intel-hyper-threading-bug-what-no-fix-means
+- 더레지스터(2017년 스카이레이크·카비레이크 하이퍼스레딩 오류): https://www.theregister.com/2017/06/25/intel_skylake_kaby_lake_hyperthreading/
+- 톰스하드웨어(2017년 하이퍼스레딩 오류 보도): https://www.tomshardware.com/news/hyperthreading-kaby-lake-skylake-skylake-x,34876.html
+- 톰스하드웨어(2024년 13·14세대 불안정 원인 발표 보도): https://www.tomshardware.com/uk/pc-components/cpus/intel-finally-announces-a-solution-for-cpu-crashing-errors-claims-elevated-voltages-are-the-root-cause-fix-coming-by-mid-august

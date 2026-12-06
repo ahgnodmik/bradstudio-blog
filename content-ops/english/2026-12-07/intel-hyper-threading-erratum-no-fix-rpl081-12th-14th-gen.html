@@ -1,0 +1,103 @@
+<p>If you own a PC with an Intel 12th, 13th or 14th Gen Core processor, or a Core Ultra Series 1 laptop, you may have seen headlines saying Intel has found a Hyper-Threading bug it "will not fix". The short answer: this is a documented functional erratum, not a security vulnerability, its real-world impact has not been shown, and Intel has not told anyone to switch Hyper-Threading off. This guide explains what the Intel Hyper-Threading erratum actually says, which CPUs are listed, what "No Fix" means in Intel's paperwork, and what you can sensibly do today.</p>
+
+<h2>Intel Hyper-Threading erratum at a glance</h2>
+
+<table>
+<tr><th>Item</th><th>Detail</th><th>Status</th></tr>
+<tr><td>Erratum title</td><td>Unexpected System Software Behavior on Systems With Intel Hyper-Threading Technology Enabled</td><td>Reported by multiple outlets</td></tr>
+<tr><td>Erratum IDs</td><td>ADL095 (Alder Lake, 12th Gen), RPL081 (Raptor Lake and Raptor Lake Refresh, 13th and 14th Gen), MTL085 (Meteor Lake, Core Ultra Series 1)</td><td>Reported by multiple outlets</td></tr>
+<tr><td>Also listed</td><td>Some Core Ultra 200U processors</td><td>Reported by multiple outlets; which document covers them is unconfirmed</td></tr>
+<tr><td>Where it appeared</td><td>Intel specification updates dated November 2026</td><td>Reported by multiple outlets</td></tr>
+<tr><td>Fix status</td><td>"No Fix" (no plan to change the silicon)</td><td>Reported by multiple outlets</td></tr>
+<tr><td>Workaround</td><td>Intel says a BIOS-level mitigation may be possible</td><td>Reported by multiple outlets; no specific BIOS version announced</td></tr>
+<tr><td>Security classification</td><td>No CVE or Intel security advisory found</td><td>Treated as a functional erratum in coverage</td></tr>
+<tr><td>Real-world impact</td><td>Not quantified by Intel</td><td>Unknown</td></tr>
+</table>
+
+<h2>What does the erratum actually describe?</h2>
+
+<p>Hyper-Threading is Intel's name for simultaneous multithreading. It lets one physical core run two logical threads, which share that core's execution resources. Most of the time this improves throughput, because one thread can use resources the other is not using at that moment.</p>
+
+<p>According to the erratum, as reported by Notebookcheck, VideoCardz and Hardware Busters, when one logical thread runs long-latency instructions under certain microarchitectural conditions, instruction execution on the other thread sharing the same core may be delayed. The consequence, in the words of the erratum title, is that system software may behave unexpectedly. "System software" here generally means the operating system, hypervisor or firmware rather than an individual app.</p>
+
+<p>Intel has not said which instructions trigger the delay, how often it happens, how long a stall can last or which workloads are most likely to hit it. That missing detail is why nobody can yet put a number on the effect. The erratum only applies when Hyper-Threading is enabled.</p>
+
+<h2>Which Intel CPUs are affected?</h2>
+
+<p>Coverage agrees on the following families:</p>
+
+<ul>
+<li><b>12th Gen Core (Alder Lake)</b>: erratum ADL095.</li>
+<li><b>13th and 14th Gen Core (Raptor Lake and Raptor Lake Refresh)</b>: erratum RPL081.</li>
+<li><b>Core Ultra Series 1 (Meteor Lake)</b>: erratum MTL085.</li>
+<li><b>Some Core Ultra 200U processors</b>: listed by several outlets.</li>
+</ul>
+
+<p>Some reports also extend RPL081 to non-Ultra Core Series 1 and 2 parts and to certain Xeon E-2400 and 6300 chips. We could not confirm that scope from two independent sources, so treat it as unconfirmed. Outlets also differ on which erratum document covers the Core Ultra 200U parts.</p>
+
+<p>Some newer chips are outside the list because they do not have Hyper-Threading at all. Arrow Lake desktop and laptop parts (Core Ultra 200S, 200H and 200HX) and Lunar Lake laptops ship without it, so this erratum cannot apply to them, according to VideoCardz and Notebookcheck.</p>
+
+<h2>What does "No Fix" mean?</h2>
+
+<p>"No Fix" is standard wording in Intel specification updates. It means Intel does not plan to change the chip design to correct that erratum in the listed products. It does not mean nothing can be done, and it is not a statement that your processor is broken.</p>
+
+<p>The same documentation, as reported by Notebookcheck, Wccftech and Hardware Busters, says a BIOS-level mitigation may be possible. In practice that would arrive as a firmware update from your motherboard or laptop maker. Intel has not named a BIOS version, a setting or a date, and no board vendor update that cites these erratum IDs had been reported at the time of writing.</p>
+
+<p>Long lists of "No Fix" errata are normal. Every modern processor ships with dozens of documented errata, most of which never affect ordinary users. Many are handled quietly by firmware, operating system code or compilers.</p>
+
+<h2>Is this a security vulnerability?</h2>
+
+<p>Coverage treats this as a functional erratum, not a security flaw. We found no CVE number and no Intel security advisory (INTEL-SA) tied to it. The description talks about delayed execution and unexpected behaviour, not about data leaking between threads. That is different from past side-channel issues such as L1 Terminal Fault, where the risk was one thread reading another's data.</p>
+
+<h2>Should you disable Hyper-Threading?</h2>
+
+<p>For most people, no. Intel's documentation does not list disabling Hyper-Threading as a workaround, according to Hardware Busters and PC Central. Reports also say there is no evidence so far of a noticeable effect in everyday apps or games. Notebookcheck suggested most users may never notice it.</p>
+
+<p>Turning Hyper-Threading off has a known cost. On chips with Hyper-Threading-capable performance cores, it reduces the number of logical threads, which can lower performance in multithreaded work such as video encoding, code compiling and 3D rendering. Paying that price for an erratum with no measured impact is hard to justify for a home or office PC.</p>
+
+<p>The calculation may differ for specialist systems. If you run virtualisation hosts, real-time or latency-sensitive workloads, or servers built on the Xeon parts some reports mention, follow your hardware vendor's guidance and test changes before rolling them out.</p>
+
+<h2>How is this different from earlier Intel problems?</h2>
+
+<h3>The 2017 Skylake and Kaby Lake bug</h3>
+
+<p>This is not the first Hyper-Threading erratum. In June 2017 a Hyper-Threading bug in 6th and 7th Gen (Skylake and Kaby Lake) processors could cause unpredictable behaviour, according to The Register and Tom's Hardware. The Debian project advised affected users to disable Hyper-Threading until microcode and BIOS updates arrived, and those updates did follow. The 2026 erratum differs: Intel marked it "No Fix" from the start, made no recommendation to disable the feature and pointed only to a possible BIOS mitigation.</p>
+
+<h3>The 2024 13th and 14th Gen instability</h3>
+
+<p>Many owners of 13th and 14th Gen chips remember the 2024 instability problem, where some high-end desktop parts crashed in games. Intel blamed elevated operating voltages and shipped microcode updates, as Tom's Hardware reported. The new Hyper-Threading erratum is a separate documented item. Intel has not linked the two, and installing the 2024 microcode does not address this erratum.</p>
+
+<h2>How to check your CPU and stay updated</h2>
+
+<ul>
+<li><b>Find your processor name.</b> On Windows, open Settings, then System, then About, and read the Processor line. A model such as Core i5-13400 or Core i7-14700K belongs to the 13th or 14th Gen family; a 12xxx number means 12th Gen. A Core Ultra 5 125H or Core Ultra 7 155H is Meteor Lake.</li>
+<li><b>Leave Hyper-Threading as it is.</b> No vendor guidance asks you to change it.</li>
+<li><b>Watch for firmware updates.</b> For a desktop, bookmark the support page for your exact motherboard model. For a laptop, use the maker's update utility or support site. Look for release notes that mention ADL095, RPL081, MTL085 or Hyper-Threading.</li>
+<li><b>Update carefully.</b> Read the board maker's BIOS instructions, keep the PC on stable power, and note your current BIOS settings before flashing, since updates can reset them.</li>
+<li><b>Treat social media claims with care.</b> Posts saying the only fix is to turn off Hyper-Threading, or that Intel has declared the bug permanently unsolvable, go beyond what the documentation says.</li>
+</ul>
+
+<h2>What is still unknown</h2>
+
+<ul>
+<li>How much, if at all, real workloads slow down.</li>
+<li>Whether and when board and laptop makers will ship a BIOS mitigation, and what it costs in performance.</li>
+<li>The exact product scope beyond the three main erratum IDs, including Xeon and Core Ultra 200U assignments.</li>
+</ul>
+
+<p>Your next step takes two minutes: check the Processor line in Settings, and if it shows a 12th to 14th Gen Core or a Core Ultra Series 1 chip, bookmark your motherboard or laptop support page and check it again when the next BIOS release appears.</p>
+
+<p>This article was compiled on 7 December 2026 by cross-checking coverage from Notebookcheck, VideoCardz, Wccftech, Hardware Busters, PC Central and other outlets, plus 2017 and 2024 reporting from The Register and Tom's Hardware. We did not read Intel's specification update directly. Claims with only one source are marked as unconfirmed.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html" target="_blank" rel="noopener">Notebookcheck — Intel finds Hyper-Threading bug affecting multiple Core CPU generations, but has no fix for it</a></li>
+<li><a href="https://videocardz.com/newz/intel-confirms-hyper-threading-bug-affecting-12th-13th-14th-gen-core-and-core-ultra-cpus-no-fix-planned" target="_blank" rel="noopener">VideoCardz — Intel confirms Hyper-Threading bug affecting 12th, 13th, 14th Gen Core and Core Ultra CPUs, no fix planned</a></li>
+<li><a href="https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/" target="_blank" rel="noopener">Wccftech — report on Intel's Hyper-Threading erratum listed as "No Fix" with possible BIOS mitigation</a></li>
+<li><a href="https://hwbusters.com/news/intel-lists-a-hyper-threading-erratum-for-raptor-lake-with-no-fix-on-every-affected-chip/" target="_blank" rel="noopener">Hardware Busters — Intel Lists a Hyper-Threading Erratum for Raptor Lake, With "No Fix" on Every Affected Chip</a></li>
+<li><a href="https://pccentral.net/intel-hyper-threading-erratum-no-fix-12th-14th-gen-core-ultra/" target="_blank" rel="noopener">PC Central — Intel Labels Hyper-Threading Bug Affecting 12th–14th Gen and Core Ultra CPUs as "No Fix"</a></li>
+<li><a href="https://www.makeuseof.com/intel-finds-a-new-hyper-threading-bug-affecting-several-cpu-generations-but-admits-it-has-no-fix/" target="_blank" rel="noopener">MakeUseOf — report on Intel's new Hyper-Threading bug across several CPU generations</a></li>
+<li><a href="https://www.theregister.com/2017/06/25/intel_skylake_kaby_lake_hyperthreading/" target="_blank" rel="noopener">The Register — Intel's Skylake and Kaby Lake CPUs have nasty hyper-threading bug (2017)</a></li>
+<li><a href="https://www.tomshardware.com/news/hyperthreading-kaby-lake-skylake-skylake-x,34876.html" target="_blank" rel="noopener">Tom's Hardware — Intel Hyperthreading Bug Unearthed In Kaby Lake And Skylake Processors (2017)</a></li>
+<li><a href="https://www.tomshardware.com/uk/pc-components/cpus/intel-finally-announces-a-solution-for-cpu-crashing-errors-claims-elevated-voltages-are-the-root-cause-fix-coming-by-mid-august" target="_blank" rel="noopener">Tom's Hardware — Intel announces a solution for CPU crashing errors, cites elevated voltages (2024)</a></li>
+</ul>

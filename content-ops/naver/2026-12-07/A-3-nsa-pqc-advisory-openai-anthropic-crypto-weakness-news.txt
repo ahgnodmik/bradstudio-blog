@@ -1,0 +1,105 @@
+제목: 양자내성암호 전환 권고 총정리 — 미 NSA 12월 2일 권고, 오픈AI·앤트로픽 암호 약점 공동성명, 코인베이스 코드 레드까지
+
+암호가 깨졌다는 말이 쏟아졌는데, 실제로 무엇이 발표됐고 무엇이 아직 모르는 일인지 헷갈리는 분이 많습니다.
+
+이번 주 양자내성암호 전환 이슈는 세 갈래로 나뉩니다.
+미국 국가안보국(NSA)의 권고, 오픈AI·앤트로픽의 공동성명, 코인베이스의 사내 비상 선언입니다.
+날짜순으로 확인된 사실과 확인되지 않은 부분을 나눠 정리했습니다.
+
+※ 이 글은 암호 보안 소식만 다룹니다. 가상자산 가격 흐름은 다루지 않습니다.
+
+■ 한눈에 보는 일정
+- 12월 2일(미국 시간): NSA, 국가안보시스템 운영기관·납품업체에 양자내성암호(PQC) 전환 가속 권고
+- 12월 2일: NSA·사이버보안·인프라보안국(CISA)·국가사이버국장실(ONCD) 합동 성명, "즉각적이고 광범위한 위협은 아니다"
+- 12월 3일 전후: 빅테크 공동 지지 성명(참여 기업 수는 8곳·9곳으로 보도가 갈림)
+- 12월 3~4일: 코인베이스 브라이언 암스트롱 최고경영자 '코드 레드' 선언 보도
+- 12월 5일: 오픈AI·앤트로픽 공동성명, AI 모델 시험 중 암호 약점 발견 사실 공개
+
+■ NSA 양자내성암호 전환 권고, 무엇을 요구했나
+NSA는 12월 2일 국가안보시스템 소유·운영 기관과 공급업체에 PQC 전환을 즉시 서두르라고 권고했습니다(ZDNet 코리아·브레이킹디펜스).
+대상은 일반 개인이 아니라 국가안보시스템입니다.
+새 마감 시한은 따로 정하지 않았습니다(사이버스쿱·퀀텀컴퓨팅리포트).
+대신 우선순위를 매긴 조치 6가지를 제시했습니다(테크놀로지오그·키팩터).
+
+첫 단계는 암호 목록 만들기입니다.
+시스템이 쓰는 공개키 알고리즘, 전자서명, 인증서, 펌웨어 검증 방식을 전부 적으라는 요구입니다.
+그다음은 TLS 1.3 전환, PQC 인증기관 구축, 인증서·코드서명 교체, 소프트웨어·펌웨어 업데이트입니다.
+업그레이드가 불가능한 장비는 격리하거나 교체하라는 내용도 들어 있습니다.
+펌웨어 서명과 하드웨어 신뢰 기반은 장비를 들인 뒤 바꾸기 어려워 우선 대상으로 꼽혔습니다(ZDNet 코리아·보안뉴스).
+
+기존 일정도 다시 주목받았습니다.
+미국 국가안보시스템의 신규 조달은 2027년 1월 1일부터 CNSA 2.0 기준을 따르도록 돼 있습니다(퀀텀컴퓨팅리포트·인크립션컨설팅).
+CNSA 2.0은 NSA가 정한 차세대 암호 알고리즘 묶음입니다.
+
+■ 권고의 배경, 'AI가 찾은 암호 약점'
+NSA는 첨단 AI 기업들이 현재 쓰이는 일부 암호의 안전성에 영향을 주는 발견을 보고했다고 밝혔습니다(ZDNet 코리아·벤처비트).
+'지금 수집해 두고 나중에 해독하는' 공격도 전환을 서두를 이유로 들었습니다(ZDNet 코리아·보안뉴스).
+같은 날 합동 성명은 최근 AI 발전이 즉각적이고 광범위한 위협은 아니라고 선을 그었습니다(ZDNet 코리아·폭스비즈니스).
+
+■ 오픈AI·앤트로픽 공동성명의 핵심
+12월 5일 두 회사는 공동성명을 냈습니다(오픈AI 공식 페이지·테크크런치).
+두 회사 연구진은 공개 전 AI 모델을 시험하다가 각자 인터넷 암호의 약점을 찾았다고 밝혔습니다.
+약점은 바탕이 되는 수학에 있으며, 원래부터 존재했다는 설명입니다(블리핑컴퓨터·더넥스트웹).
+두 회사는 이를 미국 정부에 알렸습니다.
+
+성명이 강조한 부분은 세 가지입니다.
+첫째, 이번 발견은 미국 국립표준기술연구소(NIST)의 양자내성 표준에는 영향을 주지 않는다고 했습니다.
+둘째, 일반 대중에 대한 즉각적 위협은 아니라고 했습니다(테크크런치·사이버스쿱).
+셋째, 자사 시스템의 PQC 전환을 2027년 상반기로 앞당긴다고 했습니다(ZDNet 코리아·유나이트AI).
+
+■ 빅테크 공동 지지 성명
+아마존·앤트로픽·애플·클라우드플레어·구글·마이크로소프트·오픈AI·오라클은 미국 정부 지침을 지지하는 짧은 성명을 냈습니다(앤트로픽 공식 X·폭스비즈니스).
+이들은 기관들이 NIST 양자내성 표준 알고리즘으로 옮겨 가야 한다고 했습니다.
+메타를 포함해 9곳이라는 보도도 있습니다(사이버스쿱). 참여 기업 수는 확인 필요입니다.
+
+■ 코인베이스 '코드 레드'
+암스트롱 최고경영자는 양자 이후 보안 작업을 회사 최우선 과제로 정한 '코드 레드'를 선언했습니다(비트코인매거진·크립토타임스).
+기간은 연말까지로, 담당 팀이 다른 부서 직원을 끌어올 수 있게 했습니다(비트코인매거진·비인크립토).
+그는 지금 당장 임박한 위협은 없다고 함께 밝혔습니다(비인크립토·크립토타임스).
+
+■ 한국 정부의 양자내성암호 전환 일정
+국내에서는 국가정보원과 과학기술정보통신부가 2023년 7월 2035년까지 국가 암호체계를 PQC로 바꾸는 마스터플랜을 발표했습니다(파이낸셜뉴스·디지털데일리).
+국정원은 11월 16일 '암호 안전성 기준'과 'PQC 전환 가이드북' 초안을 공개했습니다(ZDNet 코리아·테크월드).
+국가 기밀·기반시설 같은 중요 시스템의 전환 목표는 2031년으로 4년 앞당겨졌습니다(ZDNet 코리아·한국데이터경제신문).
+두 문서는 의견 수렴을 거쳐 2027년 상반기에 확정될 예정입니다. 최종 내용은 미확정입니다.
+
+■ 아직 확인되지 않은 것
+- 어떤 암호 알고리즘에 어떤 약점이 있는지는 공개되지 않았습니다.
+- NSA가 두 회사에 암호 연구 중단을 요청했다는 뉴욕타임스 보도는 익명 취재원 기반입니다. 확인 필요입니다.
+- 일부 전문가는 양자컴퓨터 없이도 가능한 공격일 수 있다고 해석했습니다(벤처비트). 공식 확인은 없습니다.
+- 롭 조이스 전 NSA 사이버보안국장은 "RSA가 깨진 것은 없다"며 과도한 해석을 경계했습니다(더레지스터·디아리오비트코인).
+
+■ 지금 할 일
+오늘 쓰는 스마트폰·PC·브라우저의 '업데이트 확인' 버튼부터 눌러 보세요. 회사에서 서버나 장비를 관리한다면, NSA가 첫 단계로 꼽은 대로 쓰고 있는 암호 알고리즘과 인증서 목록을 한 장짜리 표로 만들어 두세요.
+
+※ 12월 6일(한국 시간) 기준으로 국내외 보도와 기업 공식 성명을 두 곳 이상 대조해 정리했습니다. 원문은 검색 결과로 확인했고, 한 곳에서만 확인된 내용은 '확인 필요', 아직 정해지지 않은 내용은 '미확정'으로 표시했습니다.
+
+■ 출처·참고
+- ZDNet 코리아(NSA 국가안보시스템 PQC 즉시 전환 권고): https://zdnet.co.kr/view/?no=20261203221328
+- 보안뉴스(NSA 양자내성암호 전환 권고): https://www.boannews.com/news/articleView.html?idxno=147740
+- 브레이킹디펜스(NSA 즉시 전환 권고): https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems/
+- 사이버스쿱(NSA 권고 보도): https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/
+- 퀀텀컴퓨팅리포트(NSA 권고·CNSA 2.0 조달 일정): https://quantumcomputingreport.com/nsa-advises-immediate-acceleration-of-post-quantum-cryptography-transition-ahead-of-2027-cnsa-2-0-procurement-mandate/
+- 인크립션컨설팅(CNSA 2.0 2027년 일정 해설): https://www.encryptionconsulting.com/nsa-pqc-advisory-cnsa-2-0-2027-deadline/
+- 테크놀로지오그(NSA 6가지 조치 해설): https://www.technology.org/2026/12/04/nsas-post-quantum-advisory-explained-six-actions-and-a-practical-plan-for-2027/
+- 키팩터(NSA 우선 조치 해설): https://www.keyfactor.com/blog/what-the-nsa-says-to-do-first-and-now-move-to-pqc/
+- 벤처비트(NSA 경고와 암호학자 해석): https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers
+- 폭스비즈니스(NSA 경고·빅테크 성명): https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory
+- 오픈AI(오픈AI·앤트로픽 암호 관련 공동성명): https://openai.com/index/joint-statement-recent-advances-cryptography/
+- 테크크런치(두 회사 '즉각적 위협 아님' 보도): https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
+- 사이버스쿱(두 회사 공동성명 보도): https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/
+- 블리핑컴퓨터(암호 약점 확인 보도): https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+- 더넥스트웹(공동성명 해설): https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement
+- ZDNet 코리아(앤트로픽·오픈AI PQC 전환 앞당겨): https://zdnet.co.kr/view/?no=20261206092005
+- 유나이트AI(두 회사 전환 일정 보도): https://www.unite.ai/anthropic-and-openai-move-up-post-quantum-migration-after-ai-discoveries/
+- 앤트로픽 공식 X(빅테크 공동 성명): https://x.com/AnthropicAI/status/2128328091781226844
+- 비트코인매거진(코인베이스 코드 레드): https://bitcoinmagazine.com/news/coinbase-armstrong-code-red-quantum
+- 크립토타임스(코인베이스 코드 레드): https://www.cryptotimes.io/2026/12/04/coinbase-ceo-declares-code-red-to-speed-up-post-quantum-security/
+- 비인크립토 한국어판(코인베이스 코드 레드 선언): https://kr.beincrypto.com/coinbase-code-red-bitcoin-quantum-security-threat/
+- 더레지스터(롭 조이스 발언): https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463
+- 디아리오비트코인(롭 조이스 발언): https://www.diariobitcoin.com/estados-unidos/exjefe-de-ciberseguridad-de-la-nsa-pide-calma-ante-la-amenaza-cuantica/
+- 파이낸셜뉴스(2035년 PQC 전환 대책): https://www.fnnews.com/news/202307121011439692
+- 디지털데일리(국정원·과기정통부 마스터플랜): https://m.ddaily.co.kr/page/view/2023071219285004254
+- ZDNet 코리아(국정원 PQC 전환 목표 2031년): https://zdnet.co.kr/view/?no=20261116155444
+- 테크월드(국정원 전환 기준·가이드북 초안): https://www.epnc.co.kr/news/articleView.html?idxno=409871
+- 한국데이터경제신문(2031년 전환 심층 리포트): https://www.dataeconomy.co.kr/news/articleView.html?idxno=44026
