@@ -1,0 +1,58 @@
+<p>내 PC가 인텔 12~14세대라면 "하이퍼스레딩 결함, 수정 없음" 소식에 하이퍼스레딩을 꺼야 하나 고민되셨을 겁니다. 인텔이 여러 세대 코어 CPU에 걸친 하이퍼스레딩 오류를 공식 문서에 올리고 상태를 "No Fix"로 표시했습니다. 어떤 CPU가 해당되는지, 실제 영향은 어느 정도인지, 지금 무엇을 확인하면 되는지 정리했습니다.</p>
+
+<h2>인텔 하이퍼스레딩 결함, 무엇이 확인됐나요?</h2>
+<p>인텔은 CPU 사양 업데이트 문서에 새 정오표(에라타) 항목을 추가했습니다. 내용은 이렇습니다. 하이퍼스레딩이 켜진 상태에서 한 코어 안의 논리 스레드 하나가 같은 코어의 다른 스레드 명령 실행을 늦출 수 있다는 것입니다.</p>
+<p>상태 표시는 "No Fix"입니다. 칩 자체를 고치는 수정은 계획에 없다는 뜻입니다. 다만 메인보드 펌웨어(BIOS) 단계에서 완화할 수 있다는 문구가 함께 들어 있다고 노트북체크와 비디오카즈가 전했습니다. 이 소식은 12월 초 독일 PC게임즈하드웨어(PCGH)를 거쳐 해외 IT 매체에 퍼졌습니다.</p>
+
+<h2>하이퍼스레딩 결함 해당 CPU, 내 PC도 포함되나요?</h2>
+<p>보도를 종합하면 같은 오류가 세대별로 다른 번호를 달고 올라 있습니다.</p>
+
+<table style="table-layout:fixed;width:100%;word-break:keep-all;">
+<colgroup><col style="width:35%;" /><col style="width:65%;" /></colgroup>
+<tbody>
+<tr><th>정오표 번호</th><th>해당 제품군</th></tr>
+<tr><td>ADL095</td><td>12세대 코어(알더레이크)</td></tr>
+<tr><td>RPL081</td><td>13·14세대 코어(랩터레이크, 랩터레이크 리프레시)</td></tr>
+<tr><td>MTL085</td><td>코어 울트라 1세대(메테오레이크)</td></tr>
+<tr><td>그 밖</td><td>일부 코어 울트라 200U 모델(보도마다 목록 차이, 확인 필요)</td></tr>
+<tr><td>해당 없음</td><td>하이퍼스레딩이 없는 애로우레이크·루나레이크</td></tr>
+</tbody>
+</table>
+
+<p>12세대 이후 데스크톱의 P코어는 하이퍼스레딩을 지원합니다. E코어는 원래 하이퍼스레딩이 없습니다. 그래서 같은 CPU라도 영향은 P코어 쪽 이야기입니다.</p>
+<p>일부 매체는 제온 서버용 제품군도 언급했습니다. 다만 목록이 매체마다 달라 이 글에서는 확인 필요로 남깁니다.</p>
+
+<h2>성능 저하는 얼마나? 보안 취약점인가요?</h2>
+<p>정확한 크기는 아무도 모릅니다. 인텔은 어떤 명령이 문제를 일으키는지, 얼마나 자주 생기는지, 지연이 얼마나 큰지 밝히지 않았습니다. 노트북체크는 실제 체감 영향이 불분명하고 대부분 사용자는 알아채지 못할 수 있다고 썼습니다.</p>
+<p>현재 보도는 이 문제를 성능 지연으로 다룹니다. 데이터가 새어 나가는 보안 취약점으로 분류한 보도는 찾지 못했습니다. 2018년 TLBleed처럼 하이퍼스레딩을 악용한 보안 문제와는 성격이 다릅니다.</p>
+<p>2024년 화제가 된 13·14세대 데스크톱 불안정·전압 문제와도 별개입니다. 인텔이 두 문제를 연결 지은 적은 없습니다.</p>
+
+<h2>하이퍼스레딩, 지금 꺼야 하나요?</h2>
+<p>대부분 사용자에게는 서두를 이유가 적습니다. 하이퍼스레딩을 끄면 이번 오류 조건은 사라집니다. 대신 멀티스레드 작업 성능이 확실하게 떨어집니다. 영상 인코딩, 압축, 컴파일, 여러 프로그램 동시 실행이 대표적입니다.</p>
+<p>인텔이 하이퍼스레딩을 끄라고 공식 권고했다는 내용은 확인되지 않았습니다. 확인된 대응은 BIOS 단계 완화 가능성뿐입니다. 불확실한 작은 지연을 피하려고 확실한 큰 손해를 감수할 필요는 없다는 쪽이 현실적인 판단입니다.</p>
+<p>예외는 있습니다. 지연 시간에 극도로 민감한 실시간 처리 장비, 소규모 서버를 운영한다면 제조사 공지를 더 자주 확인하는 편이 좋습니다.</p>
+
+<h2>내 PC 점검 순서 5단계</h2>
+<ul>
+<li><b>1단계, CPU 모델 확인</b> — 윈도우 작업 관리자의 성능 탭이나 설정의 시스템 정보에서 CPU 이름을 봅니다. "12xxx", "13xxx", "14xxx", "Core Ultra 1xx"로 시작하면 해당 가능성이 있습니다.</li>
+<li><b>2단계, 메인보드·노트북 모델 확인</b> — 조립 PC는 메인보드 모델명, 노트북은 제품 모델명을 적어 둡니다.</li>
+<li><b>3단계, 제조사 지원 페이지 방문</b> — 최신 BIOS 변경 내역에 'RPL081', 'ADL095', 'MTL085' 같은 번호나 마이크로코드 갱신 문구가 있는지 찾아봅니다.</li>
+<li><b>4단계, 업데이트는 안내대로</b> — BIOS 업데이트 중 전원이 끊기면 부팅이 안 될 수 있습니다. 노트북은 충전기를 꽂고, 제조사 설명서 순서를 그대로 따르세요.</li>
+<li><b>5단계, 설정은 그대로</b> — 별다른 문제가 없다면 하이퍼스레딩 설정은 기본값으로 둡니다.</li>
+</ul>
+
+<h2>새 PC를 산다면 무엇이 달라지나요?</h2>
+<p>이번 소식만으로 구매 계획을 뒤집을 이유는 크지 않습니다. 영향 크기가 공개되지 않았기 때문입니다. 중고로 12~14세대 PC를 산다면 판매자에게 BIOS 버전을 물어보고, 받은 뒤 최신 버전으로 맞추는 습관을 들이면 됩니다.</p>
+<p>최신 애로우레이크·루나레이크 제품은 하이퍼스레딩이 빠져 있어 이 항목과 무관합니다. 다만 하이퍼스레딩 유무만으로 성능을 판단하지 말고, 쓰려는 프로그램의 실제 벤치마크를 보고 고르세요.</p>
+
+<p>이 글의 정오표 번호, 해당 제품군, "No Fix" 표시, BIOS 완화 문구는 해외 IT 매체 보도를 2곳 이상 대조해 정리했습니다. 인텔 원문 PDF는 직접 열람하지 못했고, 매체마다 목록이 다른 제품은 '확인 필요'로 표시했습니다.</p>
+<p>오늘 5분만 내서 작업 관리자에서 CPU 이름을 확인하고, 메인보드나 노트북 제조사 지원 페이지에서 최신 BIOS 날짜를 비교해 보세요.</p>
+
+<h2>출처·참고</h2>
+<ul>
+<li><a href="https://notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html" target="_blank" rel="noopener">Notebookcheck — Intel finds Hyper-Threading bug affecting multiple Core CPU generations but has no fix for it</a></li>
+<li><a href="https://videocardz.com/newz/intel-confirms-hyper-threading-bug-affecting-12th-13th-14th-gen-core-and-core-ultra-cpus-no-fix-planned" target="_blank" rel="noopener">VideoCardz — Intel confirms Hyper-Threading bug affecting 12th, 13th, 14th Gen Core and Core Ultra CPUs, no fix planned</a></li>
+<li><a href="https://www.technology.org/2026/12/07/intel-hyper-threading-erratum-no-fix-adl095-rpl081-disable-ht/" target="_blank" rel="noopener">Technology.org — Intel Lists a Hyper-Threading Erratum With No Fix Across 12th to 14th Gen Core CPUs</a></li>
+<li><a href="https://www.blogspan.net/?p=105068" target="_blank" rel="noopener">Blogspan — 인텔 RPL081 하이퍼스레딩 정오표 관련 보도(독일어)</a></li>
+<li><a href="https://www.gsmgotech.com/2026/12/intel-confirms-hyper-threading-bug.html" target="_blank" rel="noopener">GSMGoTech — Intel Confirms Hyper-Threading Bug Affecting 12th, 13th and 14th Gen Core CPUs With No Fix Planned</a></li>
+</ul>
