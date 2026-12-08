@@ -2,14 +2,14 @@
 contentId: "bs-20261208-002"
 title: '접으면 11.5cm, 펴면 40cm 티타늄 자 MetraTi — 버니어·각도기·환산표를 한 몸에, 정가 199달러 킥스타터 정리'
 description: 'EyeQ가 킥스타터에 올린 티타늄 접이식 자 MetraTi는 접으면 4.55인치, 펴면 40cm다. 0.1mm 버니어, 180도 각도기, 단위 환산표를 넣었다. 확인된 사양과 가격, 확인이 필요한 부분, 한국 배송 상황을 정리했다.'
-pubDate: 2026-12-08
+pubDate: 2026-12-09
 thumbnail:
   url: "https://www.yankodesign.com/images/design_news/2026/12/663387/metra_ti_1.jpg"
   alt: '네 마디로 접히는 티타늄 접이식 자 MetraTi'
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/05/this-199-titanium-ruler-packs-a-vernier-a-protractor-and-a-conversion-chart-into-a-4-5-inch-fold/'
 
-status: draft
+status: published
 
 category: world
 tags:

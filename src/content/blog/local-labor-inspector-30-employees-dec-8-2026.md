@@ -2,14 +2,14 @@
 contentId: "bs-20261208-003"
 title: '12월 8일부터 시·도도 노동감독 — 30인 미만 사업장 사장님·직원이 알아둘 5가지'
 description: '「노동감독관 직무집행법」이 2026년 12월 8일 시행됐습니다. 고용노동부가 상시근로자 30인 미만 사업장 감독 권한 일부를 시·도에 넘기고, 서울·경기·전남광주·경남·제주 소속 지방노동감독관 30명이 2027년 4월까지 사업장 332곳을 감독합니다. 대상 선정 방식, 지방정부가 맡지 않는 업무, 사업주와 직원이 지금 챙길 일을 정리했습니다.'
-pubDate: 2026-12-08
+pubDate: 2026-12-09
 thumbnail:
   url: 'https://images.unsplash.com/photo-1676018366904-c083ed678e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080'
   alt: '작은 작업장에서 기계를 다루는 작업자(일반 사진, 특정 사업장과 무관)'
   creditName: 'Kato Blackmore'
   creditUrl: 'https://unsplash.com/@katoblackmore'
 
-status: draft
+status: published
 
 category: living
 tags:

@@ -2,14 +2,14 @@
 contentId: "bs-20261208-001"
 title: "MH370 수색 재개 — 실종 12년 9개월, 오션 인피니티 '못 찾으면 0원' 조건으로 남인도양 60일 탐색"
 description: "말레이시아 교통부가 2014년 실종된 말레이시아항공 MH370편 해저 수색이 12월 6일 다시 시작됐다고 확인했다. 오션 인피니티가 못 찾으면 한 푼도 받지 않고, 찾으면 7,000만 달러를 받는 조건이다. 수색 일정, 남은 구역, 2014년 이후 수색 역사, 아직 모르는 것을 정리했다."
-pubDate: 2026-12-08
+pubDate: 2026-12-09
 thumbnail:
   url: "https://images.unsplash.com/photo-1550188225-af2e1c2529b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
   alt: "수평선까지 이어진 잔잔한 바다(일반 자료 사진, 수색 해역이 아님)"
   creditName: "Fernando Jorge"
   creditUrl: "https://unsplash.com/@fx24"
 
-status: draft
+status: published
 
 category: world
 tags:
