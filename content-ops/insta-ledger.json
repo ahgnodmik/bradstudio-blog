@@ -641,5 +641,17 @@
   "why-only-now/delivered/202-this-199-titanium-ruler-packs-a-vernier-.json": {
     "contentId": "bs-20261208-002",
     "date": "2026-12-08"
+  },
+  "abroad-now/pending/2026-12-08-australia-post-woolworths-cyberattack.json": {
+    "contentId": "bs-20261209-001",
+    "date": "2026-12-09"
+  },
+  "why-only-now/delivered/204-omnifixo-a-different-design-approach-to-.json": {
+    "contentId": "bs-20261209-002",
+    "date": "2026-12-09"
+  },
+  "abroad-now/pending/2026-12-08-forever-chemicals-destruction-breakthrough.json": {
+    "skipped": "12월 신규 연구 확인 안 됨(ASU PNAS 연구는 10~11월 보도)",
+    "date": "2026-12-09"
   }
 }
