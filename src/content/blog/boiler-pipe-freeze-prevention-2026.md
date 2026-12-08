@@ -2,8 +2,8 @@
 contentId: "bs-20261208-002"
 title: '보일러 동파 예방 완전 가이드: 외출 전 설정·배관 보온·동파 시 응급조치'
 description: '한파 때 보일러 전원 플러그를 뽑거나 가스 밸브를 잠그면 동결방지 기능이 제대로 작동하지 않을 수 있습니다. 외출 전 체크리스트, 배관·계량기 보온, 한파특보 기준, 얼었을 때 응급조치와 신고처를 정리했습니다.'
-pubDate: 2026-12-08
-status: draft
+pubDate: 2026-12-09
+status: published
 
 category: living
 tags:
