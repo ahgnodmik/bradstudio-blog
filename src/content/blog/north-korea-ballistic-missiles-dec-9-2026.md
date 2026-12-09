@@ -9,7 +9,7 @@ thumbnail:
   creditName: "LR HULTS"
   creditUrl: "https://unsplash.com/@stluhdog"
 
-status: draft
+status: published
 
 category: world
 tags:

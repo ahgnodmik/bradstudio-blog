@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'arcticworks'
   creditUrl: 'https://unsplash.com/@arcticworks'
 
-status: draft
+status: published
 
 category: living
 tags:
