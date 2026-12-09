@@ -99,7 +99,6 @@ Adafruit 가이드는 인두 받침대가 화상과 책상 손상을 막는다�
 - Adafruit(납땜 가이드 도구 편): https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools
 - iFixit(납땜 장비 구매 가이드): https://www.ifixit.com/News/117404/buyers-guide-what-soldering-setup-do-you-actually-need
 - iFixit(납땜 입문 안내): https://www.ifixit.com/News/how-to-solder
-- Make 매거진(납땜 필수 공구 소개): https://makezine.com/article/home/toolbox-soldering-essentials/
 - 스탠퍼드대 환경보건안전(납땜 안전 자료): https://ehs.stanford.edu/wp-content/uploads/Soldering-Safety-Fact-Sheet.pdf
 - 일리노이대 안전 자료(납땜 안전): https://www.drs.illinois.edu/Page/SafetyLibrary/SolderingSafety
 - 서식스대(납땜 안전 지침): https://www.sussex.ac.uk/hso/documents/hs-g077-soldering-safety-guidance.pdf

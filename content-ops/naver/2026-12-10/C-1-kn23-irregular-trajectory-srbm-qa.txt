@@ -14,14 +14,15 @@ A. 로켓 힘으로 높이 솟은 뒤 대부분 구간을 관성으로 날아 �
 ■ Q2. '단거리' 탄도미사일은 어느 정도 거리를 말하나요?
 A. 흔히 사거리 1,000㎞ 미만을 단거리 탄도미사일(SRBM)로 부릅니다.
 영어 약자 SRBM은 Short-Range Ballistic Missile의 머리글자입니다.
-기준은 기관마다 조금씩 다를 수 있습니다.
+일본 방위성 방위백서 분류표와 국내 학술 자료가 같은 1,000㎞ 경계를 씁니다.
+하한선이나 '미만·이하' 표현은 자료마다 조금씩 다릅니다.
 12월 9일 미사일은 합참 발표로 800㎞ 이상 날았습니다(파이낸셜뉴스·서울경제).
 한반도 안에서는 어디든 닿을 수 있는 거리라서 단거리라도 위협 평가가 큽니다.
 
 ■ Q3. KN-23은 어떤 미사일인가요?
 A. 2019년 5월 처음 시험 발사된 북한의 단거리 탄도미사일입니다(CSIS·미들버리 비확산연구소).
 KN-23은 한미가 붙인 식별 이름입니다.
-북한은 '화성-11가' 계열로 부릅니다(CSIS·38노스).
+북한식 이름은 '화성-11가' 계열로 알려져 있습니다(38노스·아미레커그니션).
 러시아 이스칸데르-M과 겉모습이 비슷해 '북한판 이스칸데르'로 불립니다.
 미들버리 비확산연구소는 전체 형태는 닮았지만 세부 설계에서 자체 개발 흔적이 보인다고 분석했습니다.
 CSIS는 최대 사거리를 690㎞로 봅니다(확인 필요, 기관마다 수치가 다름).
@@ -86,6 +87,9 @@ A. 러시아가 우크라이나 공격에 사용했다는 보도와 분석이 �
 - 38노스(KN-23 기동성 평가 분석, 2026년 3월): https://www.38north.org/2026/03/assessing-the-maneuverability-of-north-koreas-kn-23-hwasong-11a-srbm/
 - 38노스(KN-23 실전 사용 분석, 2026년 8월): https://www.38north.org/2026/08/the-kn-23-goes-to-war-has-it-improved-north-koreas-missiles/
 - 38노스(북한 단거리 탄도미사일 탐지·요격 분석, 2020년): https://www.38north.org/2020/10/melleman100220/
+- 일본 방위성(방위백서 2026 탄도미사일 사거리 분류표 자료): https://www.mod.go.jp/j/press/wp/wp2026/backdata/zuhyo01031102.csv
+- 한국과학기술정보연구원 코리아사이언스(탄도미사일 분류 관련 학술 자료): https://koreascience.kr/article/CFKO201531751945742.pdf
+- 아미레커그니션(KN-23 화성-11가 제원 자료): https://armyrecognition.com/military-products/army/missiles/tactical-missiles/kn-23-hwasong-11ga-mobile-short-range-tactical-ballistic-missile-data
 - 일본 방위성(방위백서 북한 탄도미사일 관련 항목): https://www.mod.go.jp/j/press/wp/wp2025/html/n140603000.html
 - 지지통신(변칙 궤도·저고도 관련 보도): https://sp.m.jiji.com/english/show/14889
 - 세계일보(KN-23 고체연료 미사일 관련 해설 기사): https://www.segye.com/newsView/20261020517988
