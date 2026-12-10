@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/photography/insta360-snap-inspo-remote-bundle-vlogging-selfie-screen/'
 
-status: draft
+status: published
 
 category: world
 tags:

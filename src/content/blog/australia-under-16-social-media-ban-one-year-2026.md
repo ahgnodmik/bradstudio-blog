@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Shutter Speed"
   creditUrl: "https://unsplash.com/@shutter_speed_"
 
-status: draft
+status: published
 
 category: world
 tags:

@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Nguyen Dang Hoang Nhu'
   creditUrl: 'https://unsplash.com/@nguyendhn'
 
-status: draft
+status: published
 
 category: living
 tags:
