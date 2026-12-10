@@ -1,0 +1,88 @@
+제목: USB-C DP Alt Mode 뜻은? 내 폰 영상 출력 지원 확인법 Q&A 7문 7답 — 인스타360 스냅 호환 조건으로 풀어 보기
+
+셀피 스크린이나 휴대용 모니터를 사려는데 '안드로이드는 DP Alt Mode 지원 폰만 가능'이라는 문구에서 막혔다면, 질문 순서대로 읽어 보세요.
+
+DP Alt Mode는 12월 8일 나온 인스타360 스냅 인스포 번들(미국 119.99달러)의 호환 조건에도 들어 있는 말입니다. 공식 스토어는 아이폰 15 이후 모델과 'DP Alt Mode를 지원하는 USB-C 안드로이드'를 대상으로 적었습니다. 이 말이 무슨 뜻인지, 내 폰이 되는지 어떻게 알 수 있는지 원리부터 풀어 봅니다.
+
+■ Q1. DP Alt Mode는 무슨 뜻인가요?
+A. USB-C 단자로 디스플레이포트(DisplayPort) 영상 신호를 그대로 내보내는 방식입니다.
+정식 이름은 'USB Type-C용 DisplayPort 대체 모드(Alternate Mode)'입니다.
+DP는 DisplayPort의 약자입니다.
+단자 모양은 USB-C인데, 그 안의 선 일부를 영상 전송에 빌려 쓰는 개념입니다.
+디스플레이 표준 단체 VESA가 2014년 9월 22일 이 규격을 발표했습니다(VESA 보도자료, AnandTech).
+
+■ Q2. 어떻게 하나의 단자로 충전·데이터·영상을 다 보내나요?
+A. USB-C 안에 있는 고속 통로(레인) 4개 중 일부를 영상용으로 돌려 씁니다.
+VESA 발표에 따르면 1개, 2개, 4개 레인을 골라 쓸 수 있습니다.
+2개만 영상에 쓰면 나머지 2개로 USB 데이터를 계속 보냅니다.
+4개를 다 써도 USB 2.0 데이터는 별도 핀으로 유지됩니다(VESA 보도자료, Dell 지원 문서).
+그래서 선 하나로 영상과 전원, 데이터를 함께 다룰 수 있습니다.
+
+■ Q3. USB-C 포트가 있으면 다 영상이 나오나요?
+A. 아닙니다. 단자 모양이 같아도 영상 출력은 기기마다 따로 지원해야 합니다.
+USB-C는 '모양'의 이름이고, DP Alt Mode는 그 위에 얹는 '기능'입니다.
+여러 안내 자료가 보급형 안드로이드 폰 상당수가 USB-C를 쓰면서도 DP Alt Mode를 빼 두었다고 설명합니다(GL.iNet 문서, Actions Micro 안내 글).
+어댑터나 변환 케이블로 없는 영상 출력을 새로 만들 수는 없습니다.
+그래서 셀피 스크린 같은 유선 화면 기기는 폰 쪽 지원 여부가 먼저입니다.
+
+■ Q4. 아이폰은 어느 모델부터 되나요?
+A. USB-C로 바뀐 아이폰 15부터 디스플레이포트 출력을 지원합니다.
+MacRumors와 9to5Mac은 아이폰 15 전 모델이 USB-C로 최대 4K HDR 영상을 외부 화면에 내보낸다고 보도했습니다.
+라이트닝 단자를 쓰던 아이폰 14 이전 모델은 이 방식이 아닙니다.
+다만 영상 출력이 된다고 모든 액세서리와 맞는 것은 아닙니다.
+인스타360 공식 스토어는 아이폰 16e, 17e, 아이폰 에어를 스냅 호환 목록에서 뺐습니다.
+제외 이유는 공식 자료에서 찾지 못했습니다(확인 필요).
+
+■ Q5. 안드로이드 폰은 어떻게 확인하나요?
+A. 제조사 공식 사양표에서 '외부 디스플레이', '영상 출력', 'DisplayPort' 같은 단어를 찾는 것이 첫 단계입니다.
+확인 순서는 이렇게 잡으면 됩니다.
+1) 설정 > 휴대전화 정보에서 정확한 모델명을 봅니다.
+2) 제조사 홈페이지 사양표에서 '외부 디스플레이', 'DP Alt Mode', 'DeX' 같은 표현을 찾습니다.
+3) 쓰려는 기기(예: 인스타360 스냅)의 공식 호환 목록에 모델명이 있는지 봅니다.
+4) 가능하면 USB-C 영상 케이블로 모니터나 TV에 직접 연결해 화면이 뜨는지 시험합니다.
+갤럭시는 삼성 덱스(DeX) 지원 여부가 힌트가 됩니다.
+삼성 지원 페이지에는 덱스 외부 디스플레이 연결 문제 해결 안내가 있습니다.
+USB 정보 확인 앱만으로는 영상 출력 지원을 확실히 판단하기 어렵다는 지적도 있습니다.
+
+■ Q6. 같은 폰인데 업데이트로 지원이 바뀌기도 하나요?
+A. 그렇습니다. 하드웨어는 되는데 소프트웨어에서 막아 둔 사례가 있습니다.
+구글 픽셀 8과 8 프로가 대표적입니다.
+Android Authority와 Notebookcheck는 픽셀 8 시리즈가 하드웨어로는 DP Alt Mode를 갖췄지만 꺼져 있다가, 2024년 6월 업데이트로 켜졌다고 보도했습니다.
+그래서 오래된 후기만 보고 판단하지 말고, 최신 소프트웨어 상태를 기준으로 확인하세요.
+
+■ Q7. 영상 출력이 되면 스냅은 무조건 잘 붙나요?
+A. 아닙니다. 영상 출력과 '물리적으로 붙는지'는 별개입니다.
+인스타360 매뉴얼은 일부 갤럭시·샤오미 폰이 화면과 터치는 되지만 몸체 구조 때문에 스냅이 딱 붙지 않는다고 적었습니다.
+카메라 섬 모양, 케이스 두께도 영향을 줍니다.
+리모컨 줌 같은 기능은 폰 모델과 카메라 앱마다 지원 범위가 다릅니다.
+
+■ 한눈에 정리
+- DP Alt Mode = USB-C 단자로 디스플레이포트 영상을 내보내는 기능
+- 발표: VESA, 2014년 9월 22일
+- 아이폰: 15부터 USB-C 영상 출력 지원(스냅은 16e·17e·에어 제외)
+- 안드로이드: 모델마다 다름, 보급형은 빠진 경우가 많음
+- 확인법: 사양표 → 공식 호환 목록 → 실제 연결 시험
+- 스냅 인스포 번들: 미국 119.99달러, 국내 출시·가격 미확정
+- 한국 공식몰: 조명 포함 스냅 단품 143,000원 표기
+
+■ 지금 해 볼 일
+내 폰 모델명을 적고 제조사 사양표에서 '외부 디스플레이' 항목을 찾아보세요.
+집에 USB-C 영상 케이블과 모니터가 있다면 5분이면 직접 시험할 수 있습니다.
+
+※ 12월 10일 기준으로 VESA 보도자료, Dell 지원 문서, AnandTech, MacRumors, 9to5Mac, Android Authority, Notebookcheck, 삼성 지원 페이지, GL.iNet·Actions Micro 안내 글, 인스타360 공식 스토어·매뉴얼을 검색 결과로 대조했습니다. 원문 일부는 직접 열지 못해 검색 요약으로 확인했습니다. 규격 발표일, 레인 구조, 아이폰 15 영상 출력, 픽셀 8 업데이트, 스냅 호환 조건은 2곳 이상에서 일치했습니다. 아이폰 16e·에어 제외 이유는 확인 필요, 번들 국내 출시는 미확정입니다.
+
+■ 출처·참고
+- VESA(USB Type-C용 DisplayPort 대체 모드 발표 보도자료): https://vesa.org/featured-articles/vesa-brings-displayport-to-new-usb-type-c-connector/
+- AnandTech(DisplayPort Alternate Mode for USB Type-C 발표 보도): https://www.anandtech.com/show/8558
+- Dell 지원(USB-C 디스플레이포트 안내 문서): https://www.dell.com/support/kbdoc/en-us/000141328/displayport-over-usb-type-c
+- Tom's Hardware(USB Type-C 디스플레이포트 도입 보도): https://www.tomshardware.com/news/displayport-alt-mode-superspeed-usb-3.1-video,27731.html
+- MacRumors(아이폰 15 디스플레이포트 4K HDR 출력 보도): https://www.macrumors.com/2023/09/13/all-iphone-15-models-support-displayport/
+- 9to5Mac(아이폰 15 USB-C 외부 디스플레이 관련 보도): https://9to5mac.com/2023/09/16/iphone-15-usb-c-external-displays/
+- Android Authority(픽셀 8 디스플레이 출력 관련 보도): https://www.androidauthority.com/google-pixel-8-display-output-3424412
+- Notebookcheck(픽셀 8 USB-C 모니터 지원 업데이트 보도): https://www.notebookcheck.com/Feature-Drop-Juni-2024-Google-Pixel-8-unterstuetzt-endlich-Monitore-ueber-USB-C-Neuerungen-auch-fuer-aeltere-Pixel.846975.0.html
+- 삼성전자 미국 지원(삼성 덱스 외부 디스플레이 문제 해결 안내): https://www.samsung.com/us/support/troubleshoot/TSG10001535/
+- GL.iNet 문서(USB-C 포트 DP Alt Mode 확인 방법): https://docs.gl-inet.com/kvm/en/tutorials/how_to_check_usb-c_port_dp_alt_mode/
+- Actions Micro(USB-C DP Alt Mode 호환 확인 안내 글): https://www.actions-micro.com/blog/post/15513/how-to-check-usb-c-dp-alt-mode-compatibility-on-your-devices-the-complete-guide
+- Insta360 미국 공식 스토어(스냅 호환 목록): https://store.insta360.com/us/product/snap
+- Insta360 한국 공식 스토어(스냅 상품 페이지): https://store.insta360.com/kr/product/snap
+- Insta360 온라인 매뉴얼(스냅 서드파티 앱 호환 항목): https://onlinemanual.insta360.com/snap/en-us/specs/compatibility-thirdparty-app
