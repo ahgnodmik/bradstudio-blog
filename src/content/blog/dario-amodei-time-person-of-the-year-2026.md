@@ -95,6 +95,12 @@ sources:
   - title: "Anthropic IPO: Claude Maker Opens at $111.50 in Record Nasdaq Debut — TechRepublic"
     url: "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/"
     accessedAt: 2026-12-12
+  - title: "Time unveils 2025 Person of the Year, a group dubbed Architects of AI — NBC News"
+    url: "https://www.nbcnews.com/pop-culture/pop-culture-news/time-unveils-2025-person-year-group-dubbed-architects-ai-rcna248614"
+    accessedAt: 2026-12-12
+  - title: "Person of the Year 2024 shortlist — TIME"
+    url: "https://time.com/7200122/person-of-the-year-2024-shortlist"
+    accessedAt: 2026-12-12
   - title: "Time's Person of the Year for 2026 Odds & Predictions — Kalshi"
     url: "https://kalshi.com/markets/kxtime/times-person-of-the-year/kxtime-26"
     accessedAt: 2026-12-12
@@ -179,11 +185,11 @@ seo:
 
 타임은 2025년 12월 11일 'AI 설계자들'을 올해의 인물로 뽑았다(CBS News·Fortune). 표지에는 젠슨 황, 일론 머스크, 리사 수, 마크 저커버그, 샘 올트먼, 아모데이 등이 함께 등장했다. 그때 아모데이는 여러 명 중 한 명이었다.
 
-올해는 단독이다. 산업 전체가 아닌 한 기업의 수장을 골랐다는 점이 차이다. 타임은 보통 개인을 뽑지만 단체나 개념을 고른 적도 있다. 1982년 '컴퓨터', 2006년 '당신(You)'이 대표 사례다(CBS News·Fortune).
+올해는 단독이다. 산업 전체가 아닌 한 기업의 수장을 골랐다는 점이 차이다. 타임은 보통 개인을 뽑지만 단체나 개념을 고른 적도 있다(CBS News·NBC News).
 
 ## 다른 후보는 누구였나
 
-타임이 2026년 공식 최종 후보 명단을 냈는지는 확인되지 않았다(미확정). 2024년에는 후보 10명을 미리 공개했지만, 올해 명단은 검색되지 않았다.
+타임이 2026년 공식 최종 후보 명단을 냈는지는 확인되지 않았다(미확정). 2024년에는 후보 10명을 미리 공개했지만(TIME), 올해 명단은 검색되지 않았다.
 
 발표 전 예측시장은 다른 결과를 점쳤다. 칼시(Kalshi)와 오즈피디아 등에서는 조란 맘다니 뉴욕시장이 유력 후보로 꼽혔다(Kalshi·Oddspedia). 레오 14세 교황, 도널드 트럼프 대통령도 거론됐다. 이는 거래자들의 베팅일 뿐 타임의 공식 후보가 아니다.
 
@@ -191,7 +197,7 @@ seo:
 
 평가는 나뉜다. 언론 전문 매체 포인터(Poynter)는 칼럼에서 이번 선정을 "흥미로운 선택"이라고 표현했다. 일부 논평은 공동창업자 다니엘라 아모데이 사장 등 다른 구성원 대신 한 명만 조명했다는 점을 비판했다(확인 필요). AI의 위험을 경고해 온 인물이 동시에 가장 빠르게 AI를 키우는 회사를 이끈다는 모순도 꾸준히 지적된다.
 
-이번 선정은 '영예'가 아니라 '영향력'의 기준이다. 타임은 좋든 나쁘든 한 해에 가장 큰 영향을 준 인물을 뽑는다고 밝혀 왔다. 선정 자체가 앤스로픽이나 아모데이의 판단을 옳다고 인정한 것은 아니다.
+올해의 인물은 한 해 세계에 가장 큰 영향을 준 개인이나 집단, 개념을 고르는 자리다. 선정 자체가 앤스로픽이나 아모데이의 판단을 옳다고 인정한 것은 아니다.
 
 AI가 내 일과 생활에 어떤 영향을 주는지 궁금하다면, 오늘 타임 커버스토리 원문을 직접 읽어 보자. 그리고 지금 쓰는 AI 서비스의 이용약관에서 데이터 활용 항목을 5분만 확인해 보자.
 
