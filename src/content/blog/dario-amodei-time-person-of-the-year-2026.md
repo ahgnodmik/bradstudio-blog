@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Danny Greenberg"
   creditUrl: "https://unsplash.com/@by_danny_g"
 
-status: draft
+status: published
 
 category: world
 tags:

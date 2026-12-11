@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/11/keychron-b0-max-adds-a-number-pad-to-your-desk-only-when-you-need-it/'
 
-status: draft
+status: published
 
 category: world
 tags:
