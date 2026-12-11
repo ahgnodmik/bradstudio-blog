@@ -7,7 +7,6 @@
 ■ Q1. 타임 올해의 인물 선정 기준은 무엇인가요?
 A. 한 해 동안 가장 큰 영향을 준 대상입니다. 그 영향이 좋은 쪽이든 나쁜 쪽이든 상관없습니다.
 타임은 자체 설명 기사에서 편집진이 '좋든 나쁘든(for better or for worse)' 그해 가장 큰 영향을 준 사람을 고른다고 적었습니다(TIME 올해의 인물 상식 기사).
-2001년 당시 타임 편집장도 같은 취지로 설명했다고 여러 정리 자료가 전합니다.
 핵심 단어는 '영향력'입니다.
 도덕적 평가나 인기 순위와는 다른 기준입니다.
 
@@ -15,7 +14,7 @@ A. 한 해 동안 가장 큰 영향을 준 대상입니다. 그 영향이 좋은
 A. 타임 편집진입니다.
 타임은 매년 독자 투표를 열지만, 최종 결정은 편집진이 내린다고 투표 안내문에 직접 적어 둡니다(TIME 2018 독자 투표 안내·결과 기사).
 투표 결과는 독자가 누구를 중요하게 봤는지 보여 주는 참고 자료라는 설명입니다.
-2016년 독자 투표 1위는 버니 샌더스였지만 편집진은 다른 사람을 골랐습니다(Times of Israel·Bustle).
+2015년 독자 투표 1위는 버니 샌더스였지만 편집진은 앙겔라 메르켈 독일 총리를 골랐습니다(TIME·ABC7).
 심사 과정은 공개되지 않습니다.
 그래서 언론은 이 과정을 '비공개 절차'로 묘사하곤 합니다.
 
@@ -29,7 +28,7 @@ A. 타임 2007년 기사에서 나왔습니다.
 ■ Q4. 정말 나쁜 영향을 준 인물도 뽑혔나요?
 A. 네. 대표 사례가 1938년 아돌프 히틀러입니다.
 여러 역대 목록과 해설 기사가 히틀러와 스탈린의 선정을 '영예가 아니다'의 근거로 듭니다.
-1979년 이란의 호메이니 선정 뒤에는 독자 반발이 컸다는 분석도 있습니다(Fortune 칼럼).
+1979년 이란의 호메이니 선정 뒤 독자 반발이 컸다는 칼럼도 있습니다(Fortune 칼럼, 단일 출처라 확인 필요).
 이런 사례 때문에 타임은 영향력 기준을 거듭 설명해 왔습니다.
 그래도 대중은 여전히 '수상'처럼 받아들인다는 지적이 꾸준합니다(The Ringer·The Week).
 
@@ -74,7 +73,8 @@ A. 'AI가 올해 뉴스를 가장 크게 움직였고, 그 중심에 이 사람�
 - TIME(올해의 인물 상식 정리 기사): https://time.com/4586372/time-person-of-the-year-facts/
 - TIME(2018 독자 투표 안내): https://time.com/5454447/person-of-the-year-2018-poll/
 - TIME(2018 독자 투표 결과): https://time.com/5454449/person-of-the-year-2018-poll-results/
-- Times of Israel(2015~2016 독자 투표 샌더스 1위 보도): https://www.timesofisrael.com/time-readers-choose-bernie-sanders-as-person-of-the-year/
+- TIME(2015 독자 투표 샌더스 1위 기사): https://time.com/4137173/bernie-sanders-time-person-of-the-year-poll-win
+- ABC7(2015 올해의 인물 메르켈 선정 보도): https://abc7.com/post/angela-merkel-is-times-2015-person-of-the-year/1115427/
 - Fortune(올해의 인물 선정 관련 칼럼): https://fortune.com/2010/11/15/why-steve-jobs-will-not-be-time-magazines-person-of-the-year
 - The Ringer(올해의 인물 명칭 논쟁 칼럼): https://www.theringer.com/2017/12/5/16739248/time-person-of-the-year-award
 - 기네스 세계기록(첫 사물 선정 기록): https://www.guinnessworldrecords.com/world-records/603388-first-time-person-of-the-year-inanimate-object

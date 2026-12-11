@@ -20,12 +20,12 @@
 - '2028년 ○월 ○일': 날짜 확정
 
 위쳐4는 첫 번째 경우입니다.
-CD 프로젝트 레드는 2028년을 목표로 한다고만 밝혔습니다(RPG Site·Engadget 보도).
+CD 프로젝트 레드는 2028년을 목표로 한다고만 밝혔습니다(RPG Site·GameSpot 보도).
 '출시일 공개'라는 제목을 보면 이 구분부터 해 보세요.
 
 ■ 2단계: 플랫폼은 스토어 페이지로 교차 확인
 위쳐4는 시상식 뒤 스토어 페이지가 열렸다고 보도됐습니다.
-보도에 나온 PC 판매처는 GOG, 스팀, 에픽게임즈 스토어, 배틀넷입니다.
+PC 판매처로 GOG, 스팀, 에픽게임즈 스토어, 배틀넷을 전한 보도가 있습니다. 이 목록은 한 곳에서만 확인돼 '확인 필요'로 둡니다.
 콘솔은 PS5와 Xbox Series X|S입니다.
 PS4, Xbox One, 닌텐도 스위치2 판은 언급되지 않았습니다.
 
@@ -85,12 +85,11 @@ PS4, Xbox One, 닌텐도 스위치2 판은 언급되지 않았습니다.
 ■ 지금 할 일
 오늘 내가 쓰는 기기의 스토어 앱을 열고 'The Witcher 4'를 검색해 찜하기를 눌러 두세요. 바이오쇼크는 스토어 페이지가 열릴 때까지 2K 공식 채널을 팔로우해 두면 됩니다.
 
-이 글은 12월 11일 기준 RPG Site·GameSpot·Engadget·VGC·PC Gamer 보도를 대조해 정리했습니다. 날짜·플랫폼은 발표 이후 바뀔 수 있으니 구매 전 공식 스토어에서 다시 확인하세요.
+이 글은 12월 11일 기준 RPG Site·GameSpot·VGC·PC Gamer 보도를 대조해 정리했습니다. 날짜·플랫폼은 발표 이후 바뀔 수 있으니 구매 전 공식 스토어에서 다시 확인하세요.
 
 ■ 출처·참고
 - RPG Site(위쳐4 트레일러·스토어 페이지 보도): https://www.rpgsite.net/news/21919-cd-projekt-red-shares-world-on-brink-cinematic-trailer-for-the-witcher-4-store-pages-now
 - GameSpot(위쳐4 트레일러 보도): https://www.gamespot.com/articles/the-witcher-4-trailer-reveals-a-bloody-lady-gaga-and-ciris-new-bff/
-- Engadget(게임 어워드 2026 라이브 블로그): https://www.engadget.com/2341735/the-game-awards-2026-live-blog/
 - VGC(바이오쇼크 메멘토 모리 공개 보도): https://www.videogameschronicle.com/news/bioshock-menento-mori-finally-revealed-at-the-game-awards/
 - PC Gamer(바이오쇼크 신작·리메이크 공개 보도): https://www.pcgamer.com/games/fps/the-next-bioshock-game-and-a-complete-ground-up-remake-of-the-original-revealed-at-the-game-awards/
 - Game Informer(게임 어워드 2026 발표작 정리): https://gameinformer.com/the-game-awards-2026/2026/12/11/heres-every-announcement-from-the-game-awards-2026-from-bioshock
