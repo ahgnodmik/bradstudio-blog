@@ -1,0 +1,79 @@
+제목: 아라고나이트 포화도 보는 법 6단계 — NOAA 해양 산성화 데이터에서 pH·Ω 숫자 직접 읽기
+
+남극해 산성화 뉴스를 보고 '그래서 지금 바다 숫자가 얼마인데?'가 궁금했다면, 공개 데이터로 직접 확인하는 순서를 따라와 보세요.
+
+아라고나이트 포화도 보는 법은 생각보다 단순합니다. 어디서 숫자를 찾고, 어떤 단위인지, 어떤 기준선과 비교하는지만 알면 됩니다. 이 글은 NOAA(미국 해양대기청) 공개 자료를 중심으로 6단계로 정리했습니다. 프로그램 설치 없이 웹브라우저만으로 시작할 수 있습니다.
+
+■ 시작 전에: 꼭 알아야 할 숫자 3개
+- pH: 산성·알칼리성 정도. 현재 바다 평균은 약 8.1로, 여전히 약알칼리성입니다(NOAA PMEL).
+- pCO2: 바닷물 속 이산화탄소 분압. 단위는 μatm(마이크로기압)입니다. 높을수록 이산화탄소가 많이 녹아 있다는 뜻입니다.
+- Ωar(아라고나이트 포화도): 1보다 크면 껍데기를 만들기 유리하고, 1보다 작으면 녹는 쪽이 우세합니다.
+NOAA 지표 해설 페이지도 이 세 가지를 해양 산성화 핵심 지표로 묶어 설명합니다.
+
+■ 1단계. NOAA 해양 산성화 데이터 입구 찾기
+NOAA 해양산성화 프로그램(OAP) 누리집에 'Ocean Acidification Data' 안내 페이지가 있습니다.
+이 페이지에서 계류 관측소, 선박 관측, 데이터 보관소로 가는 길을 한 번에 볼 수 있습니다.
+처음이라면 이 페이지를 출발점으로 즐겨찾기해 두세요.
+검색창에 '해양 산성화 데이터 NOAA'보다 'NOAA ocean acidification data'로 찾는 편이 빠릅니다.
+
+■ 2단계. 그림으로 먼저 보기: NOAA 지표 대시보드
+숫자 표가 부담스럽다면 그래프부터 보세요.
+NOAA 에코워치(EcoWatch)의 해양 산성화 화면은 pCO2, pH, 아라고나이트 포화도 지표를 그래프로 보여 줍니다.
+그래프를 볼 때는 세로축 단위를 먼저 확인하세요.
+pH 그래프는 0.01 단위의 작은 변화도 크게 그려질 수 있습니다.
+축 범위가 7.9~8.2처럼 좁으면 작은 변화가 가파른 절벽처럼 보입니다.
+
+■ 3단계. 장기 추세 보기: 하와이 관측 기록
+해양 pH의 장기 변화를 볼 때 자주 인용되는 기록이 하와이 해양 시계열 관측(HOT)입니다.
+미국 환경보호청(EPA)의 '해양 산성도' 기후 지표 페이지가 하와이 기록을 관측소 자료 중 하나로 씁니다.
+EPA 페이지에서는 그래프와 함께 원자료 위치도 안내합니다.
+여기서 볼 것은 '해마다 오르내림'이 아니라 '수십 년 기울기'입니다.
+한두 해 값만 비교하면 계절·해류 변화에 속기 쉽습니다.
+
+■ 4단계. 원자료 받기: NCEI의 OCADS
+직접 숫자를 내려받고 싶다면 NOAA 국립환경정보센터(NCEI)의 OCADS로 갑니다.
+OCADS는 해양 탄소·산성화 자료 보관 시스템입니다.
+연구선, 상선, 무인 관측 장비가 모은 화학·물리·생물 자료를 함께 관리합니다(NCEI·NOAA 안내).
+자료 목록에서 변수 이름을 확인하세요. pH, 아라고나이트(aragonite), 오메가(Omega·Ω)라는 단어가 들어간 항목이 핵심입니다.
+아라고나이트 포화도는 대개 직접 잰 값이 아니라 탄산계 측정값으로 계산한 값입니다. 메타데이터의 'calculated' 표기를 확인하세요.
+
+■ 5단계. 남극해 숫자 보기: SOCCOM 부이 자료
+이번 남극해 산성화 보도의 근거가 된 것은 SOCCOM 자동 관측 부이입니다.
+최신 자료는 NOAA 폴라워치(PolarWatch) ERDDAP에서 받을 수 있습니다. SOCCOM과 UW-MBARI 부이의 예비 실시간 자료, 묶음 스냅숏 자료가 올라와 있습니다.
+미국 UC샌디에이고 도서관 아카이브에는 과거 스냅숏이 남아 있습니다. 다만 2022년 5월 이후 새 자료는 이곳에 올라오지 않는다고 안내돼 있습니다.
+SOCCOM 연구진의 품질관리 논문은 보정 전 원자료를 그대로 과학 분석에 쓰지 말라고 권합니다.
+그래서 일반 독자는 '조정값(adjusted)' 항목이나 품질관리를 거친 스냅숏을 보는 편이 안전합니다.
+
+■ 6단계. 숫자를 기준선과 비교하기
+숫자를 찾았다면 아래 기준과 대조하세요.
+- Ωar 1 미만: 아라고나이트가 녹는 방향이 우세한 물
+- Ωar 1 안팎: 익족류 실험에서 녹는 과정이 성장보다 우세해지기 시작한 구간(PLoS ONE 2014 실험)
+- pH 0.1 하락: 산업혁명 이후 표층 평균 변화 폭(NOAA PMEL)
+- 남극해 표층 pH 10년에 약 0.02 하락: 부이 자료 분석 결과(JGR 오션스 2023)
+같은 지점이라도 겨울과 여름, 표층과 수백 m 아래 값이 다릅니다. 비교할 때는 계절과 수심을 맞추세요.
+
+■ 자주 하는 실수 4가지
+- 한 번의 관측값을 추세로 읽는 실수
+- pH 숫자가 8 이상이라 '아직 알칼리성이니 괜찮다'고 보는 실수. 문제는 절대값보다 탄산이온 감소 방향입니다.
+- 연안 자료를 먼바다 자료와 같은 잣대로 보는 실수. 한국 연안 연구(바이오지오사이언스 2025)는 연안 pH가 용존산소 같은 지역 요인에 크게 흔들린다고 보고했습니다.
+- 계산값(Ω)을 실측값으로 오해하는 실수
+
+■ 지금 할 일
+오늘 NOAA 에코워치 해양 산성화 화면을 열고 pH 그래프 하나를 골라 세로축 범위와 관측 기간을 메모해 보세요. 다음 산성화 뉴스가 나올 때 그 숫자와 바로 비교할 수 있습니다.
+
+이 글은 12월 12일 기준 NOAA·NCEI·EPA 공개 페이지와 SOCCOM 관련 기관 자료, 학술 논문 페이지를 대조해 정리했습니다. 각 사이트의 메뉴 이름과 화면 구성은 바뀔 수 있습니다.
+
+■ 출처·참고
+- NOAA OAP(해양 산성화 데이터 안내): https://oceanacidification.noaa.gov/ocean-acidification-data
+- NOAA OAP(해양 산성화 지표 해설): https://oceanacidification.noaa.gov/oa-indicators-explained/
+- NOAA EcoWatch(해양 산성화 지표): https://ecowatch.noaa.gov/thematic/ocean-acidification
+- NOAA NCEI(해양 탄소·산성화 데이터 시스템 OCADS): https://ncei.noaa.gov/products/ocean-carbon-acidification-data-system
+- NOAA NODC(OCADS 입구): https://www.nodc.noaa.gov/ocads
+- 미국 환경보호청 EPA(기후변화 지표: 해양 산성도): https://epa.gov/climate-indicators/climate-change-indicators-ocean-acidity
+- NOAA PolarWatch ERDDAP(SOCCOM 부이 자료): https://polarwatch.noaa.gov/erddap/tabledap/SOCCOM_BGC_Argo
+- UC San Diego 도서관(SOCCOM 부이 자료 아카이브): https://library.ucsd.edu/dc/collection/bb4473712z
+- NSF PAR(SOCCOM 부이 자료 스냅숏 기록): https://par.nsf.gov/biblio/10702050-soccom-go-bgc-float-data-snapshot-southern-ocean-carbon-climate-observations-modeling-soccom-global-ocean-biogeochemistry-go-bgc-biogeochemical-argo-float-data-archive
+- NOAA PMEL(해양 산성화란): https://pmel.noaa.gov/co2/story/What+is+Ocean+Acidification%3F
+- PMC(익족류 용해·석회화 실험 논문): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186832/
+- Wiley JGR Oceans(부이로 본 남극해 산성화 논문): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JC019530
+- Biogeosciences(한국 연안 pH 변동 논문): https://bg.copernicus.org/articles/22/675/2025/
