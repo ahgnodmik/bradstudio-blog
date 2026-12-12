@@ -1,0 +1,86 @@
+제목: 남극해 산성화, 겨울 바다가 '껍데기 녹는 선'에 다가선다는 보도 — 익족류 위기와 확인된 사실 정리
+
+남극해 산성화가 껍데기를 녹이는 수준에 다가섰다는 소식이 나왔는데, 어디까지가 확인된 사실인지 헷갈린다면 이 글로 정리해 보세요.
+
+■ 이번 소식 한 줄 요약
+미국 과학 매체 사이언스(Science)는 남극해 일부 해역이 몇 년 안에 겨울철 '아라고나이트 불포화' 상태에 들어설 수 있다는 연구 발표를 보도했습니다.
+발표자는 미국 몬터레이베이 수족관 연구소(MBARI)의 켄 존슨 연구원입니다.
+발표 무대는 미국 지구물리학회(AGU) 연례 학술대회입니다.
+올해 AGU 연례 학술대회는 2026년 12월 7~11일 미국 샌프란시스코에서 열렸습니다(AGU 공식 안내·OCB 학회 일정표).
+보도에 따르면 존슨 연구원은 "앞으로 4년 안에 그 지점에 도달한다"는 취지로 말했고, 시점은 2030년 무렵으로 소개됐습니다.
+다만 이 내용을 전한 매체는 이번 검색에서 사이언스 한 곳만 확인됐습니다. 정식 논문이 아니라 학회 발표라는 점도 기억해 두세요.
+그래서 '2030년 무렵'이라는 시점은 이 글에서 확인 필요로 표시합니다.
+
+■ 무엇을 근거로 한 분석인가: SOCCOM 부이
+분석 자료는 남극해를 떠다니며 바닷물을 재는 자동 관측 부이(플로트)입니다.
+미국이 지원하는 남극해 탄소·기후 관측 사업 'SOCCOM'이 이 부이들을 운영합니다.
+MBARI는 존슨 연구원이 SOCCOM 부이의 pH·질산염 센서를 설계한 연구진을 이끈다고 소개합니다.
+사이언스 보도에 따르면 부이는 아라고나이트를 직접 재지 않습니다. 연구진은 pH와 다른 측정값을 조합해 아라고나이트 농도를 계산했습니다.
+같은 부이 자료를 쓴 2023년 논문(JGR 오션스, 마즐로프 외)은 남극해 표층 pH가 여러 해역에서 10년에 약 0.02씩 낮아지는 추세를 보고했습니다(Wiley 논문 페이지·NOAA 기관 저장소).
+
+■ 아라고나이트 포화도란 무엇인가
+아라고나이트는 탄산칼슘의 한 형태입니다.
+익족류 같은 작은 바다 달팽이, 굴 유생이 이 광물로 껍데기를 만듭니다.
+포화도(Ω, 오메가)가 1보다 크면 껍데기를 만들기 유리한 물입니다.
+1보다 작으면 '불포화' 상태로, 화학적으로 녹는 방향이 우세해집니다.
+2014년 실험 연구(PLoS ONE, 베드나르셰크 외)에서는 Ω가 1.0 안팎일 때 이미 녹는 과정이 껍데기 성장보다 우세해졌습니다(미국 국립보건원 PMC·NOAA PMEL 소개).
+'임계점'이라는 표현은 이 Ω=1 선을 가리킵니다.
+
+■ 남극해 익족류, 이미 녹은 사례가 있다
+2012년 네이처 지오사이언스 논문은 남극해에서 살아 있는 채로 잡은 익족류 껍데기가 심하게 녹은 사례를 보고했습니다.
+표본은 2008년 초 스코샤해에서 채집했습니다(네이처·영국 NERC 저장소·NOAA PMEL).
+NOAA PMEL은 이 연구를 남극해에서 사람이 배출한 이산화탄소가 바다 달팽이 껍데기를 녹인다는 첫 증거로 소개했습니다.
+2026년 리몰로지 앤 오셔노그래피 논문은 남극해 익족류 일부가 겨울~봄에 더 깊은 302~525m 수심에서 껍데기를 만든다고 보고했습니다(Wiley·국제 해양산성화 정보센터 OA-ICC).
+깊은 물일수록 포화도가 낮아 위험에 더 가깝다는 뜻입니다.
+
+■ '2030년'은 새로운 숫자일까
+아닙니다. 비슷한 전망은 이전 연구에도 있었습니다.
+2015년 네이처 기후변화 논문은 남극해 표층에서 계절성 아라고나이트 불포화가 2030년 무렵부터 나타나고, 2035년부터 범위와 기간이 빠르게 늘 수 있다고 전망했습니다(네이처·리서치게이트 논문 페이지).
+2008년 PNAS 논문은 대기 이산화탄소 450ppm 무렵을 남극해의 전환점으로 보고, 겨울철 불포화 시작을 2030~2038년 사이로 계산했습니다.
+이번 발표가 주목받는 이유는 모델 전망이 아니라 실제 부이 관측으로 같은 방향을 짚었다는 점입니다. 다만 이 부분은 정식 논문 공개 뒤 다시 확인해야 합니다.
+
+■ 전 지구 해양 산성화는 어디까지 왔나
+NOAA는 바다가 대기로 배출된 이산화탄소의 약 30%를 흡수한다고 설명합니다.
+산업혁명 이후 표층 바닷물 pH는 약 0.1 낮아졌습니다(NOAA PMEL·한국해양과학기술원 연구진 논문).
+pH는 로그 척도라 0.1 차이가 산성도 약 26~30% 증가에 해당합니다.
+2025년 글로벌 체인지 바이올로지 논문(핀들레이 외, 영국 플리머스 해양연구소)은 해양 산성화가 '행성 경계'를 넘었다고 결론 내렸습니다.
+스톡홀름 회복력센터는 2025년 해양 산성화를 일곱 번째로 경계를 넘은 항목으로 평가했습니다.
+
+■ 핵심 수치 표
+- 바다의 이산화탄소 흡수 비율: 약 30%(NOAA)
+- 산업혁명 이후 표층 pH 변화: 약 -0.1
+- 남극해 표층 pH 추세(부이 관측): 10년에 약 -0.02
+- 껍데기 녹는 기준선: 아라고나이트 포화도 Ω=1
+- 겨울철 불포화 진입 전망: 2030년 무렵(이번 보도, 확인 필요) / 2030년 전후(2015년 모델 연구)
+
+■ 아직 확인이 필요한 것
+첫째, 이번 발표의 정식 논문 제목과 게재 학술지입니다. 검색으로는 찾지 못했습니다.
+둘째, 불포화가 시작될 정확한 해역과 수심입니다.
+셋째, 펭귄·고래까지 이어지는 먹이사슬 영향의 크기입니다. 이 부분은 과학계에서도 추정 단계라 수치로 단정할 수 없습니다.
+넷째, 일부 해외 매체가 언급한 부이 관측 사업의 예산 변화입니다. 한 곳에서만 보여 이 글에서는 다루지 않았습니다.
+
+■ 지금 할 일
+오늘 NOAA 해양산성화 프로그램 누리집(oceanacidification.noaa.gov)에서 'Ocean Acidification Data' 메뉴를 즐겨찾기해 두세요. 정식 논문이 나오면 같은 자료로 수치를 직접 대조할 수 있습니다.
+
+이 글은 12월 12일 기준 사이언스 보도와 MBARI·NOAA·AGU 자료, 관련 학술 논문 페이지를 대조해 정리했습니다. 2030년 시점처럼 한 곳에서만 확인된 내용은 '확인 필요'로 표시했습니다.
+
+■ 출처·참고
+- Science(남극해 껍데기 용해 임계점 근접 보도): https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold
+- MBARI(켄 존슨 연구원 소개): https://www.mbari.org/person/ken-johnson/
+- MBARI(SOCCOM 부이 화학 센서 소개): https://www.mbari.org/news/chemical-sensors-built-at-mbari-to-provide-unprecedented-view-of-southern-ocean/
+- AGU(2026 연례 학술대회 안내): https://www.agu.org/annual-meeting
+- OCB(해양 탄소·생지화학 학회 일정표): https://www.us-ocb.org/science-support/meeting-list/
+- Wiley JGR Oceans(부이로 본 남극해 산성화 논문): https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022JC019530
+- NOAA 기관 저장소(같은 논문): https://repository.library.noaa.gov/view/noaa/54021
+- Nature Geoscience(남극해 익족류 용해 논문): https://www.nature.com/articles/ngeo1635
+- NOAA PMEL(익족류 껍데기 용해 연구 소개): https://www.pmel.noaa.gov/news-and-media/highlights/dissolution-dominating-calcification-process-polar-pteropods-close-point
+- PMC(익족류 용해·석회화 실험 논문): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186832/
+- Wiley Limnology and Oceanography(2026 남극해 익족류 논문): https://aslopubs.onlinelibrary.wiley.com/doi/10.1002/lno.70509
+- OA-ICC(같은 논문 소개): https://news-oceanacidification-icc.org/2026/10/29/closer-to-danger-southern-ocean-pteropods-build-their-shells-deeper-in-the-water-column-during-winter-spring/
+- Nature Climate Change(남극해 불포화 시작 전망 논문): https://www.nature.com/articles/nclimate2844
+- PNAS(남극해 산성화 450ppm 전환점 논문): https://www.pnas.org/doi/10.1073/pnas.0806318105
+- NOAA PMEL(해양 산성화란): https://pmel.noaa.gov/co2/story/What+is+Ocean+Acidification%3F
+- NOAA 국립해양청(해양 산성화 기본 설명): https://oceanservice.noaa.gov/facts/acidification.html
+- NOAA OAP(행성 경계 초과 논문 소개): https://oceanacidification.noaa.gov/oap_pubs/ocean-acidification-another-planetary-boundary-crossed/
+- 스톡홀름 회복력센터(해양 산성화 경계): https://www.stockholmresilience.org/research/planetary-boundaries/the-nine-planetary-boundaries/ocean-acidification.html
+- KIOST(우리나라 주변 바다의 산성화 현황 논문): https://sciwatch.kiost.ac.kr/handle/2020.kiost/42388
