@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Luiza Giannelli"
   creditUrl: "https://unsplash.com/@luizagiannelli"
 
-status: draft
+status: published
 
 category: world
 tags:

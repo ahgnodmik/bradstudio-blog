@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Dulcey Lima"
   creditUrl: "https://unsplash.com/@dulceylima"
 
-status: draft
+status: published
 
 category: money
 tags:

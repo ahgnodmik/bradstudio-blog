@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/tents/snow-peak-aero-inflatable-tent/'
 
-status: draft
+status: published
 
 category: world
 tags:
