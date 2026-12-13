@@ -1,0 +1,85 @@
+제목: 다발골수종 진료 전 체크리스트 10가지 — 담당의에게 물을 질문과 암 산정특례 5% 신청 시점까지
+
+다발골수종 진단을 받았거나 가족이 치료 중인데, 진료 시간은 짧고 무엇을 물어야 할지 매번 놓친다면 체크리스트 한 장을 들고 가면 됩니다.
+
+다발골수종 진료 전에 챙길 것은 두 갈래입니다. 하나는 내 상태와 치료 선택을 묻는 질문, 다른 하나는 의료비를 줄여 주는 공식 제도입니다. 12월 12일 미국혈액학회에서 "단기 면역치료로 92%가 MRD 음성"이라는 결과가 나오면서 관련 문의가 늘 수 있습니다(EurekAlert·마이애미대). 해외 초기 임상 결과를 내 치료와 연결하기 전에 확인할 항목을 10가지로 묶었습니다.
+
+■ 다발골수종 담당의에게 물을 질문 1~5
+
+□ 1. 제 병은 지금 어느 단계이고, 새로 진단된 상태인가요 재발 상태인가요?
+임상 결과는 대상에 따라 완전히 다르게 읽힙니다.
+92% 보도의 IMMUNOPLANT는 새로 진단받고 첫 치료 뒤 MRD가 남은 환자 대상입니다(ClinicalTrials.gov·VJHemOnc).
+재발·난치성 환자 대상 연구가 아닙니다.
+
+□ 2. 지금 반응 정도는 어디까지 왔나요?
+부분 반응, 매우 좋은 부분 반응(VGPR), 완전 반응 가운데 어디인지 묻습니다.
+결과지에 적힌 용어를 그대로 받아 적어 두면 나중에 비교하기 쉽습니다.
+
+□ 3. MRD 검사를 받았나요? 받았다면 어떤 방법과 민감도였나요?
+MRD 음성은 정밀 검사에서 남은 암세포가 검출되지 않았다는 뜻이지 완치 판정이 아닙니다.
+10⁻⁵(10만 개 중 1개)인지 10⁻⁶(100만 개 중 1개)인지에 따라 의미가 다릅니다(다발골수종 MRD 리뷰 논문).
+검사를 할 계획인지, 언제 하는지도 같이 묻습니다.
+
+□ 4. 제 상황에 맞는 임상시험이 국내에 있나요?
+기사 속 약을 직접 쓸 수 있는지보다 "비슷한 조건의 시험이 있는지"를 묻는 편이 현실적입니다.
+린보셀타맙은 미국에서 4차 이상 치료 뒤 재발·불응성 환자에게만 가속승인됐습니다(FDA·AACR).
+국내 식약처 허가 여부는 확인되지 않았습니다(확인 필요).
+
+□ 5. 이 치료의 주요 부작용과 응급 신호는 무엇인가요?
+이중특이항체는 사이토카인 방출 증후군(CRS), 신경독성, 감염 위험이 라벨에 경고돼 있습니다(DailyMed 라벨).
+열, 오한, 혼란, 숨참 같은 증상이 생기면 언제 어디로 연락해야 하는지 번호까지 받아 둡니다.
+
+■ 암 산정특례·의료비 체크 6~8
+아래 제도 내용은 국민건강보험공단의 고시 원문과 공단 웹진을 기준으로 적었습니다.
+
+□ 6. 산정특례 등록을 했나요?
+암 산정특례에 등록하면 건강보험 급여 진료의 본인부담이 5%로 줄어듭니다.
+적용 기간은 등록일부터 5년입니다(국민건강보험공단 고시·공단 웹진).
+병원 원무과에 등록 신청서를 냈는지, 병원이 대신 접수했는지 확인합니다.
+
+□ 7. 확진일부터 30일 안에 신청했나요?
+확진일부터 30일 이내에 신청하면 확진일로 거슬러 올라가 적용됩니다.
+30일이 지나 신청하면 신청일부터 적용됩니다(국민건강보험공단 고시).
+진단 직후라면 이번 주 안에 원무과에 꼭 물어보세요.
+
+□ 8. 5%가 적용되지 않는 비용은 무엇인가요?
+5% 본인부담은 건강보험 급여 항목에만 적용됩니다.
+비급여 항목과 상급병실 차액 등은 대상이 아닐 수 있습니다.
+임상시험 참여 시 비용 부담 범위는 시험마다 다르니 연구팀에 따로 묻습니다.
+5년이 끝나기 전 재등록 조건과 시점은 원무과나 공단(1577-1000)에 미리 확인합니다.
+
+■ 해외 임상 뉴스를 볼 때 체크 9~10
+
+□ 9. 기사 속 숫자의 대상·인원·기준을 확인했나요?
+IMMUNOPLANT: 4주기를 마친 37명 중 86.5%, 2주기 추가 뒤 91.9%가 clonoSEQ 10⁻⁶ 기준 MRD 음성(EurekAlert·Adaptive Biotechnologies).
+1년 추적은 10명입니다.
+비교군 없는 2상 학회 발표 단계입니다.
+일부 요약 글에 적힌 "CAR-T 치료", "종양 완전 소실"은 실제 연구 내용과 다릅니다.
+
+□ 10. 치료 결정을 혼자 내리지 않았나요?
+해외 결과만 보고 지금 치료를 멈추거나 바꾸면 안 됩니다.
+다른 병원 의견이 필요하면 진료 기록과 검사 결과지를 챙겨 혈액종양내과 협진이나 다른 전문의 상담을 요청합니다.
+
+■ 체크리스트 사용 팁
+진료 전날 질문을 3개만 골라 맨 위에 적습니다.
+답을 받으면 그 자리에서 한두 단어로 메모합니다.
+보호자가 함께 가서 한 명은 듣고 한 명은 적으면 빠뜨리는 것이 줄어듭니다.
+검사 결과지는 날짜순으로 한 파일에 모아 둡니다.
+
+■ 지금 할 일
+이 글의 1~10번 가운데 아직 답을 모르는 항목에 표시하세요. 진단 30일이 지나지 않았다면 오늘 병원 원무과에 산정특례 등록 여부부터 전화로 확인하세요.
+
+이 글은 12월 13일 기준 국민건강보험공단 산정특례 고시·웹진, IMMUNOPLANT 발표 보도, FDA 자료를 대조해 정리했습니다. 제도 세부 기준은 개정될 수 있으니 신청 전 공단이나 병원에서 최종 확인하세요. 개인 치료 판단은 담당 전문의와 상의하세요.
+
+■ 출처·참고
+- 국민건강보험공단(본인일부부담금 산정특례에 관한 기준 고시): https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=45
+- 국민건강보험공단 웹진(산정특례 안내): https://www.nhis.or.kr/static/alim/paper/oldpaper/202211/sub/26.html
+- EurekAlert(실베스터 종합암센터 IMMUNOPLANT 발표): https://www.eurekalert.org/news-releases/1153891
+- 마이애미대 InventUM(IMMUNOPLANT ASH 발표 소개): https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/
+- ClinicalTrials.gov(IMMUNOPLANT 등록 정보 NCT06376526): https://clinicaltrials.gov/study/NCT06376526
+- VJHemOnc(IMMUNOPLANT 연구자 인터뷰): https://www.vjhemonc.com/video/tffdexwcg0g-immunoplant-linvoseltamab-immuno-consolidation-to-drive-mrd-negativity-in-newly-diagnosed-myeloma/
+- BioSpace(Adaptive Biotechnologies ASH 2026 clonoSEQ 초록 발표): https://www.biospace.com/press-releases/nearly-100-abstracts-at-ash-2026-highlight-the-expanding-clinical-utility-of-clonoseq-mrd-testing-across-hematologic-malignancies
+- 미국 FDA(린보셀타맙 가속승인 발표): https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-linvoseltamab-gcpt-relapsed-or-refractory-multiple-myeloma
+- AACR(새 이중특이 T세포 연결 항체 승인 해설): https://www.aacr.org/patients-caregivers/progress-against-cancer/new-bispecific-t-cell-engager-approved-for-multiple-myeloma/
+- DailyMed(Lynozyfic 라벨): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3
+- PMC(다발골수종 MRD 리뷰 논문): https://pmc.ncbi.nlm.nih.gov/articles/PMC7006453

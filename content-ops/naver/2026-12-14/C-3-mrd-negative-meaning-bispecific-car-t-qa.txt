@@ -1,0 +1,85 @@
+제목: MRD 음성 뜻 Q&A 7문 7답 — 다발골수종 이중특이항체와 CAR-T 원리, 10⁻⁶ 검사가 말해 주는 것
+
+검사지에 'MRD 음성'이라고 적혀 있거나 뉴스에서 "92%가 MRD 음성"이라는 말을 봤는데 완치와 같은 말인지 헷갈린다면 원리부터 짚으면 됩니다.
+
+MRD 음성 뜻은 "아주 예민한 검사로도 남은 암세포를 찾지 못했다"입니다. 2026년 12월 12일 미국혈액학회에서 다발골수종 환자의 91.9%가 짧은 이중특이항체 치료 뒤 MRD 음성이 됐다는 연구가 발표되면서 이 용어가 자주 보입니다(EurekAlert·Adaptive Biotechnologies). 다발골수종이 어떤 병인지, 이중특이항체와 CAR-T가 몸 안에서 무엇을 하는지, MRD 숫자를 어떻게 읽는지 7개 질문으로 정리했습니다.
+
+■ Q1. 다발골수종은 어떤 병인가요?
+A. 골수 속 형질세포가 비정상적으로 늘어나는 혈액암입니다(MSD 매뉴얼·서울신문).
+형질세포는 원래 항체를 만드는 백혈구의 한 종류입니다.
+이 세포가 암으로 변하면 쓸모없는 항체 단백질(M단백)을 많이 만듭니다.
+골수 여러 곳에서 동시에 자라기 쉬워 '다발'이라는 이름이 붙었습니다.
+원인은 아직 뚜렷하게 밝혀지지 않았습니다(MSD 매뉴얼).
+
+■ Q2. 어떤 증상이 나타나나요?
+A. 흔히 'CRAB'으로 묶어 설명합니다(서울신문·MSD 매뉴얼).
+C: 고칼슘혈증. 뼈에서 칼슘이 빠져나와 혈중 칼슘이 오릅니다.
+R: 신장 기능 저하. 비정상 단백이 신장에 부담을 줍니다.
+A: 빈혈. 정상 혈액세포가 덜 만들어져 쉽게 피곤합니다.
+B: 뼈 병변. 허리·갈비뼈 통증, 작은 충격에도 골절이 생길 수 있습니다.
+면역이 떨어져 감염이 잦아지기도 합니다.
+이런 증상이 있다고 모두 다발골수종은 아닙니다. 진단은 혈액·소변 검사, 영상검사, 골수검사로 합니다.
+
+■ Q3. 이중특이항체는 어떻게 암을 공격하나요?
+A. 한쪽 팔로 암세포를, 다른 팔로 T세포를 붙잡아 둘을 이어 주는 약입니다.
+린보셀타맙은 다발골수종 세포 표면의 BCMA와 T세포의 CD3를 동시에 잡습니다(FDA·AACR).
+T세포가 암세포 바로 옆에 붙으면 암세포를 공격합니다.
+이미 만들어진 약이라 환자 세포를 따로 가공할 필요가 없습니다.
+병원에서 정해진 일정에 맞춰 주사로 맞습니다.
+면역이 갑자기 활성화되며 생기는 사이토카인 방출 증후군(CRS)과 신경독성이 주요 주의 부작용입니다. 미국 라벨에 박스 경고로 적혀 있습니다(DailyMed 라벨).
+감염 위험도 라벨에 경고돼 있습니다.
+
+■ Q4. CAR-T는 이중특이항체와 무엇이 다른가요?
+A. CAR-T는 환자 본인의 T세포를 꺼내 '암을 알아보는 장치'를 유전자로 달아 다시 넣는 치료입니다.
+채혈로 T세포를 모읍니다.
+실험실에서 BCMA 같은 표적을 인식하는 수용체(CAR)를 붙입니다.
+늘린 세포를 환자 몸에 다시 주입합니다.
+세포를 만드는 데 시간이 걸린다는 점이 이중특이항체와 가장 큰 차이입니다.
+2026년 12월 학회에서 CAR-T 연구(anito-cel, iMMagine-1)도 재발·불응성 환자에서 반응률 96%를 보고했습니다(길리어드·OncoDaily). 92% 보도와는 다른 연구입니다.
+
+■ Q5. MRD 음성은 정확히 무슨 뜻인가요?
+A. 미세잔존질환(Minimal/Measurable Residual Disease) 검사에서 남은 암세포가 기준 이하로 검출되지 않았다는 뜻입니다.
+일반 혈액검사로 '완전 반응'이 나와도 골수에는 아주 적은 암세포가 남아 있을 수 있습니다.
+MRD 검사는 이 남은 세포를 찾는 정밀 검사입니다.
+국제골수종실무그룹(IMWG)은 2016년 반응 기준에 MRD를 넣었고, 최소 기준을 10⁻⁵(10만 개 세포 중 1개)로 정했습니다(다발골수종 MRD 리뷰 논문).
+차세대염기서열분석(NGS)은 10⁻⁶(100만 개 중 1개)까지 볼 수 있습니다.
+IMMUNOPLANT는 NGS 기반 clonoSEQ로 10⁻⁶ 수준을 봤습니다(Adaptive Biotechnologies·EurekAlert).
+
+■ Q6. MRD 음성이면 완치된 건가요?
+A. 아닙니다. 그렇게 단정할 수 없습니다.
+검사 민감도 아래에 있는 암세포는 잡히지 않습니다.
+골수의 한 부위에서 뽑은 시료라 다른 부위 상태와 다를 수 있습니다.
+MRD 음성은 무진행 생존 기간이 더 긴 것과 관련이 있다는 연구가 쌓이고 있습니다(MRD 리뷰 논문).
+다만 10⁻⁶ 기준의 예후 의미는 아직 근거가 쌓이는 중이라는 평가도 있습니다.
+IMMUNOPLANT도 1년 추적 결과는 10명뿐이라 장기 효과는 확인 중입니다(마이애미대·EurekAlert).
+
+■ Q7. 92%라는 숫자는 어떻게 읽어야 하나요?
+A. "누구를, 몇 명, 어떤 기준으로 셌는가"를 먼저 봅니다.
+누구: 새로 진단받고 첫 병용치료 뒤 MRD가 남은 환자(재발·난치성 아님)
+몇 명: 4주기를 마친 37명
+기준: clonoSEQ 10⁻⁶ MRD 음성
+결과: 4주기 뒤 86.5%, 2주기 추가 뒤 91.9%
+"종양 완전 소실"이나 "CAR-T 치료 결과"라는 요약은 실제 연구와 다릅니다.
+비교군 없는 2상 학회 발표라는 점도 같이 기억해야 합니다.
+
+■ 한 줄 정리
+이중특이항체는 '연결해 주는 약', CAR-T는 '다시 만든 내 면역세포', MRD 음성은 '정밀 검사에서 안 보이는 상태'입니다. 어느 것도 완치를 뜻하는 단어가 아닙니다.
+
+■ 지금 할 일
+다음 진료 때 "제 MRD 검사는 어떤 방법, 몇 분의 1 민감도였나요?"라는 질문 한 줄을 적어 가세요. 내 결과 해석과 치료 선택은 혈액종양내과 전문의와 함께 정해야 합니다.
+
+이 글은 12월 13일 기준 IMMUNOPLANT 발표 보도, FDA·AACR 승인 자료, 다발골수종 MRD 리뷰 논문, 국내 의학 해설 자료를 대조해 정리했습니다. 의학적 판단을 대신하지 않습니다.
+
+■ 출처·참고
+- MSD 매뉴얼 일반인용(다발 골수종): https://www.msdmanuals.com/ko/home/혈액-질환/혈장-세포-질환/다발-골수종
+- 서울신문(다발골수종 증상 관련 보도): https://www.seoul.co.kr/news/society/health-welfare/2026/10/06/20261006500111
+- 미국 FDA(린보셀타맙 가속승인 발표): https://www.fda.gov/drugs/resources-information-approved-drugs/fda-grants-accelerated-approval-linvoseltamab-gcpt-relapsed-or-refractory-multiple-myeloma
+- AACR(새 이중특이 T세포 연결 항체 승인 해설): https://www.aacr.org/patients-caregivers/progress-against-cancer/new-bispecific-t-cell-engager-approved-for-multiple-myeloma/
+- DailyMed(Lynozyfic 라벨): https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e9fd0739-1b3f-4b8b-824a-1f0a902384d3
+- PMC(다발골수종 MRD 리뷰 논문): https://pmc.ncbi.nlm.nih.gov/articles/PMC7006453
+- PMC(다발골수종 MRD 검사 방법 비교 논문): https://pmc.ncbi.nlm.nih.gov/articles/PMC8791109
+- EurekAlert(실베스터 종합암센터 IMMUNOPLANT 발표): https://www.eurekalert.org/news-releases/1153891
+- BioSpace(Adaptive Biotechnologies ASH 2026 clonoSEQ 초록 발표): https://www.biospace.com/press-releases/nearly-100-abstracts-at-ash-2026-highlight-the-expanding-clinical-utility-of-clonoseq-mrd-testing-across-hematologic-malignancies
+- 마이애미대 InventUM(IMMUNOPLANT ASH 발표 소개): https://news.med.miami.edu/american-society-hematology-immunoplant-landgren/
+- 길리어드(anito-cel iMMagine-1 ASH 2026 발표): https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures
+- OncoDaily(iMMagine-1 결과 정리): https://oncodaily.com/hematology/anito-cel-immagine-1-ash26-652495
