@@ -685,5 +685,21 @@
   "why-only-now/delivered/209-japanese-glamping-icon-sends-travel-trai.json": {
     "contentId": "bs-20261213-002",
     "date": "2026-12-13"
+  },
+  "abroad-now/pending/2026-12-13-japan-male-only-royal-succession-law.json": {
+    "contentId": "bs-20261214-001",
+    "date": "2026-12-14"
+  },
+  "abroad-now/pending/2026-12-13-japan-princess-aiko-empress-ban-law.json": {
+    "skipped": "merged into bs-20261214-001",
+    "date": "2026-12-14"
+  },
+  "why-only-now/delivered/215-the-pixelwerks-one-bmw-designworks-is-wo.json": {
+    "contentId": "bs-20261214-002",
+    "date": "2026-12-14"
+  },
+  "abroad-now/pending/2026-12-13-belgium-pm-de-wever-resigns-budget.json": {
+    "skipped": "covered by bs-20261213-001",
+    "date": "2026-12-14"
   }
 }
