@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Pierre Blaché"
   creditUrl: "https://unsplash.com/@pierre9x6"
 
-status: draft
+status: published
 
 category: world
 tags:

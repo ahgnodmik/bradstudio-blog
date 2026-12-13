@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Core77'
   creditUrl: 'https://www.core77.com/posts/146385/The-PixelWerks-One-BMW-Designworks-is-Working-On-a-Hi-Tech-Walking-Wheelchair'
 
-status: draft
+status: published
 
 category: world
 tags:
