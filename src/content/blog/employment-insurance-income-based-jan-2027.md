@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Fabio Sasso"
   creditUrl: "https://unsplash.com/@abduzeedo"
 
-status: draft
+status: published
 
 category: money
 tags:

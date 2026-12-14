@@ -2,14 +2,14 @@
 contentId: "bs-20261214-004"
 title: '이번 주 해외 화제·신제품 정리 (12월 2주) — 다리오 아모데이 타임 올해의 인물부터 공기로 세우는 스노우피크 텐트까지 13건'
 description: '12월 7일~13일 블로그에 정리한 해외 이슈 7건과 신제품 6건을 한 번에 모았다. 인텔 하이퍼스레딩 오류, 울워스·호주우체국 해킹, MH370 수색 재개, 북한 탄도미사일 발사, 호주 16세 미만 SNS 금지 1년, 타임 올해의 인물 다리오 아모데이, 벨기에 정부 붕괴와 EP/BC-1·MetraTi·옴니픽소·인스타360 스냅 인스포 번들·키크론 B0 맥스·스노우피크 에어로 카뮬러스 쉘까지 핵심만 2~3줄로 정리했다.'
-pubDate: 2026-12-14
+pubDate: 2026-12-15
 thumbnail:
   url: 'https://images.unsplash.com/photo-1650526087824-163941841b52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080'
   alt: '핀이 꽂힌 세계 지도(일반 이미지, 특정 기사와 무관)'
   creditName: 'Leandro Barreto'
   creditUrl: 'https://unsplash.com/@lpbarreto'
 
-status: draft
+status: published
 
 category: world
 tags:
