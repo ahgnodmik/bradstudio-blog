@@ -41,10 +41,6 @@ USGS는 진원에서 멀어질수록 흔들림이 약해진다고 설명합니�
 이번 간쑤성 지진의 진원 깊이는 약 10km였습니다(China Daily·ABC News).
 국내 언론은 '얕은 지진'으로 소개했습니다(SBS·경향신문).
 
-참고로 USGS 목록에는 깊이 10km로 표시된 지진이 많습니다.
-깊이를 정확히 정하기 어려울 때 10km를 기본값으로 쓰는 경우가 있기 때문입니다(USGS FAQ).
-'10km'라는 숫자가 나중에 고쳐질 수 있다는 뜻입니다.
-
 ■ Q6. 겨울 새벽 지진은 왜 피해가 큰가요?
 세 가지가 겹칩니다.
 첫째, 잠든 시간이라 사람들이 대부분 집 안에 있습니다.
@@ -81,7 +77,6 @@ USGS는 발생 뒤 몇 시간에서 며칠 사이에 규모를 수정하기도 �
 - USGS(규모·에너지·진도 해설): https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity
 - USGS(규모 4는 왜 못 느꼈나 해설 기사): https://www.usgs.gov/news/volcano-watch-didnt-feel-magnitude-4-what-do-earthquake-measurements-mean
 - USGS(지진 깊이의 의미 FAQ): https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth
-- USGS(깊이 10km 지진이 많은 이유 FAQ): https://www.usgs.gov/faqs/why-do-so-many-earthquakes-occur-depth-10km
 - CBS News(얕은 지진과 깊은 지진 차이 해설): https://www.cbsnews.com/texas/news/the-difference-between-deep-shallow-earthquakes
 - Fox News·AP(얕은 지진·깊은 지진 해설): https://www.foxnews.com/us/ap-explains-how-shallow-deep-earthquakes-differ.amp
 - Acta Seismologica Sinica(중미 표면파 규모 비교 논문): https://springerlink.bibliotecabuap.elogim.com/content/pdf/10.1007/s11589-001-0001-y.pdf
