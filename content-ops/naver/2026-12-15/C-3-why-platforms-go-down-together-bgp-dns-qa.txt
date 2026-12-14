@@ -1,0 +1,84 @@
+제목: 인스타 페이스북 동시 장애 이유 Q&A 6문 6답 — 공유 인프라·DNS·BGP 뜻과 2021년 6시간 먹통 사례
+
+인스타그램과 페이스북, 왓츠앱은 서로 다른 앱인데 왜 한꺼번에 멈추는지 궁금한 분이 많습니다.
+
+인스타 페이스북 동시 장애가 생기는 가장 큰 이유는 세 앱이 같은 회사의 같은 기반 시설을 함께 쓰기 때문입니다. 12월 14일 오후에도 세 앱이 약 3시간 동시에 멈췄고, 메타는 "내부 시스템의 기술적 문제"를 원인으로 들었습니다(CNBC·알자지라·천지일보). 원리를 질문과 답으로 풀었습니다.
+
+■ Q1. 왜 서로 다른 앱이 동시에 멈추나요?
+A. 앱 화면은 달라도 뒤에서 쓰는 서버·네트워크·로그인 시스템을 함께 쓰기 때문입니다.
+큰 회사는 데이터센터와 그 사이를 잇는 전용망을 한 번 크게 짓고 여러 서비스가 나눠 씁니다.
+비용이 줄고 관리가 쉬워지는 장점이 있습니다.
+반대로 공용 부분 하나가 고장 나면 위에 올라간 앱이 줄줄이 멈춥니다.
+14일 장애도 인스타그램·페이스북·왓츠앱에 메타 AI 에이전트 '뮤즈'와 광고 관리자까지 함께 영향을 받았습니다(로이터·NBC News·리드경제).
+여러 서비스가 동시에 멈췄다는 것 자체가 공용 계층 문제를 짐작하게 하는 신호입니다.
+다만 이번에 어느 계층이 문제였는지는 메타가 밝히지 않아 미공개입니다.
+
+■ Q2. 메타는 14일 장애 원인을 뭐라고 했나요?
+A. "내부 시스템의 기술적 문제"였고 "사이버 공격이 아니었다"고 했습니다.
+앤디 스톤 메타 커뮤니케이션 부사장이 X에 올린 설명입니다(CNBC·알자지라·The Tech Portal).
+어떤 시스템이 왜 고장 났는지는 아직 공개되지 않았습니다.
+이 글의 Q3~Q5는 대형 장애에서 흔히 거론되는 일반 원리입니다.
+14일 장애의 원인이라고 단정하는 내용이 아닙니다.
+
+■ Q3. DNS 장애는 무슨 뜻인가요?
+A. 인터넷 주소록이 고장 나 앱이 서버 위치를 찾지 못하는 상태입니다.
+우리가 입력하는 instagram.com 같은 이름은 사람이 읽기 쉬운 주소입니다.
+컴퓨터는 이 이름을 숫자 주소로 바꿔야 접속할 수 있습니다.
+이 변환을 맡는 것이 DNS입니다.
+DNS가 응답하지 않으면 서버가 멀쩡해도 앱은 "연결할 수 없음"을 띄웁니다.
+전화번호부가 사라지면 상대가 집에 있어도 전화를 걸 수 없는 것과 비슷합니다.
+
+■ Q4. BGP 뜻은 무엇이고 왜 장애와 엮이나요?
+A. BGP는 인터넷 망끼리 "우리 쪽으로 오는 길은 이쪽"이라고 경로를 알려 주는 규칙입니다.
+통신사와 대형 기업 망은 BGP로 서로 길 안내를 주고받습니다.
+어떤 회사가 실수로 길 안내를 거둬들이면 바깥에서 그 회사로 가는 길이 사라집니다.
+그러면 DNS 서버까지 함께 보이지 않게 됩니다.
+BGP가 끊기면 DNS도 따라 멈추는 구조라 두 용어가 대형 장애 기사에 같이 나옵니다.
+
+■ Q5. 설정 변경 하나로 정말 전 세계가 멈추나요?
+A. 그렇습니다. 2021년 페이스북 장애가 대표 사례입니다.
+2021년 10월 4일(미국 시간) 페이스북·인스타그램·왓츠앱이 약 6시간 동안 접속되지 않았습니다(Computer Weekly·Cloudflare).
+페이스북 엔지니어링 블로그 설명에 따르면 정기 유지보수 중 백본망 용량을 점검하려던 명령이 데이터센터를 잇는 백본 연결을 모두 끊었습니다.
+백본이 끊기자 데이터센터들이 스스로 '비정상'으로 판단하고 BGP 경로 안내를 거둬들였습니다(Facebook Engineering).
+Cloudflare 분석에 따르면 이때 페이스북 DNS 서버로 가는 길이 인터넷에서 사라졌습니다.
+DNS 서버가 안 보이니 전 세계에서 페이스북 주소를 찾을 수 없게 됐습니다(Cloudflare·ThousandEyes).
+페이스북은 원인을 잘못된 설정 변경으로 설명했습니다(Computer Weekly·Facebook Engineering).
+복구가 오래 걸린 이유로는 내부 도구까지 같은 망에 묶여 원격 복구가 어려웠던 점이 거론됐습니다.
+
+■ Q6. 메타 장애는 얼마나 자주 있었나요?
+A. 큰 장애만 꼽아도 최근 몇 년 사이 여러 번 있었습니다.
+
+- 2021년 10월: 백본 설정 오류, 약 6시간 접속 불가(Facebook Engineering·Computer Weekly)
+- 2024년 3월: 페이스북·인스타그램 대규모 접속 장애(알자지라·Malay Mail)
+- 2024년 12월: 메타 앱 전반 장애, 메타는 기술적 문제라고 설명(TechCrunch·The Tech Portal)
+- 2026년 12월 14일: 인스타그램·페이스북·왓츠앱 약 3시간 장애, 내부 시스템 기술 문제(천지일보·CNBC)
+
+빈도가 늘었다고 단정할 근거는 없습니다.
+장애가 날 때마다 이용자 수가 워낙 많아 영향이 크게 보이는 측면도 있습니다.
+
+■ 핵심 용어 정리
+- 공유 인프라: 여러 앱이 함께 쓰는 서버·네트워크·로그인 시스템
+- DNS: 이름 주소를 숫자 주소로 바꾸는 인터넷 주소록
+- BGP: 인터넷 망끼리 경로를 알려 주는 길 안내 규칙
+- 백본: 회사 데이터센터들을 잇는 전용 기간망
+- 설정 변경: 장비·소프트웨어 값을 바꾸는 작업, 대형 장애의 흔한 출발점
+
+동시 장애를 겪었다면 원인 추측 글보다 메타 상태 페이지(metastatus.com)와 공식 발표를 먼저 확인하세요.
+그리고 메타 앱 하나에만 의존하는 연락 수단이 있다면 오늘 다른 메신저나 문자로 대체 경로를 하나 만들어 두세요.
+
+이 글은 2026년 12월 14일 기준으로 CNBC·알자지라·로이터(NBC News 전재)·The Tech Portal·천지일보·리드경제의 이번 장애 보도와, 2021년 장애에 관한 페이스북 엔지니어링 블로그·Cloudflare·ThousandEyes·Computer Weekly 자료를 대조해 정리했습니다. 원문 대부분은 검색 결과 요약으로 확인했습니다. 14일 장애의 세부 원인은 메타가 밝히지 않아 미공개로 적었고, Q3~Q4는 일반 원리 설명입니다.
+
+■ 출처·참고
+- CNBC(메타 장애·사이버 공격 아님 발언 보도): https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html
+- Al Jazeera(복구·원인 설명 보도): https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users
+- NBC News(로이터 인용, 영향 범위 보도): https://www.nbcnews.com/tech/tech-news/meta-outages-instagram-whatsapp-facebook-down-rcna614459
+- The Tech Portal(내부 기술 문제 설명 보도): https://thetechportal.com/2026/12/14/meta-technical-issue-whatsapp-instagram-facebook-outage/
+- 천지일보(약 3시간 만에 복구 보도): https://www.newscj.com/news/articleView.html?idxno=3457446
+- 리드경제(뮤즈 동시 장애 보도): https://www.leadeconomy.co.kr/news/articleView.html?idxno=11932
+- Facebook Engineering(2021년 10월 4일 장애 상세 설명): https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/
+- Cloudflare 블로그(2021년 10월 페이스북 장애 분석): https://blog.cloudflare.com/october-2021-facebook-outage
+- ThousandEyes(2021년 페이스북 장애 분석): https://www.thousandeyes.com/blog/facebook-outage-analysis
+- Computer Weekly(설정 오류로 6시간 중단 보도): https://computerweekly.com/news/252507717/Facebook-unplugged-for-six-hours-due-to-configuration-error
+- Al Jazeera(2024년 3월 메타 장애 보도): https://www.aljazeera.com/news/2024/3/5/metas-facebook-instagram-hit-by-widespread-outages
+- Malay Mail(2024년 3월 복구 보도): https://www.malaymail.com/news/tech-gadgets/2024/03/06/metas-facebook-instagram-back-up-after-global-outage/121654
+- TechCrunch(2024년 12월 메타 앱 장애 보도): https://techcrunch.com/2024/12/11/meta-apps-experience-global-outage

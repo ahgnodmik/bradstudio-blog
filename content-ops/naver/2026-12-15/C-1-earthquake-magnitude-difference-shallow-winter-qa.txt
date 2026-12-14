@@ -1,0 +1,100 @@
+제목: 지진 규모 차이 왜 생길까? 중국 5.8·USGS 5.4 Q&A 7문 7답 — 얕은 지진·겨울 지진이 더 위험한 이유
+
+같은 지진인데 어떤 기사는 규모 5.8, 어떤 기사는 5.4라고 써서 어느 쪽이 맞는지 궁금했던 분을 위한 글입니다.
+
+지진 규모 차이는 측정 기관의 계산 방식에서 나옵니다. 12월 14일 중국 간쑤성 후이닝 지진이 좋은 예입니다. 중국지진대망(CENC)은 5.8, 미국지질조사국(USGS)은 5.4로 발표했습니다(China Daily·ABC News). 규모 숫자의 뜻, 얕은 지진과 겨울 새벽 지진이 왜 더 위험한지를 질문과 답으로 풀었습니다.
+
+■ Q1. 규모 5.8과 5.4, 어느 쪽이 맞나요?
+둘 다 맞는 공식 발표입니다.
+기관마다 쓰는 규모의 종류와 계산식이 다릅니다.
+관측에 쓰는 지진계 위치와 개수도 다릅니다.
+그래서 같은 지진에도 다른 숫자가 나옵니다.
+기사를 읽을 때는 숫자 옆에 어느 기관 발표인지를 함께 보면 됩니다.
+
+■ Q2. 중국 규모가 왜 더 크게 나왔나요?
+학계에서는 중국 측 표면파 규모가 미국 측보다 조금 높게 나오는 경향을 보고해 왔습니다.
+2006년 중국 학술지 논문은 규모 5.0~6.5 구간에서 약 0.2 차이를 보고했습니다(Acta Seismologica Sinica 논문).
+2021년 다른 연구도 한 지진에서 중국 측이 약 0.2 크다고 분석했습니다(지진과학진보 논문).
+다만 이 차이는 지진마다 다릅니다.
+이번 0.4 차이가 정확히 어떤 이유인지는 두 기관의 설명이 나오지 않았습니다(확인 필요).
+중국지진대망 연구진 논문에는 신속 발표에 모멘트 규모를 쓰자는 주장도 실렸습니다(중국 학술지 '지진' 논문).
+
+■ Q3. 0.4 차이는 큰 차이인가요?
+생각보다 큽니다.
+규모가 1 오르면 방출 에너지는 약 32배가 됩니다(USGS 해설·USGS 뉴스).
+계산식으로 따지면 0.4 차이는 에너지로 약 4배입니다.
+숫자는 작아 보여도 에너지 차이는 몇 배라는 점을 기억해 두세요.
+
+■ Q4. 규모와 진도는 무엇이 다른가요?
+규모는 지진 자체가 낸 에너지 크기입니다.
+진도는 특정 장소에서 실제로 느낀 흔들림 세기입니다(USGS 해설).
+규모는 지진 하나에 숫자 하나가 원칙입니다.
+진도는 장소마다 다릅니다.
+한국 기상청 재난문자도 '예상 진도'를 기준에 반영합니다(세계일보·SBS Biz).
+같은 규모라도 가까운 곳과 먼 곳의 피해가 다른 이유입니다.
+
+■ Q5. 얕은 지진이 왜 더 위험한가요?
+지진파가 지표까지 이동하는 거리가 짧기 때문입니다.
+USGS는 진원에서 멀어질수록 흔들림이 약해진다고 설명합니다(USGS FAQ).
+깊은 곳에서 난 지진은 올라오는 동안 에너지를 잃습니다.
+얕은 지진은 그만큼 덜 잃은 채로 지표를 흔듭니다(AP 해설 보도·CBS News).
+이번 간쑤성 지진의 진원 깊이는 약 10km였습니다(China Daily·ABC News).
+국내 언론은 '얕은 지진'으로 소개했습니다(SBS·경향신문).
+
+참고로 USGS 목록에는 깊이 10km로 표시된 지진이 많습니다.
+깊이를 정확히 정하기 어려울 때 10km를 기본값으로 쓰는 경우가 있기 때문입니다(USGS FAQ).
+'10km'라는 숫자가 나중에 고쳐질 수 있다는 뜻입니다.
+
+■ Q6. 겨울 새벽 지진은 왜 피해가 큰가요?
+세 가지가 겹칩니다.
+첫째, 잠든 시간이라 사람들이 대부분 집 안에 있습니다.
+이번 지진은 현지 시간 오전 5시 13분에 났습니다(China Daily·France 24).
+둘째, 내진 설계가 약한 흙벽돌 농촌 주택이 많았습니다(AP·SBS).
+셋째, 추위가 구조와 이재민 생활을 어렵게 만듭니다.
+현장 구조는 눈과 영하 날씨 속에서 진행됐습니다(AP·CBC·경향신문).
+
+2023년 12월 간쑤성 지스산 지진도 비슷했습니다.
+밤 11시 59분쯤 났고, 사망자가 140명을 넘었습니다(Al Jazeera·Malay Mail).
+겨울, 밤, 낡은 주택이라는 조건이 같았습니다.
+
+■ Q7. 발표 숫자는 나중에 바뀌나요?
+바뀔 수 있습니다.
+USGS는 발생 뒤 몇 시간에서 며칠 사이에 규모를 수정하기도 합니다(USGS 안내).
+사상자 숫자는 더 크게 바뀝니다.
+이번 지진도 첫 보도 14명에서 저녁 62명으로 늘었습니다(파이낸셜뉴스·CBS News·SBS).
+부상자는 121명으로 집계됐습니다(신화통신·CBS News).
+
+■ 한 줄로 정리하는 용어
+- 규모: 지진이 낸 에너지(지진 하나에 숫자 하나)
+- 진도: 내가 있는 곳의 흔들림 세기(장소마다 다름)
+- 진원: 땅속에서 지진이 시작된 지점
+- 진앙: 진원 바로 위 지표 지점
+- 진원 깊이: 지표에서 진원까지 거리
+
+■ 오늘 할 일
+다음에 해외 지진 기사를 볼 때 규모 숫자 옆에 발표 기관과 진원 깊이가 적혀 있는지 확인해 보세요.
+두 가지만 함께 봐도 기사마다 숫자가 다른 이유와 피해 규모를 가늠할 수 있습니다.
+
+이 글은 USGS 해설·FAQ, 중국 지진학 논문 초록, China Daily·신화통신·ABC News·CBS News·AP·CBC·France 24·SBS·경향신문·파이낸셜뉴스·Al Jazeera·Malay Mail 자료를 검색 결과로 대조해 정리했습니다. 논문 원문은 직접 보지 못하고 초록으로 확인했습니다. 두 곳 이상에서 확인되지 않은 내용은 확인 필요로 표시했습니다.
+
+■ 출처·참고
+- USGS(규모·에너지·진도 해설): https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity
+- USGS(규모 4는 왜 못 느꼈나 해설 기사): https://www.usgs.gov/news/volcano-watch-didnt-feel-magnitude-4-what-do-earthquake-measurements-mean
+- USGS(지진 깊이의 의미 FAQ): https://www.usgs.gov/faqs/what-depth-do-earthquakes-occur-what-significance-depth
+- USGS(깊이 10km 지진이 많은 이유 FAQ): https://www.usgs.gov/faqs/why-do-so-many-earthquakes-occur-depth-10km
+- CBS News(얕은 지진과 깊은 지진 차이 해설): https://www.cbsnews.com/texas/news/the-difference-between-deep-shallow-earthquakes
+- Fox News·AP(얕은 지진·깊은 지진 해설): https://www.foxnews.com/us/ap-explains-how-shallow-deep-earthquakes-differ.amp
+- Acta Seismologica Sinica(중미 표면파 규모 비교 논문): https://springerlink.bibliotecabuap.elogim.com/content/pdf/10.1007/s11589-001-0001-y.pdf
+- 지진과학진보(중미 규모 차이 사례 연구): https://doaj.org/article/32046ed8a62a4c0699c9475eae46340e
+- 학술지 '지진'(신속 발표 모멘트 규모 논문): https://dizhen.ief.ac.cn/EN/Y2019/V39/I2/19
+- 세계일보(지진 재난문자 예상진도 기준 보도): https://www.segye.com/newsView/20251104513608
+- SBS Biz(지진 재난문자 발송 지역 보도): https://biz.sbs.co.kr/amp/article/20000197509
+- China Daily(간쑤성 지진 규모 5.8 보도): https://global.chinadaily.com.cn/a/202612/14/WS6b1f1539e4b03ebf851a1ead.html
+- ABC News(USGS 규모 5.4 보도): https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237
+- 신화통신(사망·부상 집계 보도): https://english.news.cn/20261214/13d2541955274f65887782341cce2d5a/c.html
+- CBS News(사망 62명 보도): https://www.cbsnews.com/news/gansu-china-deadly-earthquake/
+- SBS(얕은 지진 62명 사망 보도): https://news.sbs.co.kr/news/endPage.do?news_id=N1008892761
+- 경향신문(눈 속 구조 보도): https://www.khan.co.kr/article/202612141939001/
+- CBC(영하 날씨 속 구조 보도): https://www.cbc.ca/news/world/northwest-china-earthquake-9.7460279
+- Al Jazeera(2023년 간쑤성 지진 정리): https://www.aljazeera.com/news/2023/12/19/chinas-gansu-earthquake-kills-more-than-100-people-what-to-know
+- Malay Mail(2023년 지진 사망자 집계): https://www.malaymail.com/news/world/2023/12/22/china-earthquake-death-toll-rises-to-148/108860
