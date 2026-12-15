@@ -9,7 +9,7 @@ thumbnail:
   creditName: "珂 许"
   creditUrl: "https://unsplash.com/@xuke123"
 
-status: draft
+status: published
 
 category: living
 tags:

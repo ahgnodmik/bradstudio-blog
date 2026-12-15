@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Core77'
   creditUrl: 'https://www.core77.com/posts/146335/Crash-Testing-a-Personal-Flying-Vehicle'
 
-status: draft
+status: published
 
 category: world
 tags:

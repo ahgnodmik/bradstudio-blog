@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Michal Lauko"
   creditUrl: "https://unsplash.com/@jingspiral"
 
-status: draft
+status: published
 
 category: world
 tags:
