@@ -1,0 +1,95 @@
+제목: 자율주행 레벨2 레벨3 차이 Q&A 7문 7답 — '감독형'의 법적 의미와 EU 형식승인이 네덜란드 RDW에서 27개국으로 넓어지는 원리
+
+"EU가 테슬라 자율주행을 승인했다"는 기사를 보고, 이제 운전대에서 손을 떼도 되는지 헷갈렸다면 이 글이 답입니다.
+
+자율주행 레벨2 레벨3 차이는 '누가 운전 책임을 지느냐'에서 갈립니다. 테슬라의 감독형 FSD, 유럽 이름 'Assisted Driving'은 레벨2입니다. 레벨 구분, '감독형'이라는 말의 법적 의미, 유럽 형식승인의 구조를 7개 질문으로 풀었습니다. 각 답의 첫 문장이 핵심입니다.
+
+■ Q1. 레벨2와 레벨3은 무엇이 다른가요?
+A. 레벨2는 사람이 운전하고 시스템이 돕는 단계, 레벨3은 정해진 조건에서 시스템이 운전하는 단계입니다.
+기준은 미국자동차공학회(SAE)의 J3016 분류입니다.
+레벨2는 조향과 속도를 함께 돕지만 사람이 계속 감독하고 필요하면 바로 개입해야 합니다(SAE J3016·ANSI 표준 소개).
+레벨3은 정해진 조건 안에서 시스템이 운전 전체를 맡습니다.
+사람은 시스템이 요청하거나 고장이 나면 넘겨받을 준비만 하면 됩니다(SAE J3016·카네기멜런대 J3016 해설).
+레벨2와 레벨3 사이에는 숫자 1 이상의 차이가 있습니다.
+운전의 주체가 바뀌기 때문입니다.
+
+■ Q2. 테슬라 FSD는 몇 레벨인가요?
+A. 레벨2입니다.
+유럽에서 승인된 'Tesla Assisted Driving'은 운전자가 감독하는 레벨2 시스템으로 소개됩니다(Euronews·RDW 설명).
+네덜란드 RDW도 이것이 자율주행이 아니라 운전자 보조 시스템이라고 강조했습니다(RDW·The Next Web).
+한국에서도 감독형 FSD 사용 중 사고 책임은 운전자에게 있다는 보도가 이어졌습니다(다음뉴스 전재 보도·SBS Biz).
+시내 교차로를 스스로 도는 모습이 화려해도 분류는 레벨2입니다.
+레벨은 '얼마나 잘하느냐'가 아니라 '누가 책임지느냐'로 정해집니다.
+
+■ Q3. '감독형(Supervised)'은 법적으로 무슨 뜻인가요?
+A. 운전자가 계속 지켜보고, 언제든 직접 운전을 넘겨받을 의무가 있다는 뜻입니다.
+테슬라 매뉴얼도 이 기능을 쓰는 동안 운전자가 항상 주의를 기울이고 안전 운행 책임을 져야 한다고 적고 있습니다(테슬라 오너스 매뉴얼 한국어판 모델 S·X).
+유엔 자동차 기준 R171은 이런 시스템을 '운전자 제어 보조 시스템(DCAS)'이라고 부릅니다.
+이 기준은 DCAS가 운전자를 돕는 장치일 뿐이고 차량 책임은 운전자에게 남는다는 전제를 둡니다(UN 조약 데이터베이스·CLEPA).
+그래서 '감독형'이라는 단어는 마케팅 표현이 아니라 책임 구조를 뜻하는 말로 읽어야 합니다.
+
+■ Q4. 운전자가 딴짓하는지는 어떻게 아나요?
+A. 실내 카메라 같은 운전자 모니터링 장치가 시선을 보고 경고합니다.
+R171은 운전자 이탈 신호를 감시하는 모니터링 시스템을 요구합니다(UN R171 관련 자료·CLEPA).
+경고에도 반응이 없으면 차를 안전하게 멈추게 하는 내용도 담겨 있습니다.
+테슬라는 실내 카메라로 운전자 부주의를 판단해 경고음을 낸다고 매뉴얼에서 설명합니다(테슬라 오너스 매뉴얼).
+경고가 쌓이면 일정 기간 기능이 정지된다는 보도도 있습니다(InsideEVs).
+다만 매뉴얼은 모니터링 장치에 기대어 자기 행동을 판단하지 말라고 적고 있습니다.
+카메라가 조용하다고 안전하다는 뜻은 아닙니다.
+
+■ Q5. 한국에는 레벨3 기준이 따로 있나요?
+A. 있습니다. 한국은 레벨3 '부분 자율주행' 안전기준을 따로 두고 있습니다.
+국토교통부는 2019년 12월 레벨3 안전기준을 만들었고, 2020년 7월부터 레벨3 차량 출시가 가능해졌습니다(정책브리핑·뉴스토마토).
+이 기준에는 운전 전환 요구에 10초 안에 운전자가 반응하지 않으면 감속과 비상경고 같은 위험최소화운행을 하라는 내용이 있습니다(정책브리핑·뉴스토마토).
+도로교통법은 자율주행시스템으로 운전할 때 휴대전화 사용 금지 조항 일부를 적용하지 않는 예외를 2022년 4월 20일부터 두고 있습니다(법제처 자료·법무법인 세종 뉴스레터).
+이 예외는 법이 정한 자율주행시스템에 해당할 때의 이야기입니다.
+레벨2 보조 기능을 켰다고 휴대전화를 써도 된다는 뜻으로 읽으면 안 됩니다.
+정확한 조문 적용은 국가법령정보센터 원문으로 확인하세요.
+
+■ Q6. EU 형식승인은 어떤 순서로 이뤄지나요?
+A. 한 나라가 먼저 승인하고, 다른 나라가 인정하고, 마지막에 EU 전체로 넓히는 순서입니다.
+1) 네덜란드 RDW가 2026년 4월 10일 형식승인을 냈습니다(Electrek·The Next Web).
+2) 근거는 통일 기준이 없는 신기술을 예외로 승인하는 EU 규정 제39조입니다(heise·Electrek).
+3) 이 승인은 처음엔 네덜란드에서만 효력이 있었고, 다른 회원국은 각자 인정 여부를 정했습니다(RDW·heise).
+4) 12월 15일 EU 자동차기술위원회(TCMV)에서 회원국들이 집행위 결정 초안을 가중다수결로 지지했습니다(CNBC·Euronews).
+5) 초안 내용은 네덜란드가 EU 전역에 통하는 형식승인을 내줄 수 있게 허용하는 것입니다(Euronews·Startup Fortune Reuters 인용).
+6) 집행위가 1월에 결정을 채택하면 테슬라가 배포를 시작합니다(CNBC·Euronews).
+가중다수결은 15개국 이상, 그리고 EU 인구 65% 이상의 찬성이 조건입니다(CNBC·The Next Web).
+
+■ Q7. 유럽 승인이 한국에도 효력이 있나요?
+A. 없습니다. 한국은 EU 형식승인을 그대로 따르지 않습니다.
+한국에서 감독형 FSD가 열린 근거는 한미 FTA 특례입니다(조달경제신문·데일리안).
+그래서 미국산 차량만 대상이고, 중국산 모델3·모델Y는 아직 쓸 수 없습니다(조달경제신문·OBC).
+유럽 결정이 국내 논의에 어떤 영향을 줄지는 알 수 없습니다(미확정).
+
+■ 한 줄로 정리하면
+레벨2는 사람이 운전자, 레벨3은 조건부로 시스템이 운전자입니다.
+감독형 FSD를 켜도 운전자는 여러분입니다.
+다음 운전 때 기능을 켜기 전에 "지금 이 순간 운전 책임은 나에게 있다"를 한 번 소리 내어 확인해 보세요.
+
+이 글은 12월 16일 기준 SAE·UN 조약 데이터베이스·CLEPA·RDW·정책브리핑·테슬라 매뉴얼과 CNBC·Euronews·The Next Web·heise·Electrek 등 보도를 검색 결과로 대조해 정리했습니다. 법 조문 해석은 일반 정보이며, 개별 사고 판단은 전문가 상담이 필요합니다.
+
+■ 출처·참고
+- SAE(J3016 자율주행 단계 정의 표준): https://saemobilus.sae.org/content/j3016_202104
+- ANSI 웹스토어(SAE J3016 최신판 소개): https://webstore.ansi.org/standards/sae/sae30162026
+- 카네기멜런대 Koopman(SAE J3016 사용자 가이드): https://users.ece.cmu.edu/~koopman/j3016/index.html
+- UN 조약 데이터베이스(UN 규정 제171호 DCAS): https://treaties.un.org/doc/Publication/MTDSG/Volume%20I/Chapter%20XI/XI-B-16-171.en.xml
+- CLEPA(UN DCAS 규정 환영 발표): https://clepa.eu/insights-updates/news/clepa-welcomes-new-un-regulation-on-driver-control-assistance-systems-to-enhance-road-safety
+- 테슬라 오너스 매뉴얼(모델 X 풀 셀프 드라이빙(감독형)): https://www.tesla.com/ownersmanual/modelx/ko_kr/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html
+- InsideEVs(FSD 스트라이크 정지 사례 보도): https://insideevs.com/news/775161/tesla-fsd-revoked/
+- 정책브리핑(레벨3 자율주행차 안전기준 관련 정책뉴스): https://m.korea.kr/news/policyNewsView.do?newsId=148901990
+- 뉴스토마토(레벨3 차량 판매 허용 보도): https://newstomato.com/ReadNews.aspx?no=943533
+- 국가법령정보센터(도로교통법 관련 자료): https://law.go.kr/detcInfoP.do?detcSeq=166685
+- 법무법인 세종(도로교통법 개정 뉴스레터): https://www.shinkim.com/kor/media/newsletter/1785
+- RDW(FSD Supervised 형식승인 설명): https://www.rdw.nl/en/news/2026/explanation-of-the-type-approval-of-fsd-supervised
+- heise(네덜란드 한정 승인 보도): https://heise.de/-11253269
+- Electrek(네덜란드 RDW 승인 보도): https://electrek.co/2026/04/10/tesla-fsd-supervised-approved-netherlands-rdw-europe/
+- The Next Web(네덜란드 승인 보도): https://thenextweb.com/news/tesla-fsd-supervised-netherlands-europe
+- CNBC(테슬라 EU 승인 보도): https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html
+- Euronews(EU 27개국 승인 보도): https://www.euronews.com/2026/12/15/tesla-gets-green-light-for-assisted-driving-in-all-27-eu-countries
+- Startup Fortune(Reuters 인용 표결 보도): https://startupfortune.com/eu-member-states-vote-to-back-tesla-assisted-driving-across-the-bloc/
+- 다음뉴스(FSD 사고 시 운전자 책임 보도): https://v.daum.net/v/20251125183348639
+- SBS Biz(테슬라 자율주행 범위 보도): https://biz.sbs.co.kr/amp/article/20000274245
+- 조달경제신문(중국산 FSD 불가 보도): https://www.jodaleconomy.com/news/articleView.html?idxno=3118
+- OBC 더원방송(중국산 FSD 불가 보도): http://www.theonetv.kr/news/articleView.html?idxno=253864
+- 데일리안(한미 FTA와 FSD 도입 보도): https://www.dailian.co.kr/news/view/1572970
