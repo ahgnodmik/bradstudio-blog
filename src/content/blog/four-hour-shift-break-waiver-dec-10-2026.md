@@ -78,7 +78,7 @@ sources:
 internalLinks:
   - "bs-20260930-003"
   - "bs-20261025-003"
-  - "bs-20261020-002"
+  - "bs-20261020-005"
 
 monetization:
   methods:

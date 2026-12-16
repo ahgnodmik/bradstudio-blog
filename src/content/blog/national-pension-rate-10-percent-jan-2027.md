@@ -68,7 +68,7 @@ sources:
     accessedAt: 2026-12-11
 
 internalLinks:
-  - "bs-20261208-003"
+  - "bs-20261208-006"
   - "bs-20261027-003"
 
 monetization:
