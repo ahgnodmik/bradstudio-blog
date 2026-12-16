@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/15/this-69-keychain-camera-has-an-8mp-sensor-and-six-snap-on-lenses-including-a-fisheye/'
 
-status: draft
+status: published
 
 category: world
 tags:

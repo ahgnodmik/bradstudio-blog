@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Testalize.me"
   creditUrl: "https://unsplash.com/@testalizeme"
 
-status: draft
+status: published
 
 category: world
 tags:

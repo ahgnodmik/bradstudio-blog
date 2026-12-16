@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Dan Burton"
   creditUrl: "https://unsplash.com/@dan__burton"
 
-status: draft
+status: published
 
 category: money
 tags:
