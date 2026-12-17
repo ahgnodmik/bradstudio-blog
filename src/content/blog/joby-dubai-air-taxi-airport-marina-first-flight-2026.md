@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/aircraft/joby-electric-air-taxi-dubai-marina-vertiport-flights/'
 
-status: draft
+status: published
 
 category: world
 tags:
