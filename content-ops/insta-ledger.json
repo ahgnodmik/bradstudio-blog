@@ -725,5 +725,17 @@
   "why-only-now/delivered/221-this-69-keychain-camera-has-an-8mp-senso.json": {
     "contentId": "bs-20261217-002",
     "date": "2026-12-17"
+  },
+  "abroad-now/pending/2026-12-17-eu-tiktok-1-9-billion-euro-fine.json": {
+    "contentId": "bs-20261218-001",
+    "date": "2026-12-18"
+  },
+  "abroad-now/pending/2026-12-17-eu-tiktok-fine-addictive-design.json": {
+    "skipped": "merged into bs-20261218-001",
+    "date": "2026-12-18"
+  },
+  "why-only-now/delivered/225-joby-air-taxi-cuts-a-45-min-dubai-airpor.json": {
+    "contentId": "bs-20261218-002",
+    "date": "2026-12-18"
   }
 }
