@@ -1,0 +1,96 @@
+제목: EU 틱톡 과징금 19억1천만 유로 — DSA 최대 제재, 무한 스크롤·야간 이용 손본다(12월 17일 결정)
+
+틱톡을 오래 봐도 괜찮은 건지 궁금했다면, 유럽은 그 답을 법으로 내놨습니다.
+
+EU 집행위원회가 2026년 12월 17일(현지시간) 틱톡에 19억1,000만 유로의 과징금을 매겼습니다. 이번 EU 틱톡 과징금의 근거는 디지털서비스법(DSA)입니다. 문제 삼은 대상은 콘텐츠가 아니라 앱의 설계입니다. 무한 스크롤, 자동 재생, 맞춤형 추천이 이용자를 붙잡아 두는데 틱톡이 그 위험을 제대로 다루지 않았다는 판단입니다. 핵심 내용을 순서대로 정리했습니다.
+
+■ 핵심 요약 5줄
+- 누가: EU 집행위원회
+- 언제: 2026년 12월 17일
+- 얼마: 19억1,000만 유로(약 '19억 유로'로 반올림 보도)
+- 왜: DSA 제34조(위험 평가)·제35조(위험 완화) 위반
+- 다음: 틱톡은 2027년 5월 말까지 시정 계획 제출, 틱톡은 항소 방침
+
+■ 틱톡 DSA 위반 내용 — 조항 두 개
+DSA는 EU 안 월 이용자가 4,500만 명을 넘는 플랫폼에 무거운 의무를 지웁니다.
+이런 곳을 '초대형 온라인 플랫폼(VLOP)'이라고 부릅니다.
+틱톡은 2023년 이 명단에 처음 올랐습니다.
+제34조는 서비스가 만드는 위험을 스스로 찾아 평가하라는 조항입니다.
+제35조는 찾은 위험을 실제로 줄이라는 조항입니다.
+집행위는 틱톡이 두 의무를 모두 지키지 않았다고 봤습니다.
+특히 미성년자와 취약한 성인이 영향을 크게 받는다고 지적했습니다.
+조항별 과징금 액수를 나눈 보도도 있지만 한 곳에서만 확인돼 여기서는 다루지 않습니다(확인 필요).
+
+■ 중독성 설계로 지목된 기능 3가지
+1) 무한 스크롤: 피드가 끝나지 않아 멈출 지점이 없습니다.
+2) 자동 재생: 다음 영상이 저절로 시작됩니다.
+3) 개인화 추천: 취향을 정밀하게 맞춘 영상이 계속 나옵니다.
+세 기능이 합쳐지면 '조금만 더'가 반복되는 구조가 됩니다.
+집행위는 이 구조가 이용자의 건강과 안녕에 위험을 준다고 판단했습니다.
+여기서 '중독'은 집행위의 규제 판단 표현입니다.
+개인의 의학적 진단과는 다른 개념입니다.
+
+■ 틱톡 무한 스크롤 금지 등 시정 요구
+과징금만 낸다고 끝나는 결정이 아닙니다.
+집행위는 앱을 고치라고 요구했습니다.
+보도로 확인된 요구는 다음과 같습니다.
+- 무한 스크롤 기능을 단계적으로 끄기
+- 형식적 알림이 아닌, 실제로 멈추게 하는 화면 시간 휴식 장치
+- 미성년자의 야간 이용 제한
+- 고도로 개인화된 추천 방식 조정
+자동 재생을 기본값에서 끄라는 요구가 들어 있다는 보도도 있습니다(확인 필요).
+틱톡은 2027년 5월 말까지 시정 계획을 내야 합니다.
+이행하지 않으면 전 세계 일평균 매출의 최대 5%까지 이행강제금이 하루 단위로 붙을 수 있습니다.
+DSA 과징금 상한은 연간 전 세계 매출의 6%입니다.
+
+■ 사건 흐름 한 줄씩
+- 2023년: 틱톡, DSA 초대형 플랫폼으로 지정
+- 2026년 2월: 집행위, 중독성 설계 관련 잠정 결론 발표
+- 이후: 틱톡이 변경안 제출, 집행위는 불충분하다고 판단
+- 2026년 12월 17일: 최종 결정, 19억1,000만 유로 부과
+- 2027년 5월 말: 시정 계획 제출 기한
+
+■ 틱톡 반응 — "강하게 반대, 항소"
+틱톡은 결정에 강하게 반대한다고 밝혔습니다.
+EU 법원에 항소하겠다는 입장입니다.
+성실하게 개선안을 냈는데 받아들여지지 않았다고 주장했습니다.
+DSA에 '중독성 설계'라는 공식 범주가 없다는 반론도 폈습니다.
+항소 일정과 결과는 미확정입니다.
+항소 중에도 시정 계획 기한이 그대로 유지될지 역시 발표된 내용이 없습니다(미확정).
+
+■ DSA 역대 최대 과징금, 앞선 두 건과 비교
+- X: 2025년 12월, 1억2,000만 유로(DSA 첫 과징금, 파란 체크 인증 문제 등)
+- 알리익스프레스: 2026년 7월, 5억5,000만 유로(불법·위조 상품 위험 관리 미흡)
+- 틱톡: 2026년 12월, 19억1,000만 유로(중독성 설계 위험 평가·완화 미흡)
+직전 최대였던 알리익스프레스 건의 3배를 넘습니다.
+불과 1년 사이에 DSA 과징금 규모가 크게 커졌습니다.
+세 건 모두 사유가 다릅니다.
+허위 인증, 불법 상품, 앱 설계로 대상이 넓어지고 있습니다.
+
+■ 한국 이용자에게는?
+이번 결정은 EU 법에 따른 것입니다.
+적용 대상은 EU 지역 서비스입니다.
+한국 틱톡 앱이 같은 방식으로 바뀔지는 발표가 없습니다(미확정).
+다만 글로벌 앱은 한 지역의 규제에 맞춘 기능을 다른 지역에도 넓히는 경우가 있습니다.
+향후 틱톡 공지와 앱 업데이트 내용을 지켜볼 필요가 있습니다.
+
+■ 지금 해 볼 일
+오늘 틱톡 설정에서 '스크린 타임' 메뉴를 열어 보세요.
+하루 사용 시간 제한과 휴식 알림이 켜져 있는지 1분이면 확인됩니다.
+자녀가 쓴다면 보호자 연결 기능이 연결돼 있는지 함께 점검하세요.
+
+이 글은 12월 18일 기준으로 EU 집행위원회 발표와 Euronews·RTÉ·France 24·TechCrunch·Al Jazeera·BleepingComputer·Business Standard·SCMP 보도를 검색 결과로 대조해 정리했습니다. 두 곳 이상에서 확인되지 않은 내용은 확인 필요, 발표되지 않은 내용은 미확정으로 표시했습니다. 금액은 유로 기준입니다.
+
+■ 출처·참고
+- EU 집행위원회(틱톡 DSA 과징금 보도자료): https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854
+- EU 집행위원회 디지털 전략(틱톡 과징금 발표): https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act
+- Euronews(틱톡 과징금·기능 개편 명령 보도): https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features
+- RTÉ(틱톡 과징금 보도): https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine/
+- France 24(틱톡 기록적 과징금 보도): https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design
+- TechCrunch(틱톡 중독성 설계 과징금 보도): https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/
+- Al Jazeera(EU 틱톡 과징금 발표 보도): https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design
+- BleepingComputer(틱톡 DSA 과징금 보도): https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
+- Business Standard(틱톡 과징금·항소 보도): https://www.business-standard.com/amp/world-news/eu-hits-tiktok-with-record-1-9-billion-fine-for-breaching-digital-rules-126121700872_1.html
+- EU 집행위원회 디지털 전략(초대형 플랫폼 지정 안내): https://digital-strategy.ec.europa.eu/en/policies/dsa-vlops
+- EU 집행위원회 디지털 전략(알리익스프레스 과징금 발표): https://digital-strategy.ec.europa.eu/en/news/commission-fines-aliexpress-eu550-million-breaching-digital-services-act
+- EU 집행위원회 디지털 전략(X 과징금 발표): https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act
