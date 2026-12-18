@@ -31,6 +31,7 @@
 사업 경비를 결제하는 카드가 홈택스에 등록돼 있는지 확인합니다.
 등록된 카드는 사용 내역을 홈택스에서 모아 볼 수 있습니다.
 새로 만든 카드가 있다면 등록이 빠지지 않았는지 보세요.
+등록한 달 이전 사용 내역은 홈택스에서 조회되지 않는다는 안내가 있습니다.
 매입세액 공제 요건은 거래마다 다르므로 국세청 안내로 확인하세요.
 
 □ 6. 매입 증빙 한곳에 모으기 (30분)
@@ -97,6 +98,8 @@
 - 국세청(현금영수증·신용카드 발급 시 혜택 안내): https://nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2469&cntntsId=7794
 - 국세청(사업용 신용카드 개요): https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2475&cntntsId=7799
 - 국세청(간이지급명세서 제출 안내): https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8635
+- 대한민국 정책브리핑(사업용 신용카드 등록 안내): https://www.korea.kr/news/policyNewsView.do?newsId=148958611
+- 서울시 미디어허브(지급명세서 매월 제출 안내 기사): https://mediahub.seoul.go.kr/archives/2001403
 - 대한민국 정책브리핑(부가가치세 확정신고 안내 정책뉴스): https://www.korea.kr/news/policyNewsView.do?newsId=148957887
 - 헤럴드경제(카드매출 세액공제 1년 연장 보도): https://www.heraldk.com/article/2026120221160414467
 - 노컷뉴스(카드매출 세액공제 연장 관련 보도): https://www.nocutnews.co.kr/news/6616743
