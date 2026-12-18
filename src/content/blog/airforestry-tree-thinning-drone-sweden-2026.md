@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/drones/airforestry-tree-harvesting-drones/'
 
-status: draft
+status: published
 
 category: world
 tags:

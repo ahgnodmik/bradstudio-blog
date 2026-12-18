@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Simon Kadula"
   creditUrl: "https://unsplash.com/@simonkadula"
 
-status: draft
+status: published
 
 category: money
 tags:

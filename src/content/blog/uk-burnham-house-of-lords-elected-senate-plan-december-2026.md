@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Linda Gerbec"
   creditUrl: "https://unsplash.com/@lsgerbec"
 
-status: draft
+status: published
 
 category: world
 tags:
