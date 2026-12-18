@@ -1,0 +1,82 @@
+제목: 간벌 드론 에어포레스트리 정리 — 폭 6.2m 드론이 나무 베어 들고 나온다, 스베아스코그 계약은 2028~2035년
+
+숲을 솎아 내는 일에 드론이 실제로 쓰일 수 있는지 궁금한 분을 위해 지금까지 나온 소식을 정리합니다.
+
+간벌 드론을 만드는 곳은 스웨덴 웁살라의 스타트업 에어포레스트리(AirForestry)입니다. 큰 전기 드론이 나무 위에서 가지를 치고 밑동을 자른 뒤, 나무를 통째로 매달고 숲 밖으로 옮깁니다. 2026년 5월 실제 생산림에서 첫 수확을 했다고 회사가 밝혔고, 여러 해외 매체가 이를 보도했습니다. 다만 아직 돈을 받고 하는 상용 작업은 시작 전입니다.
+
+■ 핵심 3줄 요약
+- 폭 6.2m 전기 드론이 약 200kg을 들어 올려 나무를 숲 밖으로 나른다.
+- 2026년 5월 스웨덴 실제 숲에서 첫 드론 수확 시연을 했다.
+- 스웨덴 국영 산림회사 스베아스코그와 2028~2035년 7년 계약을 맺었다.
+
+■ 에어포레스트리 드론, 무엇이 새로운가
+지금 간벌은 대부분 땅 위 장비로 합니다.
+수확기가 숲에 들어가 나무를 베고, 운반 차량이 실어 나릅니다.
+장비가 다닐 작업로를 내야 하고, 바퀴가 지나간 자리는 흙이 단단하게 눌립니다.
+에어포레스트리는 이 과정을 공중으로 옮겼습니다.
+드론이 고른 나무 위에 멈춰 뜹니다.
+줄 끝에 달린 수확 도구가 줄기를 붙잡습니다.
+위에서 아래로 가지를 훑어 내고 마지막에 밑동을 자릅니다.
+도구가 줄기를 놓지 않아서 나무는 바닥에 넘어지지 않습니다.
+드론은 나무를 매단 채 날아올라 임도 옆 집하 지점에 내려놓습니다.
+TechRadar와 Forest Machine Magazine이 같은 작업 순서를 소개했습니다.
+
+■ 숫자로 본 간벌 드론
+- 기체 폭: 6.2m. 영어권 매체는 '20피트 드론'이라고 부릅니다(TechRadar·Forest Machine Magazine·AgTecher 일치).
+- 들어 올리는 무게: 약 200kg(회사 자료·AgTecher 일치).
+- 수확 도구 무게: 약 60kg(TechRadar·AgTecher 일치).
+- 로터 6개·탄소섬유 프레임: 한 곳에서만 확인(확인 필요).
+- 도구 포함 비행 총무게 약 265kg: 한 곳에서만 확인(확인 필요).
+배터리 용량과 한 번 비행 시간은 서로 맞는 수치를 두 곳에서 찾지 못해 뺐습니다.
+
+■ 5월 첫 수확, 어디까지 해냈나
+에어포레스트리는 2026년 5월 스웨덴의 실제 생산림에서 드론으로 나무를 수확했다고 발표했습니다.
+TechRadar, Wood Central, Forest Machine Magazine이 이 소식을 다뤘습니다.
+여기서 꼭 짚을 부분이 있습니다.
+실제 숲 수확과 '사람 조작 없는 완전 자율 수확'은 서로 다른 장소에서 따로 했습니다.
+완전 자율 수확은 시험장에서만 보여 줬습니다.
+TechRadar는 실제 숲에서 자율로 일하는 모습은 아직 확인되지 않았다고 지적했습니다.
+4월에 착륙 없이 나무 두 그루를 이어서 수확했다는 소식도 있었지만 한 곳에서만 보였습니다(확인 필요).
+
+■ 스베아스코그 계약과 SAPP 공동 시범 사업
+스웨덴 국영 산림회사 스베아스코그(Sveaskog)는 에어포레스트리와 7년 계약을 맺었습니다.
+드론 간벌 작업을 2028년부터 2035년까지 사들이는 내용입니다.
+회사 보도자료와 TechRadar, Forest Machine Magazine에서 같은 기간을 확인했습니다.
+해마다 1,000헥타르 규모라는 보도도 있으나 한 곳뿐입니다(확인 필요).
+스웨덴 대형 산림회사 네 곳도 함께 움직입니다.
+SCA 공식 뉴스에 따르면 SCA, 홀멘, 스토라 엔소, 스베아스코그가 에어포레스트리와 공동 시범 사업 'SAPP'를 진행합니다.
+실제 작업 현장에서 자율 드론 간벌을 키우고 평가하는 것이 목적입니다.
+사업비 2,000만 스웨덴 크로나는 공식 자료 한 곳에서만 봤습니다(확인 필요).
+노르웨이 국영 산림기관 스타트스코그(Statskog)와도 협력을 발표했습니다.
+
+■ 아직 풀리지 않은 문제: 비용
+스웨덴 산림연구소 스코그포르스크(Skogforsk)는 2024년 연구 노트를 냈습니다.
+드론 한 대로 꾸린 시스템은 기존 수확기와 운반차 조합보다 비용 경쟁력이 떨어진다고 봤습니다.
+환경 측면 효과는 좋게 평가했습니다.
+회사는 여러 대를 함께 띄워 작업량을 늘리겠다는 입장입니다.
+시간당 약 100그루라는 목표는 회사 쪽 설명입니다(확인 필요).
+들 수 있는 무게에 한계가 있어 큰 나무를 모두 베는 작업이 아니라 가는 나무를 솎는 간벌에 맞춘 장비입니다.
+
+■ 확인된 것과 아닌 것
+- 확인: 제조사·소재지, 폭 6.2m, 약 200kg 적재, 2026년 5월 실제 숲 첫 수확, 자율 수확은 시험장 시연, 스베아스코그 2028~2035년 계약
+- 확인 필요: 로터 수, 총무게, 연간 면적, SAPP 사업비, 시간당 그루 수
+- 미확정: 판매 가격, 한국 도입 계획
+
+■ 다음에 볼 일정
+첫째, SAPP 공동 시범 사업 평가 결과가 언제 공개되는지 지켜보세요.
+둘째, 2028년 스베아스코그 계약 작업이 예정대로 시작되는지 확인하세요.
+이 두 가지가 나오면 간벌 드론이 숲에서 비용을 맞출 수 있는지 판단할 수 있습니다.
+관심 있는 분은 오늘 에어포레스트리 보도자료 페이지를 즐겨찾기에 넣어 두세요.
+
+※ 12월 19일 기준으로 에어포레스트리 보도자료, SCA 공식 뉴스, 스코그포르스크 연구 노트, 웁살라대학교, TechRadar, Forest Machine Magazine, Wood Central, AgTecher를 검색 결과로 대조했습니다. 두 곳 이상 일치한 내용만 단정했고, 한 곳에서만 본 수치는 '확인 필요'로 표시했습니다. 금액은 원화로 바꾸지 않았습니다.
+
+■ 출처·참고
+- TechRadar(20피트 간벌 드론과 자율 수확 현황 보도): https://techradar.com/pro/this-20-foot-drone-fells-trees-and-flies-them-out-of-the-woods-but-the-ai-that-makes-the-business-work-hasnt-left-the-test-field-yet
+- Forest Machine Magazine(에어포레스트리 첫 나무 수확 보도): https://forestmachinemagazine.com/airforestry-harvests-its-first-tree/
+- Wood Central(자율 드론 첫 나무 수확 보도): https://woodcentral.com.au/autonomous-tree-harvesting-drone-world-first/
+- 에어포레스트리(스베아스코그 협력 보도자료): https://news.cision.com/airforestry/r/sveaskog-partner-up-with-airforestry,c3665735
+- SCA(드론 간벌 공동 시범 사업 소식): https://www.sca.com/en/media/news/2026/thinning-from-above-with-drones/
+- 에어포레스트리(스타트스코그 협력 보도자료): https://news.cision.com/airforestry/r/airforestry-and-statskog-elevate-thinning-to-new-heights-in-swedish-norwegian-collaboration,c4100100
+- 스코그포르스크(간벌용 드론 가능성 연구 노트, 2024): https://skogforsk.se/english/research--results/research-notes/2024/the-potential-of-aerial-drones-for-thinning-operations
+- AgTecher(에어포레스트리 수확 드론 제품 정보): https://agtecher.com/drones/airforestry-harvest-drone-sustainable-forestry-solution
+- 웁살라대학교(드론 간벌 연구 소식, 2023): https://uu.se/en/news/2023/2023-02-23-using-drones-to-thin-the-forest
