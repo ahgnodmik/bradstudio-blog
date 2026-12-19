@@ -745,5 +745,13 @@
   "why-only-now/delivered/223-saw-wielding-forestry-drone-cleaves-tree.json": {
     "contentId": "bs-20261219-002",
     "date": "2026-12-19"
+  },
+  "abroad-now/delivered/2026-12-19-japan-hokkaido-earthquake-warning.json": {
+    "contentId": "bs-20261220-001",
+    "date": "2026-12-20"
+  },
+  "why-only-now/delivered/229-skil-s-two-headed-drill-quickly-switches.json": {
+    "contentId": "bs-20261220-002",
+    "date": "2026-12-20"
   }
 }
