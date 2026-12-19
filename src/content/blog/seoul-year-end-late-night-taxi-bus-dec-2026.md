@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Minku Kang"
   creditUrl: "https://unsplash.com/@minkus"
 
-status: draft
+status: published
 
 category: living
 tags:

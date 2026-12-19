@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Bing Hui Yau"
   creditUrl: "https://unsplash.com/@yaubinghui"
 
-status: draft
+status: published
 
 category: world
 tags:
