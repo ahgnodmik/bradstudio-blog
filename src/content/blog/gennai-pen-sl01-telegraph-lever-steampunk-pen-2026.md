@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/09/23/the-gennai-pen-sl01-is-closer-to-clockwork-than-stationery/'
 
-status: draft
+status: published
 
 category: world
 tags:

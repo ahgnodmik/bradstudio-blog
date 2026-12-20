@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Nikola Cirkovic"
   creditUrl: "https://unsplash.com/@cirkanye"
 
-status: draft
+status: published
 
 category: world
 tags:

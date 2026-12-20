@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Stephanie Barbour"
   creditUrl: "https://unsplash.com/@my_perspective"
 
-status: draft
+status: published
 
 category: money
 tags:
