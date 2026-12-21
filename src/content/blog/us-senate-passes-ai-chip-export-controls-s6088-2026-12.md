@@ -1,7 +1,7 @@
 ---
 contentId: "bs-20261222-001"
-title: "미 상원, AI칩 수출통제 패키지(S.6088) 만장일치 통과 — 하원 표결 남아, 중국은 '단호한 조치' 예고"
-description: "미국 상원이 2026년 12월 20일 중국의 첨단 AI칩 확보를 막는 수출통제 패키지 '수출통제 현대화법(S.6088)'을 만장일치 동의로 통과시켰다. AI 오버워치법·칩보안법·매치법이 묶였다. 아직 법이 된 것은 아니고 하원 3분의 2 찬성과 대통령 서명이 남았다. 중국 반응과 한국 장비·메모리 업체에 닿는 지점, 미확정 사항을 정리했다."
+title: "미 의회, AI칩 수출통제 패키지(S.6088) 통과 — 상원 만장일치·하원 331대 0, 대통령 서명 남아"
+description: "미국 상원이 2026년 12월 20일 중국의 첨단 AI칩 확보를 막는 수출통제 패키지 '수출통제 현대화법(S.6088)'을 만장일치 동의로 통과시켰다. AI 오버워치법·칩보안법·매치법이 묶였다. 하원도 12월 21일(현지시간) 331대 0으로 통과시켰다. 대통령 서명이 남았다. 중국 반응과 한국 장비·메모리 업체에 닿는 지점, 미확정 사항을 정리했다."
 pubDate: 2026-12-22
 thumbnail:
   url: "https://images.unsplash.com/photo-1775147514417-b9b6d50c7b69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Alexandra Tran"
   creditUrl: "https://unsplash.com/@alexgoesglobal"
 
-status: draft
+status: published
 
 category: world
 tags:
@@ -24,7 +24,7 @@ primaryKeyword: "미국 상원 AI칩 수출통제 법안 통과"
 secondaryKeywords:
   - "수출통제 현대화법 S.6088"
   - "AI 오버워치법 칩보안법 매치법 상원 통과"
-  - "AI칩 수출통제 하원 표결"
+  - "AI칩 수출통제 하원 통과"
   - "매치법 삼성전자 SK하이닉스 영향"
 intent: informational
 funnelStage: awareness
@@ -39,6 +39,12 @@ internalLinks:
   - "bs-20261116-002"
 
 sources:
+  - title: "House sends China chip sales crackdown to Trump's desk — Axios"
+    url: "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+    accessedAt: 2026-12-22
+  - title: "House passes AI chip export restrictions, sending bill to Trump's desk — NBC News"
+    url: "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+    accessedAt: 2026-12-22
   - title: "Senate approves AI chip export control bills amid Nvidia scandal, sends to House — CNBC"
     url: "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
     accessedAt: 2026-12-22
@@ -98,7 +104,7 @@ monetization:
 
 faq:
   - question: "법안이 이제 법이 된 건가요?"
-    answer: "아닙니다. 상원만 통과했습니다. 하원이 같은 내용을 통과시키고 대통령이 서명해야 법이 됩니다(CNBC·Engadget). 하원은 3분의 2 찬성이 필요한 신속 절차로 표결할 예정이라는 보도가 있습니다(IBTimes·HNGN). 하원 결과는 미확정입니다."
+    answer: "아직 아닙니다. 상원(12월 20일)과 하원(12월 21일, 331대 0)을 모두 통과했고 대통령 서명이 남았습니다(Axios·NBC News). 서명 여부와 시점은 미확정입니다."
   - question: "'승인'인가요, '통과'인가요?"
     answer: "상원 본회의 통과입니다. 위원회 승인이 아니라 본회의에서 만장일치 동의(unanimous consent) 방식으로 처리됐습니다(Bloomberg·The Hill). 일부 매체는 구두 표결로 적어 표현이 엇갈립니다."
   - question: "어떤 법안들이 묶였나요?"
@@ -112,7 +118,7 @@ seo:
   noindex: false
 ---
 
-"미 상원이 AI칩 수출 규제법을 통과시켰다"는 뉴스를 보고 이제 바로 시행되는지 궁금하다면, 답은 아니다. 상원 문턱만 넘었고, 하원과 대통령 서명이 남았다.
+"미 의회가 AI칩 수출 규제법을 통과시켰다"는 뉴스를 보고 이제 바로 시행되는지 궁금하다면, 답은 아직 아니다. 상원과 하원을 넘었고, 대통령 서명이 남았다.
 
 미국 상원은 2026년 12월 20일 새벽(현지시간) 중국의 첨단 AI칩 확보를 막는 수출통제 패키지를 처리했다(Bloomberg·U.S. News). 방식은 만장일치 동의다. 반대 의원이 한 명도 없었다는 뜻이다(The Hill·Engadget). 위원회 '승인'이 아니라 본회의 '통과'다.
 
@@ -131,7 +137,7 @@ seo:
     <tr><td>발의</td><td>톰 코튼 상원의원(공화·아칸소)</td></tr>
     <tr><td>상원 처리</td><td>2026년 12월 20일, 만장일치 동의로 본회의 통과</td></tr>
     <tr><td>핵심 내용</td><td>AI 오버워치법·칩보안법·매치법을 한 법안으로 묶음</td></tr>
-    <tr><td>다음 단계</td><td>하원 표결(3분의 2 찬성 필요) → 대통령 서명</td></tr>
+    <tr><td>다음 단계</td><td>하원 통과(12월 21일, 331대 0) → 대통령 서명 대기</td></tr>
     <tr><td>중국</td><td>"단호한 조치" 예고, 구체 내용 없음</td></tr>
     <tr><td>시행</td><td>미확정(법 제정 전)</td></tr>
   </tbody>
@@ -169,9 +175,9 @@ seo:
 
 ## 하원은 언제, 어떻게
 
-하원은 현지시간 12월 21일(월) 표결할 예정이었다(Yahoo Finance·IBTimes). 절차는 '규칙 적용 정지(suspension)' 방식이다. 토론을 줄이는 대신 3분의 2 찬성이 필요하다(IBTimes·HNGN). 하원이 상원안을 그대로 통과시키면 트럼프 대통령에게 넘어간다(Engadget·HNGN).
+하원은 현지시간 12월 21일(월) 표결해 331대 0으로 통과시켰다(Axios·NBC News). 절차는 '규칙 적용 정지(suspension)' 방식이다. 토론을 줄이는 대신 3분의 2 찬성이 필요하다(IBTimes·HNGN). 법안은 트럼프 대통령에게 넘어갔다(Axios·NBC News).
 
-이번 의회(제119대) 임기는 2027년 1월 3일 끝난다(HNGN). 임기 안에 처리하지 못하면 새 의회에서 다시 시작해야 한다. 하원 표결 결과는 이 글 작성 시점까지 확인하지 못했다(미확정). 하원이 상원 통합안을 표결할지, 개별 법안으로 나눠 표결할지도 분명하지 않다는 보도가 있다(HNGN, 확인 필요).
+이번 의회(제119대) 임기는 2027년 1월 3일 끝난다(HNGN). 임기 안에 처리하지 못하면 새 의회에서 다시 시작해야 한다. 하원 통과로 임기 안 의회 절차는 끝났다. 대통령 서명 여부와 시점은 미확정이다.
 
 ## 중국과 업계 반응
 
@@ -198,8 +204,8 @@ seo:
   </thead>
   <tbody>
     <tr><td>상원</td><td>12월 20일 만장일치 동의로 통과</td><td>최종 공개 문구 세부</td></tr>
-    <tr><td>하원</td><td>3분의 2 찬성 필요한 절차로 표결 예정</td><td>표결 결과</td></tr>
-    <tr><td>대통령</td><td>하원 통과 시 서명 단계</td><td>서명 여부·시점</td></tr>
+    <tr><td>하원</td><td>12월 21일 331대 0 통과</td><td>—</td></tr>
+    <tr><td>대통령</td><td>서명 대기</td><td>서명 여부·시점</td></tr>
     <tr><td>중국</td><td>외교부 "단호한 조치" 예고</td><td>구체적 보복 내용</td></tr>
     <tr><td>한국</td><td>매치법이 핵심 변수라는 분석</td><td>중국 공장 예외 조항 유지 여부</td></tr>
   </tbody>
@@ -209,8 +215,8 @@ seo:
 
 뉴스를 볼 때 세 가지를 확인하자.
 
-1. 제목의 '통과'가 상원인지 하원인지 본다. 지금은 상원만 통과했다.
-2. 하원 결과는 미국 하원 사무처(clerk.house.gov) 표결 기록이나 주요 통신사 속보로 확인한다.
+1. 제목의 '통과'가 의회 통과인지 서명·발효인지 본다. 지금은 의회만 통과했다.
+2. 서명 여부는 백악관 발표나 주요 통신사 속보로 확인한다.
 3. 반도체 관련 투자나 사업 판단을 앞두고 있다면, 매치법 최종 문구에서 '기존 중국 공장 예외' 조항부터 찾아본다.
 
 오늘 congress.gov에서 'S.6088'을 검색해 법안 진행 단계(Latest Action)를 직접 확인해 두자.

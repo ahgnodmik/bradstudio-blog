@@ -2,14 +2,14 @@
 contentId: "bs-20261221-004"
 title: '이번 주 해외 화제·신제품 정리 (12월 3주) — 홋카이도 규모 7.4 지진부터 머리를 돌리는 SKIL 드릴까지 14건'
 description: '12월 14일~20일 블로그에 정리한 해외 이슈 7건과 신제품·신기술 7건을 한 번에 모았다. 일본 황실전범 개정, 중국 간쑤성 지진, 테슬라 주행 보조 EU 표결, FDA 갤러리 승인, EU 틱톡 과징금, 영국 선출 상원 구상, 홋카이도 지진과 픽셀웍스 원·세 바퀴 주행 SUV·이비톨 S-제로·LIT 카메라·조비 두바이 비행·에어포레스트리 드론·SKIL 플립 드릴까지 핵심만 2~3줄로 정리했다.'
-pubDate: 2026-12-21
+pubDate: 2026-12-22
 thumbnail:
   url: "https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
   alt: '핀이 꽂힌 세계 지도(일반 이미지, 특정 기사와 무관)'
   creditName: "Z"
   creditUrl: "https://unsplash.com/@dead____artist"
 
-status: draft
+status: published
 
 category: world
 tags:

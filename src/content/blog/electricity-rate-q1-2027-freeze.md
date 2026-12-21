@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Jon Moore"
   creditUrl: "https://unsplash.com/@thejmoore"
 
-status: draft
+status: published
 
 category: living
 tags:
