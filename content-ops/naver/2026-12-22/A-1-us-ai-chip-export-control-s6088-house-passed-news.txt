@@ -1,0 +1,90 @@
+제목: AI칩 수출통제법 하원 통과 331대 0 — S.6088 핵심 3법과 대통령 서명까지 남은 것 정리
+
+미국이 중국행 AI칩을 법으로 막는다는 뉴스가 쏟아지는데, 무엇이 확정됐고 무엇이 남았는지 한 번에 정리해 드립니다.
+
+AI칩 수출통제법 하원 통과 소식이 12월 21일(미국 현지시간) 나왔습니다. 이름은 '수출통제 현대화법(Export Controls Modernization Act)'이고 법안 번호는 S.6088입니다. 상원과 하원을 모두 넘었습니다. 남은 절차는 대통령 서명 하나입니다. 서명 여부와 시점은 아직 정해지지 않았습니다(미확정).
+
+■ 오늘의 핵심 3줄
+- 상원: 12월 20일(현지시간) 만장일치 동의로 통과
+- 하원: 12월 21일(현지시간) 찬성 331표, 반대 0표로 통과
+- 다음 단계: 트럼프 대통령 서명 대기, 서명 의향은 보도 시점까지 불분명
+
+■ 상원은 반대 없이, 하원은 331대 0
+상원은 일요일 새벽 법안을 처리했습니다.
+방식은 만장일치 동의(unanimous consent)입니다.
+한 명이라도 이의를 내면 이 방식은 쓸 수 없습니다.
+하원은 다음 날 표결했습니다.
+'규칙 적용 정지(suspension)' 절차를 썼습니다.
+토론 시간을 줄이는 대신 출석 의원 3분의 2 찬성이 필요한 방식입니다.
+결과는 331대 0이었습니다.
+NBC News, CNBC, The Hill, AP 기사를 실은 WRAL이 같은 숫자를 전했습니다.
+
+■ 왜 따로 떼어 처리했나
+이 조항들은 원래 연례 국방수권법(NDAA)에 실릴 예정이었습니다.
+국방수권법이 다른 쟁점으로 막히자 의원들이 칩 관련 법안만 떼어 냈습니다.
+CNBC와 The Hill이 이 경위를 보도했습니다.
+최종 통합 문구가 상원 처리 시점에는 공개되지 않았다는 보도도 있습니다(확인 필요).
+
+■ S.6088에 묶인 법안 3가지
+1. AI 오버워치법(AI OVERWATCH Act)
+상무부가 내주는 첨단 AI칩 수출 허가를 의회가 검토할 수 있게 합니다.
+중국·이란·북한 같은 우려국이 대상으로 거론됩니다(CNBC·The Next Web).
+2. 칩보안법(Chip Security Act)
+수출되는 첨단 칩에 위치 확인 기술을 넣도록 요구합니다.
+칩이 목적지를 벗어났거나 조작 시도가 있으면 수출업체가 상무부 산업안보국(BIS)에 알려야 합니다(The Next Web·Al Jazeera).
+3. 매치법(MATCH Act)
+반도체 제조 장비가 대상입니다.
+동맹국 장비업체도 미국과 비슷한 수준으로 대중국 수출을 막도록 압박합니다(Al Jazeera·The Next Web).
+네덜란드 ASML, 일본 도쿄일렉트론이 영향권 기업으로 거론됩니다.
+
+다른 법안이 더 포함됐다는 보도도 있습니다.
+AI 모델 탈취 대응이나 원격 접속 규제 조항이 언급되지만, 교차 확인이 되지 않았습니다(확인 필요).
+
+■ 중국 반응: "단호한 조치"
+중국 외교부 궈자쿤 대변인은 12월 21일 정례 브리핑에서 입장을 냈습니다.
+미국이 국가안보 개념을 넓히고 수출통제를 남용한다며 반대했습니다.
+주권과 기업의 정당한 권익을 지키기 위해 "단호한 조치"를 취하겠다고 했습니다.
+France 24, Free Malaysia Today, Arab News가 같은 발언을 전했습니다.
+어떤 조치인지는 밝히지 않았습니다(미확정).
+
+■ 한국 반도체 업계가 보는 지점
+국내 보도는 세 법안 중 매치법을 가장 큰 변수로 봅니다.
+한국경제, 아시아타임즈, 서울경제, 서울신문이 이 점을 다뤘습니다.
+법 제정 시점에 이미 있던 공장으로, 우려국 밖에 본사를 둔 기업이 운영하는 시설은 신규 통제에서 빠진다는 내용이 보도됐습니다.
+삼성전자 시안, SK하이닉스 우시·다롄 공장이 여기에 해당할 수 있다는 분석입니다(아시아타임즈·서울경제).
+예외 기간은 5년이라는 보도가 있습니다(서울경제 등, 최종 문구 확인 필요).
+장비업계 긴장은 그대로입니다.
+중국 현지 업체에 장비를 팔거나 정비를 해 주는 국내 소부장 기업은 부담이 커질 수 있다는 분석이 나옵니다(아시아타임즈·EBN).
+설치된 장비의 수리·원격 지원까지 허가 대상이 되는지는 보도가 엇갈립니다(확인 필요).
+※ 투자 권유가 아닙니다.
+
+■ 확인된 것 / 아직 모르는 것
+- 확인: 상원 만장일치 동의 통과, 하원 331대 0 통과, 중국 외교부 반발
+- 미확정: 대통령 서명 여부·시점, 중국의 구체적 대응, 시행 규정 내용
+- 확인 필요: 기존 중국 공장 예외의 최종 문구, 수리·정비 허가 범위, 추가 포함 법안
+
+■ 오늘 할 일
+'의회 통과'와 '법 시행'을 구분해서 읽으세요.
+서명 소식은 백악관 발표나 주요 통신사 속보로 확인하면 됩니다.
+반도체 관련 일을 한다면 오늘 congress.gov에서 'S.6088'을 검색해 즐겨찾기에 넣어 두세요.
+진행 단계가 바뀌면 그 페이지에 가장 먼저 반영됩니다.
+
+이 글은 12월 22일(한국시간) 기준으로 NBC News·CNBC·The Hill·AP(WRAL)·VOA·The Next Web·Al Jazeera·France 24·Free Malaysia Today·Arab News와 국내 보도를 검색 결과로 대조해 정리했습니다. 법안 원문은 직접 확인하지 못했습니다. 두 곳 이상에서 확인되지 않은 내용은 확인 필요, 발표되지 않은 내용은 미확정으로 표시했습니다.
+
+■ 출처·참고
+- NBC News(하원 AI칩 수출통제 법안 통과 보도): https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847
+- CNBC(하원 수출통제 법안 통과 보도): https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+- The Hill(하원 첨단 칩 수출통제 패키지 통과 보도): https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/
+- WRAL(AP, 하원 통과 보도): https://www.wral.com/news/ap/c9e2c-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/
+- CNBC(상원 통과 보도): https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+- VOA(상원 통과 보도): https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html
+- The Next Web(3개 법안 내용 보도): https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act
+- Al Jazeera(상원 통과·장비 규제 보도): https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal
+- France 24(중국 외교부 반응 보도): https://www.france24.com/en/live-news/20261221-china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills
+- Free Malaysia Today(중국 외교부 반응 보도): https://www.freemalaysiatoday.com/category/world/2026/12/21/china-vows-resolute-measures-in-response-to-us-chip-legislation
+- Arab News(중국 외교부 반응 보도): https://www.arabnews.com/world/china-vows-resolute-measures-after-us-senate-passes-chip-restriction-bills-3017297
+- 한국경제(매치법 장비 수리 허가 관련 보도): https://www.hankyung.com/article/202612213804i
+- 아시아타임즈(매치법·중국 공장 예외 보도): https://www.asiatime.co.kr/article/20261221500170
+- 서울경제(칩 3법 처리·중국 공장 예외 보도): https://m.sedaily.com/article/20124801
+- 서울신문(동맹국 동참 요구·중국 공장 영향 보도): https://seoul.co.kr/news/economy/2026/12/22/20261222029002
+- EBN(동맹국 장비 겨냥 수출통제 보도): https://www.ebn.co.kr/news/articleView.html?idxno=1734965
