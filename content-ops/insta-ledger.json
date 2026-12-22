@@ -769,5 +769,17 @@
   "why-only-now/delivered/233-seiko-s-new-alarm-clock-is-basically-a-b.json": {
     "contentId": "bs-20261222-002",
     "date": "2026-12-22"
+  },
+  "abroad-now/delivered/2026-12-22-us-house-ai-chip-export-controls.json": {
+    "skipped": "bs-20261222-001(AI칩 수출통제 하원 통과 반영)과 같은 주제",
+    "date": "2026-12-23"
+  },
+  "abroad-now/delivered/2026-12-22-tripledemic-covid-flu-rsv-holiday.json": {
+    "contentId": "bs-20261223-001",
+    "date": "2026-12-23"
+  },
+  "why-only-now/delivered/235-adidas-futurecool-s-3d-printed-sneaker-p.json": {
+    "contentId": "bs-20261223-002",
+    "date": "2026-12-23"
   }
 }
