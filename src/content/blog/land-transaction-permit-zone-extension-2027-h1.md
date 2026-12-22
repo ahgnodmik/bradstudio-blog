@@ -9,7 +9,7 @@ thumbnail:
   creditName: "katherine medelo"
   creditUrl: "https://unsplash.com/@k_mdl"
 
-status: draft
+status: published
 
 category: money
 tags:

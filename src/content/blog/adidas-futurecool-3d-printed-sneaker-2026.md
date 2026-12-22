@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/22/adidas-futurecools-3d-printed-sneaker-puts-airflow-on-display/'
 
-status: draft
+status: published
 
 category: world
 tags:

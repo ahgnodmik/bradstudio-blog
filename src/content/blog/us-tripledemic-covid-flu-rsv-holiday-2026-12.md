@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Matteo Fusco"
   creditUrl: "https://unsplash.com/@matteofusco"
 
-status: draft
+status: published
 
 category: world
 tags:
