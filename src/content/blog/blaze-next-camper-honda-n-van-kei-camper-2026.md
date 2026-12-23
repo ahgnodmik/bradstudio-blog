@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/campervans/honda-next-kei-camper/'
 
-status: draft
+status: published
 
 category: world
 tags:

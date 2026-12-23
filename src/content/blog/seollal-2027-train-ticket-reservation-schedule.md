@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Daniel Abadia"
   creditUrl: "https://unsplash.com/@pixeldan"
 
-status: draft
+status: published
 
 category: living
 tags:
