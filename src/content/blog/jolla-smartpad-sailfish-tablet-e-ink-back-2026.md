@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'New Atlas'
   creditUrl: 'https://newatlas.com/consumer-tech/jolla-smartpad-privacy-focused-tablet-ereader/'
 
-status: draft
+status: published
 
 category: world
 tags:

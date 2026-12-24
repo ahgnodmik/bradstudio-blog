@@ -9,7 +9,7 @@ thumbnail:
   creditName: "Ali Mkumbwa"
   creditUrl: "https://unsplash.com/@mkumbwajr"
 
-status: draft
+status: published
 
 category: world
 tags:
