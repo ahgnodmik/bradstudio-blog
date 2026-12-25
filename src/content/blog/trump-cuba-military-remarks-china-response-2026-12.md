@@ -34,6 +34,9 @@ internalLinks:
   - "bs-20261225-001"
 
 sources:
+  - title: "Executive Order 14389 — Federal Register"
+    url: "https://www.govinfo.gov/content/pkg/FR-2026-02-25/html/2026-03832.htm"
+    accessedAt: 2026-12-26
   - title: "Trump says 'we'll figure out' over the next few weeks whether to take military action against Cuba — NBC News"
     url: "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313"
     accessedAt: 2026-12-26
@@ -246,7 +249,7 @@ seo:
 
 ## 배경: 연료난과 정전
 
-긴장은 올해 내내 쌓였다. 미국은 1월 베네수엘라의 마두로 당시 대통령을 군사작전으로 체포했다. 그 뒤 쿠바로 가던 베네수엘라산 석유가 끊겼다. 1월 29일 트럼프 대통령은 쿠바에 석유를 공급하는 나라에 관세를 매길 수 있게 하는 행정명령에 서명했다(ABC News·Holland & Knight). 언론과 쿠바 정부는 이런 압박을 '연료 봉쇄'로 부른다. 이 관세 조항이 지금도 유효한지는 확인 필요다.
+긴장은 올해 내내 쌓였다. 미국은 1월 베네수엘라의 마두로 당시 대통령을 군사작전으로 체포했다. 그 뒤 쿠바로 가던 베네수엘라산 석유가 끊겼다. 1월 29일 트럼프 대통령은 쿠바에 석유를 공급하는 나라에 관세를 매길 수 있게 하는 행정명령에 서명했다(ABC News·Holland & Knight). 언론과 쿠바 정부는 이런 압박을 '연료 봉쇄'로 부른다. 이 추가 관세는 2월 20일 연방대법원 판단이 나온 날 행정명령 14389호로 끝났다(미 연방관보). 쿠바 관련 다른 제재는 남아 있다.
 
 모든 유조선이 막힌 것은 아니다. 3월 말에는 미국이 통과를 허용한 러시아 유조선이 쿠바에 입항했다(PBS·Euronews).
 
