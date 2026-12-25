@@ -797,5 +797,17 @@
   "why-only-now/delivered/239-privacy-focused-linux-tablet-flips-over-.json": {
     "contentId": "bs-20261225-002",
     "date": "2026-12-25"
+  },
+  "abroad-now/delivered/2026-12-25-trump-cuba-military-threat-china-response.json": {
+    "contentId": "bs-20261226-001",
+    "date": "2026-12-26"
+  },
+  "why-only-now/delivered/240-design-for-a-low-cost-manual-washing-mac.json": {
+    "contentId": "bs-20261226-002",
+    "date": "2026-12-26"
+  },
+  "abroad-now/delivered/2026-12-25-trump-china-ai-chip-restrictions.json": {
+    "skipped": "12/26 기준 서명 전(서명 예고만). bs-20261222-001과 같은 주제",
+    "date": "2026-12-26"
   }
 }
