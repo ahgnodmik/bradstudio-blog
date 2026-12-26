@@ -4,7 +4,7 @@ title: "세계 최대 망원경 ELT 돔, 전기 모터로 첫 반 바퀴 회전 
 description: "유럽남방천문대(ESO)가 칠레에 짓는 초거대망원경 ELT의 돔이 2026년 11월 9일 전기 모터로 처음 180도 돌았다. 걸린 시간은 약 100분이다. 돔이 회전해야 하는 이유, 폭 93m·6,000톤급 규모, 39m 주경, 2029년 첫 관측 계획과 아직 확인되지 않은 내용을 정리했다."
 pubDate: 2026-12-27
 
-status: draft
+status: published
 
 category: world
 tags:

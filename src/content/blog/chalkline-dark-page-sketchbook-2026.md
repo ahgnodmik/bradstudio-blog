@@ -1,6 +1,6 @@
 ---
 contentId: "bs-20261227-002"
-title: '속지가 검정·초록·파랑·분홍인 스케치북 초크라인(Chalkline) — 흰 펜 포함 25달러 안팎, 검은 속지는 전에도 있었다'
+title: '속지가 검정·초록·파랑·분홍인 스케치북 초크라인(Chalkline) — 흰 펜 포함 25~35달러, 검은 속지는 전에도 있었다'
 description: '초크라인 노트는 속지 200쪽이 모두 짙은 색인 무지 스케치북이다. 흰색 겔리롤 펜이 함께 온다. 가격 차이, 빠진 크기 정보, 이미 팔리던 검은 종이 스케치북, 어두운 종이에 맞는 펜과 색연필을 나눠 정리했다.'
 pubDate: 2026-12-27
 thumbnail:
@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Core77'
   creditUrl: 'https://www.core77.com/posts/145950/Sketchbooks-With-Dark-Colored-Pages'
 
-status: draft
+status: published
 
 category: world
 tags:
