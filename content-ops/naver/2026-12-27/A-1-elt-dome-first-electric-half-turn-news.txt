@@ -1,0 +1,94 @@
+제목: ELT 망원경 돔 첫 전기 회전 — 11월 9일 180도·약 100분, 첫 관측은 2029년 예정
+
+세계 최대 망원경이 움직였다는 영상을 봤는데, 벌써 완성된 건지 헷갈리는 분이 많을 겁니다.
+
+아직 공사 중입니다. 유럽남방천문대(ESO)가 칠레에 짓는 ELT 망원경의 돔이 2026년 11월 9일 전기 모터로 처음 180도 회전했습니다. ESO는 이 장면을 12월 14일에 공개했습니다. 날짜가 두 개라 섞어 쓰기 쉽습니다. 시험은 11월, 영상 공개는 12월입니다.
+
+■ 핵심 요약 6줄
+- 무엇: 초거대망원경(ELT)의 돔, 즉 망원경을 덮는 회전식 지붕
+- 어디: 칠레 아타카마 사막의 세로 아르마소네스 산
+- 언제: 2026년 11월 9일 시험, 12월 14일 영상 공개
+- 어떻게: 실제 운영 때 쓸 전기 모터로 반 바퀴
+- 얼마나: 약 100분
+- 다음: 돔 완공 2027년, 첫 관측 2029년(모두 예정)
+
+■ 이번 돔 회전이 뉴스가 된 이유
+이 돔은 2024년에도 조금 움직인 적이 있습니다.
+그때는 유압 장치로 밀었고, 이동 거리는 한쪽으로 10m씩이었습니다.
+이번에는 외부 장치로 밀지 않았습니다.
+돔에 달린 정식 전기 구동 장치가 일을 했습니다.
+임시 장비로 밀어 보던 단계에서 자기 힘으로 도는 단계로 넘어간 것입니다.
+ESO는 11월 10일과 14일에 촬영한 회전 영상도 함께 올렸습니다.
+
+■ 속도는 왜 그렇게 느렸나
+시험 속도는 초당 0.03도였습니다.
+눈으로 보면 거의 멈춘 것처럼 느껴질 속도입니다.
+첫 시험이라 부품이 제대로 맞물리는지 살피며 천천히 돌렸습니다.
+설계상 최고 속도는 초당 2도입니다.
+그 속도가 나오면 반 바퀴에 약 90초면 됩니다.
+시험 속도와 비교하면 60배가 넘는 차이입니다.
+최고 속도 시험을 언제 하는지는 확인하지 못했습니다(확인 필요).
+
+■ ELT 돔 크기와 무게
+- 폭: 약 93m
+- 높이: 약 80m
+- 무게: 6,000톤 안팎
+폭 93m는 국제 규격 축구장의 긴 변에 조금 못 미치는 길이입니다.
+무게는 자료마다 5,800톤에서 6,300톤까지 다르게 나옵니다.
+언제, 어디까지 포함해 쟀는지가 달라 보이지만 정확한 이유는 확인 필요입니다.
+기사에서 무게 숫자가 서로 달라도 오보라고 단정하기는 어렵습니다.
+
+■ '세계 최대 망원경'의 정확한 뜻
+ELT는 눈에 보이는 빛과 적외선을 관측하는 광학망원경입니다.
+'세계 최대'는 이 종류 안에서의 이야기입니다.
+전파를 받는 전파망원경까지 넣으면 더 큰 시설이 있습니다.
+빛을 모으는 주경은 지름 39m입니다.
+육각형 거울 798장을 이어 붙여 만듭니다.
+
+■ ELT 첫 관측 시기와 남은 일정
+- 2027년: 돔과 망원경 구조물 완성 예정
+- 2028년: 주경 거울 설치 예정
+- 2029년: 시험 카메라로 첫 빛 예정(ESO가 제시한 목표는 3월)
+- 2030년 12월: 첫 과학 관측 예정
+'첫 빛'은 망원경에 처음으로 별빛을 받아 보는 시험입니다.
+연구용 관측이 바로 시작된다는 뜻은 아닙니다.
+일부 기사는 2029년을 완전 가동 시점으로 적었는데, ESO 계획과는 맞지 않습니다.
+이 일정은 과거에도 늦춰졌습니다. 앞으로 또 바뀔 수 있습니다.
+
+■ 한국도 참여하나
+이번에 찾은 자료에서는 한국의 ELT 참여를 확인하지 못했습니다.
+한국천문연구원이 참여하는 사업은 거대마젤란망원경(GMT)입니다.
+GMT도 칠레에 들어서고, 구경은 약 25.4m입니다.
+기사 속 거울 크기가 39m면 ELT, 25.4m면 GMT라고 구분하면 쉽습니다.
+
+■ 아직 확인되지 않은 것
+- 최신 공정률: 75%를 넘었다는 자료와 80%를 넘었다는 보도가 함께 있어 확인 필요
+- 현재 총사업비: 2024년 이후 늘었다는 공지가 있어 확인 필요
+- 돔 전 구간 고속 회전 시험 날짜: 확인 필요
+
+■ 지금 해 볼 일
+아래 출처의 ESO 영상을 1분만 열어 보세요.
+화면 속 돔은 빠르게 돌지만 실제로는 약 100분이 걸린 장면입니다.
+그 다음 ELT 공식 일정표를 즐겨찾기에 넣어 두면 2027년 돔 완공 소식을 원문으로 확인할 수 있습니다.
+
+이 글은 12월 27일 기준으로 ESO 자료와 Nautilus·Space and Sky·KultureGeek·Space.com 등의 내용을 검색 결과로 대조해 정리했습니다. 시험 내용의 원출처는 ESO 발표입니다. 자료끼리 다르거나 최신 수치를 찾지 못한 내용은 확인 필요로 표시했습니다.
+
+■ 출처·참고
+- ESO(ELT 돔 첫 전기 회전 영상): https://www.eso.org/public/videos/potw2650a/
+- ESO(11월 14일 돔 회전 영상): https://www.eso.org/public/videos/potw2650b/
+- ESO(11월 10일 돔 회전 영상): https://www.eso.org/public/videos/potw2650c/
+- ESO(2024년 돔 이동 시험 영상): https://www.eso.org/public/videos/potw2405a/
+- Nautilus(ELT 돔 첫 반 바퀴 회전 보도): https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912
+- Space and Sky(ELT 돔 전기 회전 보도): https://spaceandsky.com/elt-dome-first-electric-half-turn/
+- KultureGeek(ELT 돔 회전 보도, 프랑스어): https://kulturegeek.fr/news-366520/elt-dome-6-000-tonnes-futur-plus-grand-telescope-monde-reussit-rotation
+- ESO ELT(돔 소개): https://elt.eso.org/telescope/dome/
+- ESO ELT(주경 소개): https://elt.eso.org/mirror/M1/
+- ESO ELT(공식 일정표): https://elt.eso.org/about/timeline/
+- ESO(2029년 3월 첫 빛·2030년 12월 과학 관측 일정 공지): https://eso.org/public/announcements/ann25001/
+- 막스플랑크 외계물리학연구소(ELT 카메라 MICADO 소식): https://www.mpe.mpg.de/8267753/news20261222
+- Space.com(ELT 소개): https://www.space.com/40746-extremely-large-telescope.html
+- 한국천문연구원(GMT 사업 현황): https://www.kasi.re.kr/kor/post/eng_colloquium/32443
+- 이데일리(한국 참여 GMT 관련 보도): https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03476806609398112
+- arXiv(ELT 소개 논문, 상부 돔 무게): https://arxiv.org/pdf/2605.20305
+- SPIE(ELT 공사 현황 논문): https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14147/141471B/ESOs-ELT-takes-shape--first-deliveries-and-start-of/10.1117/12.3104961.full
+- ESO(사무총장 메시지): https://www.eso.org/sci/publications/announcements/sciann17750.html
