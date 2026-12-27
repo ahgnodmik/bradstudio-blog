@@ -1,0 +1,79 @@
+제목: 턴테이블 침압이란? LP를 세워도 바늘이 안 떨어지는 원리 Q&A 8가지 — 세로 턴테이블이 드문 이유까지
+
+턴테이블 침압이라는 말이 어렵게 느껴졌다면, LP를 벽처럼 세워 놓고 바늘을 대는 장면을 떠올려 보세요.
+
+눕힌 판에서는 바늘이 가만히 얹혀 있습니다. 세운 판에서는 미끄러져 떨어질 것 같습니다. 그런데 판을 세워 트는 제품은 1980년대부터 있었습니다. 어떤 힘이 바늘을 붙잡는지 질문 8개로 풀었습니다.
+
+■ Q1. 턴테이블 침압이란 무엇인가요?
+A. 바늘이 LP의 홈을 누르는 힘입니다. 보통 그램(g)으로 적습니다.
+가정용 카트리지에는 2g 안팎을 권하는 제품이 많습니다. 오디오테크니카 AT-VM95E의 표준값은 2.0g입니다. 오르토폰 2M Red의 권장값은 1.8g입니다.
+숫자는 작아도 바늘 끝이 닿는 면적이 매우 좁습니다. 0.2g 차이도 무시하지 않는 까닭입니다.
+
+■ Q2. LP에서 소리는 어떻게 나오나요?
+A. 홈의 굴곡이 바늘을 흔들고, 카트리지가 그 떨림을 전기로 바꿉니다.
+MM형 카트리지는 바늘 쪽에 작은 자석이 있습니다. 자석이 움직이면 옆의 코일에 전기가 생깁니다.
+이 신호는 수 밀리볼트 정도로 약합니다. 포노 앰프가 신호를 키우고, 녹음할 때 줄여 둔 저음을 되살립니다.
+
+■ Q3. 침압이 너무 가볍거나 무거우면 어떻게 되나요?
+A. 가벼우면 바늘이 홈을 놓치고, 무거우면 소리가 일그러질 수 있습니다.
+가벼운 쪽이 판에 안전하다고 생각하기 쉽습니다. 실제로는 바늘이 홈 안에서 튀며 벽을 때릴 수 있습니다.
+무거운 쪽은 의견이 조금 갈립니다. 케임브리지오디오는 판과 바늘이 더 닳는다고 설명합니다. 오디오 매체 스테레오파일에는 바늘이 홈을 제대로 못 따라가는 상태가 더 해롭다는 글이 있습니다. 두 설명 모두 권장 범위를 지키라는 결론과 어긋나지 않습니다.
+
+■ Q4. 눕힌 턴테이블은 무엇으로 침압을 만드나요?
+A. 지구의 중력입니다.
+톤암은 시소와 같습니다. 앞에는 카트리지, 뒤에는 추가 있습니다. 추를 앞으로 조금 옮기면 바늘 쪽이 살짝 무거워집니다.
+그 작은 무게 차이가 홈을 누릅니다. 이 방식을 정적 균형이라고 부릅니다.
+
+■ Q5. LP를 세우면 중력은 어떻게 되나요?
+A. 방향이 맞지 않게 됩니다. 중력은 바닥을 향하고, 홈은 옆을 향합니다.
+벽에 붙인 메모지를 생각하면 쉽습니다. 메모지의 무게는 아래로 당길 뿐 벽 쪽으로 밀어 주지 않습니다. 붙어 있으려면 풀이나 자석이 필요합니다.
+세운 판의 바늘도 같습니다. 벽 쪽, 곧 판 쪽으로 미는 힘을 따로 만들어야 합니다.
+
+■ Q6. 세로 턴테이블은 그 힘을 어디서 얻나요?
+A. 확인된 예로는 스프링이 있습니다.
+프로젝트의 VT-E는 톤암의 추 가까이에 스프링을 달았습니다. 이 스프링이 바늘을 판 쪽으로 밀어 줍니다. 이처럼 중력 대신 스프링 등으로 누르는 방식을 동적 균형이라고 합니다.
+팔의 앞뒤 무게도 맞아야 합니다. 한쪽이 무거우면 회전축을 중심으로 팔이 아래로 처지려 하기 때문입니다.
+판 자체도 잡아야 합니다. VT-E는 조이는 클램프를 쓰고, 루카 스튜디오 TD-1은 자석 클램프를 씁니다.
+
+■ Q7. TD-1의 자동 침압은 어떤 원리인가요?
+A. 자세한 구조는 미확정입니다.
+루카는 카트리지의 권장 침압을 입력하면 기기가 그 값을 맞추고 유지한다고 설명합니다. 여러 매체도 이 설명을 전했습니다.
+스프링인지, 전자식 장치인지 밝힌 자료는 찾지 못했습니다. TechTimes는 이 기능을 검증한 독립 리뷰가 없다고 지적했습니다. 지금은 제조사의 주장으로 읽어야 합니다. 첫 출고 예정일도 2027년 11월입니다.
+
+■ Q8. 세로 턴테이블은 왜 흔하지 않았나요?
+A. 한 가지 원인으로 설명한 믿을 만한 자료는 찾지 못했습니다.
+제품은 꾸준히 있었습니다. 1980년대 미쓰비시 LT-5V, 2015년 그라모복스 플로팅 레코드, 2016년 VT-E가 대표적입니다.
+구조에서 짐작할 수 있는 부담은 있습니다. 눕힌 제품은 추만으로 침압을 만들 수 있습니다. 세운 제품은 미는 장치와 판을 잡는 장치가 더 필요합니다. 폭이 좁으면 넘어지지 않게 받치는 설계도 필요합니다.
+이 부담이 판매량에 얼마나 영향을 줬는지는 알 수 없습니다. 판매 통계도 확인하지 못했습니다.
+
+■ 눕힌 판과 세운 판 비교
+- 바늘을 누르는 힘: 눕힘은 중력 / 세움은 스프링 등 별도 장치
+- 톤암의 추: 눕힘은 균형과 침압 담당 / 세움은 주로 균형 담당
+- 판 고정: 눕힘은 얹기만 해도 재생 / 세움은 클램프 필요
+- 놓는 자리: 눕힘은 넓은 면 / 세움은 좁은 면이나 벽
+
+■ 손으로 해보는 1분 실험
+연필 가운데를 손가락에 올려 균형을 잡아 보세요. 한쪽에 작은 지우개를 붙이면 그쪽이 내려갑니다. 눕힌 턴테이블의 침압이 이렇게 생깁니다. 이제 집에 있는 카트리지의 권장 침압을 찾아 지금 설정과 비교해 보세요.
+
+※ 12월 28일 기준 오디오테크니카, 케임브리지오디오, 스테레오파일, VT-E 리뷰 등을 검색 결과로 대조했습니다. 원문 전체를 열람하지는 못했습니다. Q8의 구조 설명은 원리에서 끌어낸 해석이며 업계의 공식 설명이 아닙니다. 제품 사용 후기가 아닙니다.
+
+■ 출처·참고
+- Cambridge Audio(침압이 재생에 주는 영향): https://www.cambridgeaudio.com/gbr/en/faqs/how-does-tracking-force-affect-playback-0
+- The Vinyl Factory(침압 설명): https://www.thevinylfactory.com/features/vinyl-faq-09-what-is-tracking-force
+- Stereophile(턴테이블 조정 글): https://www.stereophile.com/content/tweaking-your-record-player-page-8
+- Audio-Technica(AT-VM95E 사양): https://www.audio-technica.com/en-eu/at-vm95e
+- Turntable Lab(오르토폰 2M Red 판매 페이지): https://turntablelab.com/products/ortofon-2m-red-mm-cartridge
+- Elusive Disc(카트리지별 침압표): https://elusivedisc.com/knowledge-base/cartridge-brand-stylus-tracking-force-chart-set-up-correctly-for-improved-sound
+- Sweetwater(포노 프리앰프 설명): https://www.sweetwater.com/insync/phono-preamp/
+- Wikipedia(RIAA 이퀄라이제이션): https://en.wikipedia.org/wiki/RIAA_equalization
+- HiFi Hub(톤암 설명): https://hifihub.ai/articles/what-is-a-tonearm
+- Audiokarma(정적·동적 균형 톤암 토론): https://audiokarma.org/forums/index.php?threads/static-dynamic-balance-tonearms-whats-the-diff.132545/
+- Trusted Reviews(프로젝트 VT-E 리뷰): https://www.trustedreviews.com/reviews/pro-ject-vt-e
+- Audio Appraisal(프로젝트 VT-E 리뷰): https://audioappraisal.com/pro-ject-vt-e-review/
+- Vinyl Engine(미쓰비시 LT-5V 자료): https://www.vinylengine.com/library/mitsubishi/lt-5v.shtml
+- Son-Vidéo.com(세로 턴테이블 역사): https://blog.son-video.com/en/2025/04/the-most-iconic-vertical-turntables/
+- Kickstarter(그라모복스 플로팅 레코드): https://www.kickstarter.com/projects/gramovox/floating-recordtm-vertical-turntable
+- TechTimes(TD-1 자동 침압 미검증 보도): https://www.techtimes.com/articles/324512/20260814/ruka-studio-td-1-launches-1399-auto-tracking-promise-zero-published-reviews.htm
+- Gear Patrol(TD-1 소개): https://www.gearpatrol.com/audio/ruka-studio-td-1-vertical-turntable/
+- designboom(TD-1 소개): https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/
+- Ruka Studio(공식 사이트): https://www.rukastudio.com/

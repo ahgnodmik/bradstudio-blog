@@ -1,0 +1,71 @@
+제목: 루카 TD-1 세로 턴테이블 예약 접수 중, 첫 출고는 2027년 11월 예정 — 가격 표기 두 가지와 미확정 사양
+
+루카 TD-1 세로 턴테이블을 보고 예약 버튼을 누르려는데, 기사마다 가격이 달라 멈칫한 분이 있을 겁니다.
+
+루카 스튜디오(Ruka Studio)의 TD-1은 LP를 세운 채 재생하는 제품입니다. 8월에 여러 해외 매체가 소개했고, 12월에는 디자인 매체 designboom이 다시 다뤘습니다. 지금은 예약 단계입니다. 완제품을 바로 받는 상품이 아닙니다.
+
+■ 핵심만 먼저
+- 제품: 루카 스튜디오 TD-1
+- 상태: 예약 접수 중
+- 정가: 1,799달러
+- 8월 보도 가격: 1,399달러(초기 500대 조건)
+- 첫 출고: 2027년 11월 예정
+- 한국 출시와 배송: 미확정
+
+■ 가격이 두 가지로 보이는 까닭
+8월 기사에는 1,399달러가 나옵니다. 회사가 '파운더 가격'이라고 부른 초기 예약가입니다. 물량은 500대로 소개됐습니다.
+최근 자료에는 1,799달러가 보입니다. designboom과 공식 첫 화면이 이 금액을 안내합니다. 공식 예약 페이지도 1,799달러를 정가로 적었습니다.
+100달러를 먼저 내는 예약 방식도 있습니다. 이 돈은 나중에 낼 금액에서 빠집니다.
+초기 가격이 지금도 적용되는지는 확인 필요입니다. 공식 사이트 안에서도 페이지마다 표시가 다릅니다. 최종 결제 화면의 숫자를 기준으로 보세요.
+
+■ 첫 출고는 2027년 11월, 표현은 제각각
+designboom과 공식 첫 화면은 첫 생산분 출고를 2027년 11월로 안내합니다. 오늘 기준으로 약 11개월 뒤입니다.
+노트북체크는 8월에 2027년 하반기 배송으로 전했습니다. 공식 사이트의 다른 페이지에는 12~18개월이라는 표현도 남아 있습니다.
+모두 예정입니다. 아직 만들어서 보낸 제품이 없는 만큼 일정이 바뀔 여지를 두고 봐야 합니다.
+
+■ TD-1은 어떤 제품인가
+본체는 알루미늄입니다. 높이 약 30cm, 폭 약 7.6cm, 깊이 약 4cm로 소개됐습니다. LP 한 장의 지름과 본체 높이가 비슷합니다.
+설치 방법은 세 가지입니다. 벽에 걸거나, 별도 스탠드에 세우거나, 탁자에 올립니다.
+판은 자석 클램프가 잡아 줍니다. 모터 힘은 벨트로 전달합니다. 바늘이 달린 카트리지는 바꿔 끼울 수 있는 MM형입니다.
+소리는 유선 아날로그 출력과 블루투스로 내보냅니다. 와이파이 지원은 확인 필요입니다. 이 내용을 적은 곳은 designboom 하나였습니다.
+
+■ 눈에 띄는 기능은 자동 침압
+침압은 바늘이 LP 홈을 누르는 힘입니다. 보통은 사용자가 톤암 뒤의 추를 돌려 맞춥니다.
+루카는 카트리지의 권장값을 고르면 TD-1이 힘을 맞추고 유지한다고 설명합니다.
+이 부분은 제조사의 주장입니다. TechTimes는 8월 14일 기사에서 독립적인 리뷰가 없다고 짚었습니다. 이번 검색에서도 실제 재생을 시험한 결과는 찾지 못했습니다. 어떤 부품으로 힘을 조절하는지도 미확정입니다.
+
+■ '애플 출신'이라는 소개는 어디까지 맞나
+왓하이파이와 T3 등은 전 애플 엔지니어나 디자이너가 만든 제품으로 소개했습니다.
+이름이 드러난 사람은 산업 디자이너 샘 카포(Sam Kapor)입니다. 개인 사이트에 루카 스튜디오 공동 창업자로 적혀 있습니다. 나머지 구성원의 경력은 확인하지 못했습니다.
+애플 제품은 아닙니다. 애플과 협업했다는 자료도 찾지 못했습니다.
+
+■ 세로 턴테이블이 처음 나온 것은 아니다
+1980년대 미쓰비시 LT-5V가 이미 판을 세워 틀었습니다. 2015년에는 그라모복스가 킥스타터에서 세로형 제품을 선보였습니다. 2016년에는 프로젝트의 VT-E가 나왔습니다.
+TD-1을 볼 때는 '최초'라는 말보다 얇은 본체와 자동 침압에 주목하는 편이 맞습니다.
+
+■ 아직 답이 없는 질문
+- 33회전과 45회전을 모두 지원하는가: 확인 필요
+- 기본으로 들어가는 카트리지 모델은 무엇인가: 미확정
+- 한국으로 직접 보내 주는가: 미확정(현재 안내는 미국 내 배송)
+- 국내 수리 창구가 생기는가: 미확정
+
+■ 지금 할 일
+관심이 있다면 공식 예약 페이지의 가격, 출고 시점, 환불 문구를 오늘 날짜로 캡처해 두세요. 그다음 회전 속도와 한국 배송 여부를 회사에 물어보세요. 두 답을 받기 전에는 결제를 미루는 편이 안전합니다.
+
+※ 12월 28일 기준 designboom, 루카 스튜디오 공식 사이트, TechTimes, 노트북체크 등의 자료를 검색 결과로 대조했습니다. 원문 전체를 직접 열람하지는 못했습니다. 제품을 써 본 후기가 아닙니다. 가격과 일정은 바뀔 수 있습니다.
+
+■ 출처·참고
+- designboom(TD-1 소개): https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/
+- Ruka Studio(공식 사이트): https://www.rukastudio.com/
+- Ruka Studio(공식 예약 페이지): https://www.rukastudio.com/products/ruka-td-1-pre-order
+- TechTimes(TD-1 가격·미검증 기능 보도): https://www.techtimes.com/articles/324512/20260814/ruka-studio-td-1-launches-1399-auto-tracking-promise-zero-published-reviews.htm
+- Notebookcheck(TD-1 소개): https://www.notebookcheck.net/Ruka-TD-1-turntable-turns-vinyl-into-wall-art.1371066.0.html
+- StereoNET(TD-1 소개): https://www.stereonet.com/news/ruka-td-1-vertical-turntable-puts-vinyl-on-the-wall
+- Gear Patrol(TD-1 소개): https://www.gearpatrol.com/audio/ruka-studio-td-1-vertical-turntable/
+- What Hi-Fi?(TD-1 소개): https://www.whathifi.com/hi-fi/turntables/this-striking-turntable-is-the-brainchild-of-former-apple-engineers
+- T3(TD-1 소개): https://www.t3.com/tech/audio/now-heres-a-turntable-for-those-who-really-want-to-show-off-their-vinyl-collection-as-created-by-former-apple-designers
+- Sam Kapor(개인 사이트): https://www.samkapor.com/rukastudio
+- Vinyl Engine(미쓰비시 LT-5V 자료): https://www.vinylengine.com/library/mitsubishi/lt-5v.shtml
+- Son-Vidéo.com(세로 턴테이블 역사): https://blog.son-video.com/en/2025/04/the-most-iconic-vertical-turntables/
+- Kickstarter(그라모복스 플로팅 레코드): https://www.kickstarter.com/projects/gramovox/floating-recordtm-vertical-turntable
+- What Hi-Fi?(프로젝트 VT-E 발표): https://www.whathifi.com/news/pro-jects-vt-e-vertical-turntable-official
