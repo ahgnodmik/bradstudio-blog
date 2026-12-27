@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'designboom'
   creditUrl: 'https://www.designboom.com/technology/vertical-aluminum-turntable-ruka-studio-records-td-1/'
 
-status: draft
+status: published
 
 category: world
 tags:
