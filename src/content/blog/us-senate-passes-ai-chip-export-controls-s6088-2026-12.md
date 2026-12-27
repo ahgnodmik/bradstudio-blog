@@ -39,6 +39,9 @@ internalLinks:
   - "bs-20261116-002"
 
 sources:
+  - title: "Trump says he'll sign chip export control bill that Congress passed unanimously — ABC News"
+    url: "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+    accessedAt: 2026-12-28
   - title: "House sends China chip sales crackdown to Trump's desk — Axios"
     url: "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
     accessedAt: 2026-12-22
@@ -137,7 +140,7 @@ seo:
     <tr><td>발의</td><td>톰 코튼 상원의원(공화·아칸소)</td></tr>
     <tr><td>상원 처리</td><td>2026년 12월 20일, 만장일치 동의로 본회의 통과</td></tr>
     <tr><td>핵심 내용</td><td>AI 오버워치법·칩보안법·매치법을 한 법안으로 묶음</td></tr>
-    <tr><td>다음 단계</td><td>하원 통과(12월 21일, 331대 0) → 대통령 서명 대기</td></tr>
+    <tr><td>다음 단계</td><td>하원 통과(12월 21일, 331대 0) → 대통령 서명 대기. 트럼프 대통령은 서명하겠다고 밝힘(ABC News, 12월 28일 확인)</td></tr>
     <tr><td>중국</td><td>"단호한 조치" 예고, 구체 내용 없음</td></tr>
     <tr><td>시행</td><td>미확정(법 제정 전)</td></tr>
   </tbody>

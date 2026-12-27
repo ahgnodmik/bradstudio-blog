@@ -1,7 +1,7 @@
 ---
 contentId: "bs-20261221-001"
 title: "세르비아 바리치 폭약공장 폭발 — 미국 정보당국 '러시아 GRU 배후' 평가, 확인된 것과 아닌 것"
-description: "2026년 12월 12일 새벽 세르비아 베오그라드 인근 바리치의 '프르바 이스크라' 폭약공장에서 연쇄 폭발이 나 최소 14명이 숨지고 1,700명 넘게 다쳤다. 뉴욕타임스는 미국 정보당국이 러시아 군 정보기관(GRU)을 배후로 평가한다고 보도했다. 러시아는 부인했고, 세르비아는 원인을 발표하지 않았다. 사실·평가·미확정을 나눠 정리했다."
+description: "2026년 12월 12일 새벽 세르비아 베오그라드 인근 바리치의 '프르바 이스크라' 폭약공장에서 연쇄 폭발이 나 20명이 숨지고 1,700명 넘게 다쳤다(12월 22일 집계). 뉴욕타임스는 미국 정보당국이 러시아 군 정보기관(GRU)을 배후로 평가한다고 보도했다. 러시아는 부인했고, 세르비아는 원인을 발표하지 않았다. 사실·평가·미확정을 나눠 정리했다."
 pubDate: 2026-12-21
 thumbnail:
   url: "https://images.unsplash.com/photo-1608816747977-4d303f476571?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080"
@@ -37,6 +37,12 @@ author: "Brad Studio"
 internalLinks: []
 
 sources:
+  - title: "Serbia votes in presidential election in the wake of deadly factory blasts — NBC News"
+    url: "https://nbcnews.com/world/europe/serbia-votes-presidential-election-wake-deadly-factory-blasts-rcna616572"
+    accessedAt: 2026-12-28
+  - title: "Serbia Explosives Plant Disaster: 20 Dead — Latin Times"
+    url: "https://www.latintimes.com/serbia-explosives-plant-disaster-20-dead-suspicions-russian-sabotage-480-ton-surplus-603304"
+    accessedAt: 2026-12-28
   - title: "US believes Russia was behind Serbia explosives factory blast: NY Times — The Standard"
     url: "https://www.thestandard.com.hk/world/article/351858/US-believes-Russia-was-behind-Serbia-explosives-factory-blast-NY-Times"
     accessedAt: 2026-12-21
@@ -119,7 +125,7 @@ faq:
   - question: "미국이 러시아 소행이라고 공식 발표했나요?"
     answer: "아닙니다. 뉴욕타임스가 익명의 미국·동맹국 정보 관계자를 인용해 '미국 정보당국이 러시아 군 정보기관(GRU)을 배후로 평가한다'고 보도한 것입니다(The Standard·Kyiv Independent). 미국 관계자들은 이 평가가 예비적이라고 말했고(RFE/RL·The Defense Post), 근거는 공개되지 않았습니다."
   - question: "사망자는 몇 명인가요?"
-    answer: "세르비아 당국 집계로 최소 14명이 숨졌습니다(CBS·IBTimes UK). 뉴욕타임스 인용 보도 등에서는 16명으로 나옵니다(The Standard·NST). 부상자는 1,700명 이상입니다(CBS·WSET). 최종 집계는 미확정입니다."
+    answer: "세르비아 당국이 확인한 사망자는 12월 22일 기준 20명입니다(NBC News·Latin Times). 초기 보도의 14명과 16명은 그 전 숫자입니다. 부상자는 1,700명 이상입니다(CBS·WSET). 최종 집계는 미확정입니다."
   - question: "세르비아는 나토 회원국인가요?"
     answer: "아닙니다. 세르비아는 2007년 의회 결의로 군사 중립을 선언했고, 나토 가입을 추진하지 않습니다(NATO·Al Jazeera). 나토의 '평화를 위한 동반자 관계(PfP)' 협력국이자 EU 가입 후보국입니다(NATO·N1)."
   - question: "러시아는 뭐라고 했나요?"
@@ -131,7 +137,7 @@ seo:
 
 "세르비아 폭발 배후는 러시아"라는 헤드라인을 봤는데 어디까지가 사실인지 헷갈린다면, 핵심은 이렇다. 폭발과 피해는 사실이고, 러시아 배후설은 미국 정보당국의 '평가'이며, 세르비아 정부는 원인을 아직 발표하지 않았다.
 
-2026년 12월 12일 새벽 3시 30분쯤(현지시간), 수도 베오그라드 인근 바리치(Barič)의 폭약공장 '프르바 이스크라(Prva Iskra)'에서 연쇄 폭발이 났다(WSET·Khaleej Times). 세르비아 당국 집계로 최소 14명이 숨지고 1,700명 넘게 다쳤다(CBS·IBTimes UK). 일주일 뒤인 12월 19일 뉴욕타임스는 미국 정보당국이 러시아 군 정보기관 GRU를 배후로 본다고 보도했다(The Standard·RFE/RL).
+2026년 12월 12일 새벽 3시 30분쯤(현지시간), 수도 베오그라드 인근 바리치(Barič)의 폭약공장 '프르바 이스크라(Prva Iskra)'에서 연쇄 폭발이 났다(WSET·Khaleej Times). 세르비아 당국 집계로 20명이 숨지고 1,700명 넘게 다쳤다(12월 22일 기준, NBC News·Latin Times). 일주일 뒤인 12월 19일 뉴욕타임스는 미국 정보당국이 러시아 군 정보기관 GRU를 배후로 본다고 보도했다(The Standard·RFE/RL).
 
 ## 한눈에 보기
 
@@ -146,7 +152,7 @@ seo:
   <tbody>
     <tr><td>발생</td><td>2026년 12월 12일 새벽 3시 30분쯤(현지시간)</td></tr>
     <tr><td>장소</td><td>세르비아 베오그라드 인근 바리치, 방산 폭약공장 '프르바 이스크라'</td></tr>
-    <tr><td>사망</td><td>최소 14명(당국 집계), 일부 보도 16명</td></tr>
+    <tr><td>사망</td><td>20명(12월 22일 당국 집계), 초기 보도는 14명·16명</td></tr>
     <tr><td>부상</td><td>1,700명 이상</td></tr>
     <tr><td>수사</td><td>세르비아 조직범죄 전담 검찰이 경찰·군과 함께 수사 중</td></tr>
     <tr><td>원인</td><td>세르비아 정부 공식 발표 없음(미확정)</td></tr>
@@ -161,7 +167,7 @@ seo:
 
 이 공장은 고성능 폭약을 만드는 방산 시설이다(WSET·N1). 과거에도 사고가 있었다. 1996년 화재로 2명, 2006년 폭발로 3명이 숨졌다는 보도가 있다(N1·Al Jazeera).
 
-사망자 숫자는 며칠 사이 계속 바뀌었다. 첫날 7명, 이어서 11명, 13명, 14명으로 늘었다(CBS·Al Jazeera·IBTimes UK). 뉴욕타임스를 인용한 보도와 일부 매체는 16명을 적었다(The Standard·NST). 어느 쪽이 최종 숫자인지는 세르비아 정부 공식 집계가 나와야 알 수 있다(미확정). 세르비아는 사흘간 국가 애도 기간을 선포했다(Al Jazeera·WSET).
+사망자 숫자는 며칠 사이 계속 바뀌었다. 첫날 7명, 이어서 11명, 13명, 14명으로 늘었다(CBS·Al Jazeera·IBTimes UK). 뉴욕타임스를 인용한 보도와 일부 매체는 16명을 적었다(The Standard·NST). 12월 22일에는 당국이 확인한 사망자가 20명으로 늘었다(NBC News·Latin Times). 최종 집계는 아직 미확정이다. 세르비아는 사흘간 국가 애도 기간을 선포했다(Al Jazeera·WSET).
 
 ## 미국은 정확히 뭐라고 했나
 
@@ -214,7 +220,7 @@ seo:
     <tr><th>구분</th><th>확인된 것</th><th>아직 모르는 것</th></tr>
   </thead>
   <tbody>
-    <tr><td>피해</td><td>최소 14명 사망, 1,700명 이상 부상</td><td>최종 사망자 수</td></tr>
+    <tr><td>피해</td><td>20명 사망(12월 22일 집계), 1,700명 이상 부상</td><td>최종 사망자 수</td></tr>
     <tr><td>원인</td><td>검찰 수사 진행 중</td><td>사고인지 고의인지</td></tr>
     <tr><td>배후</td><td>미국 정보당국의 예비 평가 보도</td><td>근거, 미국 정부 공식 입장</td></tr>
     <tr><td>러시아</td><td>대사관·외무부 부인</td><td>추가 대응</td></tr>
@@ -227,9 +233,9 @@ seo:
 뉴스를 볼 때 세 가지만 확인하자.
 
 1. 기사 속 주어가 '세르비아 검찰'인지 '익명의 미국 관계자'인지 본다. 앞은 수사 결과, 뒤는 정보 평가다.
-2. 사망자 숫자는 날짜와 출처를 함께 본다. 14명과 16명이 섞여 있다.
+2. 사망자 숫자는 날짜와 출처를 함께 본다. 14명, 16명, 20명이 섞여 있다. 20명이 12월 22일 기준 숫자다.
 3. "나토 국가"라는 표현이 나오면 걸러 읽는다. 세르비아는 나토 회원국이 아니다.
 
 세르비아 여행이나 출장이 잡혀 있다면, 오늘 외교부 해외안전여행 사이트에서 세르비아 안전공지를 확인하고 바리치 일대 방문 계획은 빼 두자.
 
-<p style="font-size:0.8rem;color:#888;line-height:1.5;margin-top:2.5rem;">이 글은 2026년 12월 21일 기준으로 The Standard·New Straits Times·RFE/RL·The Kyiv Independent·The Defense Post·CBS News·IBTimes UK·WSET·Khaleej Times·Al Jazeera·Times of Oman·N1·PBS NewsHour·ITV News·B92·Demócrata·GSM Global News·European Pravda·NATO 자료를 대조해 정리했습니다. 원문 대부분은 직접 열람하지 못하고 검색 결과로 확인했습니다. 러시아 배후설은 미국 정보당국의 평가를 전한 언론 보도이며, 세르비아 수사 당국의 결론이 아닙니다. 두 곳 이상에서 확인되지 않은 내용은 확인 필요로, 발표되지 않았거나 찾지 못한 내용은 미확정으로 표시했습니다.</p>
+<p style="font-size:0.8rem;color:#888;line-height:1.5;margin-top:2.5rem;">이 글은 2026년 12월 21일 기준으로 The Standard·New Straits Times·RFE/RL·The Kyiv Independent·The Defense Post·CBS News·IBTimes UK·WSET·Khaleej Times·Al Jazeera·Times of Oman·N1·PBS NewsHour·ITV News·B92·Demócrata·GSM Global News·European Pravda·NATO 자료를 대조해 정리했습니다. 원문 대부분은 직접 열람하지 못하고 검색 결과로 확인했습니다. 러시아 배후설은 미국 정보당국의 평가를 전한 언론 보도이며, 세르비아 수사 당국의 결론이 아닙니다. 두 곳 이상에서 확인되지 않은 내용은 확인 필요로, 발표되지 않았거나 찾지 못한 내용은 미확정으로 표시했습니다. 사망자 수는 12월 28일에 최신 집계(20명)로 고쳤습니다.</p>
