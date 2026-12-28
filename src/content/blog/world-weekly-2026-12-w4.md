@@ -1,7 +1,7 @@
 ---
 contentId: "bs-20261228-004"
 title: '이번 주 해외 화제·신제품 정리 (12월 4주) — 미중 무역휴전 연장부터 흰 펜으로 그리는 스케치북까지 14건'
-description: '12월 21일~27일 블로그에 정리한 해외 이슈 7건과 신제품·신기술 7건을 한 번에 모았다. 세르비아 폭약공장 폭발, 미 의회 AI칩 법안, 미국 트리플데믹, 젤다 실사 영화 예고편, 미중 무역휴전 연장, 트럼프 쿠바 발언, ELT 돔 회전과 겐나이 펜·세이코 방재 시계·아디다스 퓨처쿨·넥스트캠퍼·졸라 스마트패드·디비야 세탁기·초크라인까지 핵심만 2~3줄로 정리했다.'
+description: '12월 21일~27일 블로그에 정리한 해외 이슈 7건과 신제품·신기술 7건을 한 번에 모았다. 세르비아 폭약공장 폭발, 미 의회 AI칩 법안, 미국 트리플데믹, 젤다 실사 영화 예고편, 미중 무역휴전 연장, 미국의 쿠바 공습, ELT 돔 회전과 겐나이 펜·세이코 방재 시계·아디다스 퓨처쿨·넥스트캠퍼·졸라 스마트패드·디비야 세탁기·초크라인까지 핵심만 2~3줄로 정리했다.'
 pubDate: 2026-12-28
 
 status: draft
@@ -60,12 +60,21 @@ sources:
   - title: "Trump to Sign S. 6088: Sweeping US Chip Export Control Bill Explained — Chip Dispatch"
     url: "https://chipdispatch.com/articles/trump-will-sign-s-6088-the-sweeping-us-chip-export-control-bill"
     accessedAt: 2026-12-28
-  - title: "U.S. warship spotted near Cuba as Trump weighs military action — NBC News"
-    url: "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469"
-    accessedAt: 2026-12-28
-  - title: "US warship seen near Cuba after Trump's latest threat — Al Jazeera"
-    url: "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
-    accessedAt: 2026-12-28
+  - title: "What we know about the U.S. military strike on Cuba — PBS News"
+    url: "https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba"
+    accessedAt: 2026-12-29
+  - title: "U.S. military launches strikes against Cuba following weeks of anticipated action — CBS News"
+    url: "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+    accessedAt: 2026-12-29
+  - title: "Live updates: Trump says Phase 1 of military strikes on Cuba 'is not the end' — NBC News"
+    url: "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+    accessedAt: 2026-12-29
+  - title: "외교부, 美 쿠바 공습에 여행경보 3단계 상향…우리 국민 피해 없어 — 뉴스1"
+    url: "https://www.news1.kr/diplomacy/defense-diplomacy/6400847"
+    accessedAt: 2026-12-29
+  - title: "쿠바 공습에 韓교민 20여명 보호 비상…외교부, 여행경보 3단계 발령 — 파이낸셜뉴스"
+    url: "https://www.fnnews.com/news/202612282033364436"
+    accessedAt: 2026-12-29
 
 monetization:
   methods:
@@ -76,7 +85,7 @@ seo:
   noindex: false
 ---
 
-이번 주 해외 소식은 '아직'을 붙여 읽어야 하는 것이 많았다. 미국 AI칩 법안은 의회를 통과했지만 서명이 남았다. 쿠바 군사행동은 말만 나왔고 결정은 없다. 세르비아 폭발의 러시아 배후설은 정보당국의 평가다. 망원경 돔은 돌았지만 관측은 2029년이다. 신제품 7건 중 국내 출시가 확인된 것은 없다. 14건을 2~3줄로 정리했고, 자세한 내용과 출처는 각 글에 있다. 지난주 정리는 [12월 3주 요약](/blog/world-weekly-2026-12-w3/)에서 볼 수 있다.
+이번 주 해외 소식은 '아직'을 붙여 읽어야 하는 것이 많았다. 미국 AI칩 법안은 의회를 통과했지만 서명이 남았다. 세르비아 폭발의 러시아 배후설은 정보당국의 평가다. 망원경 돔은 돌았지만 관측은 2029년이다. 신제품 7건 중 국내 출시가 확인된 것은 없다. 14건을 2~3줄로 정리했고, 자세한 내용과 출처는 각 글에 있다. 지난주 정리는 [12월 3주 요약](/blog/world-weekly-2026-12-w3/)에서 볼 수 있다.
 
 ## 해외 화제 7건
 
@@ -110,11 +119,11 @@ seo:
 
 → [미중 무역휴전 연장, 유지되는 것과 남은 변수](/blog/us-china-trade-truce-extended-july-2027/)
 
-### 6. 트럼프 '쿠바 군사행동 몇 주 안에 판단'
+### 6. 미국, 쿠바 공습
 
-트럼프 대통령이 12월 24일 쿠바 군사행동이 필요한지 몇 주에 걸쳐 알아보겠다고 말했다. 중국은 25일 무력 위협을 멈추라고 촉구했다. 26일에는 미 해군 함정이 쿠바 근처에서 목격됐다는 보도가 나왔다. 군사행동을 결정했다는 발표는 없다. 한국 외교부는 쿠바 전 지역에 특별여행주의보를 두고 있다.
+트럼프 대통령은 12월 24일 쿠바 군사행동이 필요한지 몇 주에 걸쳐 판단하겠다고 말했다. 나흘 뒤인 28일(현지시간) 미국이 아바나항의 군사시설과 해군 조선소를 타격했다. 쿠바는 미국과 외교 관계를 끊겠다고 발표했다. 한국 외교부는 쿠바 전역 여행경보를 3단계(출국권고)로 올렸다. 추가 공격 여부는 미확정이다.
 
-→ [트럼프 쿠바 발언, 발언·보도·결정 구분](/blog/trump-cuba-military-remarks-china-response-2026-12/)
+→ [쿠바 공습과 여행경보, 발언부터 타격까지](/blog/trump-cuba-military-remarks-china-response-2026-12/)
 
 ### 7. 세계 최대 망원경 ELT 돔, 전기로 첫 반 바퀴
 
@@ -157,10 +166,10 @@ seo:
 ## 다음 주 지켜볼 일정
 
 - **AI칩 수출통제 법안:** 대통령 결정 시한은 1월 1일이다. 서명 여부와 중국의 대응을 함께 보자.
-- **쿠바:** 트럼프 대통령이 말한 '몇 주'의 끝은 정해지지 않았다. 방문이나 경유 계획이 있다면 외교부 여행경보를 출발 직전에 다시 확인하자.
+- **쿠바:** 추가 공격과 쿠바의 대응, 영공 재개 여부를 지켜봐야 한다. 외교부가 출국을 권고한 만큼 방문이나 경유 계획은 취소하거나 미루자.
 
 세르비아 폭발의 공식 원인 발표일, 미국 호흡기 바이러스의 정점 시기, 겐나이 펜 배송 일정은 모두 미확정이다.
 
 이번 주에 저장해 둔 해외 뉴스가 있다면 제목에서 '통과', '평가', '예정' 가운데 어떤 말이 쓰였는지 오늘 한 번 확인해 보자. 신제품을 주문할 생각이라면 한국 배송 여부와 환불 조건부터 판매처에 묻자.
 
-<p style="font-size:0.8rem;color:#888;line-height:1.5;margin-top:2.5rem;">이 글은 2026년 12월 28일 기준으로 12월 21일~27일 블로그에 발행한 해외 글 14편을 요약했습니다. 각 항목의 사실과 출처는 개별 글에 정리돼 있습니다. 세르비아 사망자 20명, AI칩 법안 서명 의사, 쿠바 인근 미 해군 함정 보도는 이번에 새로 확인해 넣었고 출처 목록에 적었습니다. 확인하지 못한 내용은 '확인 필요', 발표되지 않은 내용은 '미확정'으로 표시했습니다. 건강 관련 항목은 일반 정보이며 의학적 조언이 아닙니다.</p>
+<p style="font-size:0.8rem;color:#888;line-height:1.5;margin-top:2.5rem;">이 글은 2026년 12월 29일 기준으로 12월 21일~27일 블로그에 발행한 해외 글 14편을 요약했습니다. 각 항목의 사실과 출처는 개별 글에 정리돼 있습니다. 세르비아 사망자 20명, AI칩 법안 서명 의사, 쿠바 공습과 여행경보 상향은 이번에 새로 확인해 넣었고 출처 목록에 적었습니다. 확인하지 못한 내용은 '확인 필요', 발표되지 않은 내용은 '미확정'으로 표시했습니다. 건강 관련 항목은 일반 정보이며 의학적 조언이 아닙니다.</p>
