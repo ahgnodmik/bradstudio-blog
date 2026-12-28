@@ -1,0 +1,87 @@
+제목: ThinkNode M8 출시 소식 정리 — 신호 없는 산에서 문자 보내는 53달러 LoRa 스마트워치, 한국 사용은 확인 필요
+
+통신사 신호가 없어도 문자를 보낸다는 시계 ThinkNode M8 소식을 봤다면, 누구에게 보낼 수 있는지부터 따져야 합니다.
+
+만든 곳은 전자부품과 개발용 기기를 파는 Elecrow입니다. 12월 10일 무렵 해외 IT 매체들이 잇따라 다뤘습니다. 12월 28일에는 디자인 매체 얀코디자인도 소개했습니다. 지금까지 나온 내용을 확인된 것과 비어 있는 것으로 갈라 정리했습니다.
+
+■ ThinkNode M8 핵심 요약
+- 종류: LoRa 무전 칩을 넣은 손목시계
+- 공식 매장 가격: 할인가 53.01달러, 정가 58.90달러
+- 화면: 1.54인치 전자종이, 터치 불가
+- 소프트웨어: 메시태스틱(Meshtastic)
+- 배터리: 900mAh, 사용 시간은 미공개
+- 한국 판매: 미확정
+- 한국에서 사용해도 되는지: 확인 필요
+
+■ 이번 소식의 핵심은 '시계 안의 무전기'
+보통 스마트워치는 휴대폰이나 통신사 망에 기대어 메시지를 받습니다.
+이 제품은 다릅니다. 셈테크의 SX1262라는 무전 칩을 직접 품었습니다.
+같은 방식의 기기가 전파 범위 안에 있으면 기지국 없이 글자를 주고받습니다.
+GPS가 있어 내 위치도 상대 기기에 알릴 수 있습니다.
+블루투스로 휴대폰 앱과 연결하면 설정과 글 입력이 쉬워집니다.
+
+■ 기사 제목만 보면 오해하기 쉬운 부분
+첫째, 일반 휴대폰 번호로 가는 문자가 아닙니다.
+받는 사람도 메시태스틱 기기를 갖고 있어야 합니다. 한 대만 사면 대화할 상대가 없습니다.
+
+둘째, 전화기가 아닙니다.
+음성 통화와 사진 전송은 되지 않습니다. 짧은 글과 위치 정보가 중심입니다.
+
+셋째, 구조 장비가 아닙니다.
+이 시계의 메시지는 119 상황실로 들어가지 않습니다. 인공위성으로 구조를 요청하는 기능도 아닙니다. 산에서 다쳤을 때 119 신고를 대신할 수 없습니다.
+
+■ 전자종이 스마트워치라서 좋은 점과 아쉬운 점
+전자종이는 전자책 단말기에 쓰는 화면입니다.
+햇빛이 강한 야외에서 글자를 읽기 좋습니다.
+화면 내용이 그대로면 전기를 거의 쓰지 않습니다.
+대신 화려한 색이나 부드러운 영상은 기대하기 어렵습니다.
+조작은 옆면의 다이얼과 버튼으로 합니다. 시계만으로 긴 글을 쓰기는 불편합니다.
+
+■ 아직 숫자가 없는 두 곳
+배터리 사용 시간이 첫 번째입니다.
+제조사는 하루 종일 쓰도록 만들었다고 설명합니다. 몇 시간인지는 밝히지 않았습니다.
+화면이 전기를 아껴도 무전과 GPS는 따로 전기를 씁니다. 며칠씩 간다는 이야기는 확인 필요입니다.
+
+방수 등급이 두 번째입니다.
+땀이나 비에는 견디지만 수영용은 아니라고 안내합니다. IP 등급은 공개하지 않았습니다.
+무게는 실리콘 줄을 포함해 80g, 본체 두께는 15.5mm로 안내돼 있습니다. 얇은 시계에 익숙하다면 두툼하게 느낄 수 있습니다.
+
+■ 한국 독자가 멈춰야 하는 지점
+현재 확인되는 모델은 미국용 915MHz와 유럽용 868MHz 두 가지입니다.
+국내에서 비슷한 소출력 기기에 열어 둔 대역은 917~923.5MHz입니다.
+두 모델의 표기 주파수는 모두 이 범위에 들지 않습니다.
+한국용 모델과 KC 인증 정보도 찾지 못했습니다.
+해외에서 팔린다는 사실이 국내에서 켜도 된다는 뜻은 아닙니다.
+
+■ 자주 나올 질문 3가지
+Q. 이미 살 수 있는 제품인가요?
+A. 네, 해외 공식 매장에 판매 페이지가 있습니다. 재고 안내는 매체와 시점에 따라 달랐습니다.
+
+Q. 휴대폰 없이도 쓸 수 있나요?
+A. 제조사는 시계 단독 통신이 된다고 설명합니다. 첫 설정과 긴 글은 앱이 편합니다.
+
+Q. 이런 시계는 처음인가요?
+A. 아닙니다. LILYGO의 T-Watch S3가 2023년에 이미 LoRa를 넣어 소개됐습니다. M8은 전자종이 화면을 고른 점이 다릅니다.
+
+■ 앞으로 지켜볼 소식
+- 한국 대역에 맞춘 모델이 나오는지
+- 국내 적합성평가를 받는지
+- 배터리 시간을 직접 잰 독립 리뷰가 나오는지
+세 가지 가운데 앞의 두 개가 풀려야 국내 구매를 검토할 수 있습니다.
+
+■ 오늘 할 일
+관심이 생겼다면 결제 대신 모델명과 '915MHz', '868MHz'를 메모해 두세요. 그 메모를 들고 국립전파연구원에 국내 사용 가능 여부를 물어보세요. 답을 받을 때까지는 장바구니에만 두는 편이 안전합니다.
+
+※ 12월 29일 기준 Elecrow 공식 자료와 해외 매체 보도, 국내 법령 자료를 검색 결과로 대조했습니다. 원문 전체를 열람하지 못했고 제품을 써 보지 않았습니다. 가격과 재고는 바뀔 수 있습니다. 법률 자문이 아닙니다.
+
+■ 출처·참고
+- Elecrow(ThinkNode M8 판매 페이지): https://www.elecrow.com/thinknode-m8-meshtastic-wearable-watch-with-1-54inch-e-ink-display-gps-900mah.html
+- Elecrow(ThinkNode M8 발표 글): https://www.elecrow.com/blog/meet-the-thinknode-m8-off-grid-meshtastic-communication-now-on-your-wrist.html
+- CNX Software(ThinkNode M8 사양 보도): https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/
+- Notebookcheck(ThinkNode M8 보도): https://www.notebookcheck.net/ThinkNode-M8-53-E-Ink-smartwatch-brings-Meshtastic-and-long-range-LoRa-to-your-wrist.1473850.0.html
+- The Gadgeteer(ThinkNode M8 소개): https://the-gadgeteer.com/2026/12/10/thinknode-m8-meshtastic-wearable-watch/
+- Yanko Design(ThinkNode M8 소개): https://www.yankodesign.com/2026/12/28/the-thinknode-m8-is-an-e-ink-smartwatch-with-its-own-off-grid-mesh-radio/
+- Circuit Digest(ThinkNode M8 보도): https://circuitdigest.com/news/elecrow-thinknode-m8-puts-meshtastic-off-grid-messaging-on-your-wrist-for-about-53
+- CNX Software(T-Watch S3 소개): https://www.cnx-software.com/2023/06/14/t-watch-s3-esp32-s3-smartwatch-supports-wifi-bluetooth-le-and-lora-connectivity/
+- 국가법령정보센터(신고하지 아니하고 개설할 수 있는 무선국용 무선설비의 기술기준): https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000056969&chrClsCd=010201&joNo=000700
+- 한국전자파학회논문지(국내 RFID/USN 대역 LoRa 분석): https://www.jkiees.org/archive/view_article?pid=jkiees-28-2-113

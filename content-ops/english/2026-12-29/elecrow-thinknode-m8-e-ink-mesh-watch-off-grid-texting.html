@@ -1,0 +1,111 @@
+<p>The Elecrow ThinkNode M8 is a $53 E-Ink watch that can send short texts without cell service, but only to people who carry a compatible radio. It won't reach an ordinary phone number, and it can't call for rescue. If you hike or camp with a group that is willing to buy in together, it's an interesting tool. Worn alone, it is mostly a chunky watch.</p>
+
+<p>We have not used the M8. This guide compares the maker's claims with press coverage and Meshtastic documentation, and points out what is still missing.</p>
+
+<h2>What is the ThinkNode M8?</h2>
+
+<p>It is a wristwatch with a LoRa radio inside. LoRa sends tiny amounts of data over long distances at low power. The M8 runs Meshtastic, free open-source software that turns that radio into a group texting network.</p>
+
+<table style="table-layout:fixed;width:100%;">
+<colgroup><col style="width:32%;"><col style="width:68%;"></colgroup>
+<thead><tr><th>Item</th><th>What we could confirm</th></tr></thead>
+<tbody>
+<tr><td>Price</td><td>$53.01 on sale at Elecrow; list price $58.90. Some resellers charge more</td></tr>
+<tr><td>Stock</td><td>Reports conflict, so check before you plan around it</td></tr>
+<tr><td>Screen</td><td>1.54-inch E-Ink, 200 × 200 pixels, with a light; no touch</td></tr>
+<tr><td>Controls</td><td>Rotating dial and buttons</td></tr>
+<tr><td>Radio</td><td>Semtech SX1262 LoRa, plus Bluetooth and GPS</td></tr>
+<tr><td>Size</td><td>80 g and 15.5 mm thick</td></tr>
+<tr><td>Battery</td><td>900 mAh; running time not published</td></tr>
+<tr><td>Water resistance</td><td>No IP rating published</td></tr>
+<tr><td>Versions</td><td>915 MHz (U.S.) and 868 MHz (Europe)</td></tr>
+</tbody>
+</table>
+
+<h2>How does off-grid mesh texting work?</h2>
+
+<p>Every Meshtastic radio is a "node." When you send a message, nearby nodes pick it up and repeat it, so it can travel farther than your own radio reaches. The default limit is three hops and the maximum is seven.</p>
+
+<p>Range depends on terrain far more than on the product. General Meshtastic guides describe roughly a kilometer on city streets and more than 10 km between high points with a clear view. Those are not M8 test results. A ridge or a few buildings can cut the distance sharply, and a wrist is a low place for an antenna.</p>
+
+<h2>What can the M8 do, and what can't it do?</h2>
+
+<table style="table-layout:fixed;width:100%;">
+<colgroup><col style="width:22%;"><col style="width:39%;"><col style="width:39%;"></colgroup>
+<thead><tr><th>Task</th><th>Can</th><th>Cannot</th></tr></thead>
+<tbody>
+<tr><td>Messages</td><td>Short texts between nodes</td><td>Voice calls, photos or video</td></tr>
+<tr><td>Contacts</td><td>People on the same mesh network</td><td>Regular phone numbers or chat apps</td></tr>
+<tr><td>Typing</td><td>Pick a preset message on the watch</td><td>Write long texts without a paired phone</td></tr>
+<tr><td>Location</td><td>Share GPS position with other nodes</td><td>Send it to rescuers automatically</td></tr>
+<tr><td>Delivery</td><td>Ask for a confirmation and retry</td><td>Guarantee that a message arrives</td></tr>
+</tbody>
+</table>
+
+<p>Privacy needs a setting change too. Meshtastic's default public channel uses a key that is publicly known, so treat it like talking in a crowded room. Create a private channel with its own key for your group before a trip.</p>
+
+<h2>Can you use it in an emergency?</h2>
+
+<p><b>Do not treat the M8 as a substitute for emergency services.</b> It does not connect to 911, 112 or 999, and it has no satellite link. The best it can do is alert a companion who happens to be in range.</p>
+
+<p>For remote trips, carry a charged phone and a power bank, and leave your route and return time with someone at home. If you will be beyond cell coverage, look at a satellite messenger or a personal locator beacon, which are built to reach rescuers.</p>
+
+<h2>How long does the battery last, and is it waterproof?</h2>
+
+<p>Nobody has published a firm answer to either question. Elecrow gives the battery's capacity and markets the watch for all-day wear, but we found no figure in hours or days. E-Ink uses power mainly when the image changes. The radio and GPS still draw power whatever the screen does, so a paper-like display is no proof of a week-long battery.</p>
+
+<p>On water, the maker describes resistance to sweat, rain and dust and says the watch is not for swimming or submersion. With no IP rating, there is no standard test result to compare. The listed operating range is 0 to 50°C (32 to 122°F), which matters if you had winter hikes in mind.</p>
+
+<p>Ask the seller two things in writing: how long it runs with GPS on, and what water test it passed.</p>
+
+<h2>Is the ThinkNode M8 legal in your country?</h2>
+
+<p>It depends on the frequency version and on local rules. LoRa radios use license-free bands, but those bands differ from place to place. The figures below come from Meshtastic's region settings and guides, not from legal advice.</p>
+
+<table style="table-layout:fixed;width:100%;">
+<colgroup><col style="width:28%;"><col style="width:30%;"><col style="width:42%;"></colgroup>
+<thead><tr><th>Place</th><th>Meshtastic band</th><th>What to know</th></tr></thead>
+<tbody>
+<tr><td>United States</td><td>902–928 MHz</td><td>The 915 MHz version is made for this market. FCC rules limit power to 1 watt, with antenna conditions</td></tr>
+<tr><td>UK and much of Europe</td><td>869.4–869.65 MHz</td><td>Choose the 868 MHz version. Airtime is capped at 10%, and power at 500 mW</td></tr>
+<tr><td>Australia, New Zealand</td><td>915–928 MHz</td><td>Narrower than the U.S. band; confirm local approval</td></tr>
+<tr><td>India</td><td>865–867 MHz</td><td>Neither version is labeled for this band; ask first</td></tr>
+<tr><td>South Korea</td><td>920–923 MHz</td><td>We found no Korean version or certification record</td></tr>
+</tbody>
+</table>
+
+<p>Changing the region in the app does not certify the hardware. A radio may also need local approval to be sold or used. Travelers should check the rules at their destination as well, and leave the radio off if the answer isn't clear.</p>
+
+<h2>What are the alternatives?</h2>
+
+<p>The M8 is not the first LoRa watch. LILYGO's T-Watch S3, introduced in 2023, uses the same SX1262 radio with a touchscreen. The newer T-Watch Ultra has a 2.01-inch AMOLED screen, a 1,100 mAh battery and a stated IP65 rating. If water resistance is high on your list, a published rating gives you more to go on.</p>
+
+<p>A small non-watch Meshtastic node clipped high on a backpack may also suit you better, since its antenna sits higher than your wrist.</p>
+
+<h2>Should you buy one?</h2>
+
+<ul>
+<li><b>Worth a look:</b> hiking or camping groups, and existing Meshtastic users who want a wearable node.</li>
+<li><b>Skip it:</b> solo users, swimmers, or anyone looking for a rescue device or a full smartwatch.</li>
+</ul>
+
+<p>Before ordering, get one other person to commit, and agree on the software. The M8 is also supported by MeshCore, a separate system, and the two don't talk to each other. Then match the frequency version to your country, and test it on a walk near home, with your phones as backup, before you take it anywhere remote.</p>
+
+<p>Checked on December 29, 2026 (Korea time) using search summaries of the sources below. Prices, stock and radio rules can change.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.elecrow.com/thinknode-m8-meshtastic-wearable-watch-with-1-54inch-e-ink-display-gps-900mah.html" target="_blank" rel="noopener">Elecrow — M8 Meshtastic Smartwatch</a></li>
+<li><a href="https://www.cnx-software.com/2026/12/10/elecrow-thinknode-m8-an-nrf52840-lora-meshtastic-smartwatch-with-a-1-54-inch-e-ink-display-and-gps/" target="_blank" rel="noopener">CNX Software — Elecrow ThinkNode M8</a></li>
+<li><a href="https://the-gadgeteer.com/2026/12/10/thinknode-m8-meshtastic-wearable-watch/" target="_blank" rel="noopener">The Gadgeteer — This E-Ink Watch Sends Texts With No Cell Signal at All</a></li>
+<li><a href="https://www.yankodesign.com/2026/12/28/the-thinknode-m8-is-an-e-ink-smartwatch-with-its-own-off-grid-mesh-radio/" target="_blank" rel="noopener">Yanko Design — The ThinkNode M8 Is an E-ink Smartwatch With Its Own Off-Grid Mesh Radio</a></li>
+<li><a href="https://ameridroid.com/blogs/ameriblogs/elecrow-thinknode-m8-a-900mah-meshtastic-lora-smartwatch-for-off-grid-messaging" target="_blank" rel="noopener">ameriDroid — Elecrow ThinkNode M8: A 900mAh Meshtastic LoRa Smartwatch for Off-Grid Messaging</a></li>
+<li><a href="https://meshtastic.org/docs/configuration/radio/lora/" target="_blank" rel="noopener">Meshtastic — LoRa Configuration</a></li>
+<li><a href="https://openelab.io/blogs/getting-started/meshtastic-guide-meshtastic-lora-configuration-1" target="_blank" rel="noopener">OpenELAB — Meshtastic Guide: LoRa Configuration</a></li>
+<li><a href="https://meshcola.com/2024/11/13/understanding-fcc-power-limits-for-meshtastic-devices-a-deep-dive-into-section-15-247b3/" target="_blank" rel="noopener">Meshcola — Understanding FCC Power Limits for Meshtastic Devices</a></li>
+<li><a href="https://hhssuk.co.uk/blog/meshtastic-uk-guide.html" target="_blank" rel="noopener">HHSS UK — Meshtastic in the UK: Is It Legal, How Far, What It Costs</a></li>
+<li><a href="https://lorameshatlas.com/guides/meshtastic-range/" target="_blank" rel="noopener">LoRa Mesh Atlas — Meshtastic Range: How Far Can It Reach and Why</a></li>
+<li><a href="https://hexaspot.com/blogs/news/meshtastic-security-explained-whats-actually-private-on-your-mesh" target="_blank" rel="noopener">Hexaspot — Meshtastic Security: What's Actually Private?</a></li>
+<li><a href="https://blog.meshcore.io/2026/10/15/release-1-18-0" target="_blank" rel="noopener">MeshCore Blog — Release v1.18.0</a></li>
+<li><a href="https://www.cnx-software.com/2026/04/20/lilygo-t-watch-ultra-an-ip65-rated-esp32-s3-smartwatch-with-2-01-inch-amoled-lora-and-gnss/" target="_blank" rel="noopener">CNX Software — LILYGO T-Watch Ultra</a></li>
+</ul>

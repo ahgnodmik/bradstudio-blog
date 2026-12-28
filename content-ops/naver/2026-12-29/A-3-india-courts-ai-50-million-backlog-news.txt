@@ -1,0 +1,82 @@
+제목: 인도 법원 AI 도입 정리 — 밀린 사건 5,000만 건 넘었다, 맡긴 일과 금지한 일
+
+"인도에서 AI가 재판을 한다"는 소식을 보고 정말 AI 판사가 나온 것인지 궁금한 분이 많습니다.
+
+답부터 말하면 아닙니다. 인도 법원 AI는 받아쓰기, 번역, 서류 점검 같은 보조 업무에 쓰입니다. 판결은 사람 판사가 합니다. 밀린 사건이 5,000만 건을 넘자 사무 시간을 줄이려고 도입을 늘리는 중입니다. 12월 말까지 확인된 숫자와 규칙을 정리했습니다.
+
+■ 인도 법원 적체, 정확히 몇 건인가
+영어 기사에 나온 숫자는 50 million, 우리말로 5,000만 건입니다.
+단위를 잘못 옮기면 50만 건이나 500만 건으로 착각하기 쉽습니다.
+인도 정부가 7월 상원에 낸 답변은 더 자세합니다.
+- 전체: 약 5,640만 건
+- 대법원: 9만 6,024건
+- 지방·하급 법원: 약 4,985만 건
+인도 매체는 이를 5.64크로르(crore)로 적습니다. 1크로르는 1,000만입니다.
+사건 대부분이 1심을 맡는 하급 법원에 몰려 있습니다.
+12월 답변에서는 고등법원 사건이 약 657만 5,000건으로 나왔습니다.
+12월 22일 기준 고등법원 판사는 807명입니다. 정원 1,122명의 28%가 비어 있습니다.
+
+■ 지금 쓰는 AI 도구 4가지
+실제로 쓰는 것과 시험 중인 것을 나눠 봐야 합니다.
+- 판결문 번역(SUVAS): 대법원 영어 판결을 힌디어 등 인도 언어로 옮깁니다. 12월 의회 답변 보도에는 지역 언어 번역이 4만 2,000여 건으로 나옵니다.
+- 증언 받아쓰기(Adalat AI): 증인의 말을 글로 바꿉니다. 회사 측은 12개 주, 약 6,500개 법정에서 쓴다고 말합니다.
+- 서류 흠결 점검: 접수 서류에서 빠진 부분을 찾습니다. 대법원은 인도공과대 마드라스와 시제품을 시험해 왔습니다.
+- 자료 조사(SUPACE, LegRAA): 판례를 찾고 사건 내용을 정리합니다. 정부 자료는 SUPACE를 실험 단계, LegRAA를 시범 단계로 설명했습니다.
+6,500개는 회사가 밝힌 숫자입니다. 다른 보도에는 6,000개 이상으로도 나옵니다.
+
+■ 증언 받아쓰기는 의무가 된 곳도 있다
+케랄라주 고등법원은 2025년 11월 1일부터 지방 법원에 새 방식을 적용했습니다.
+증인의 진술을 Adalat AI로 기록하는 것을 원칙으로 삼았습니다.
+재판이 늦어지는 일을 줄이고 기록 방식을 현대화하려는 취지입니다.
+기술 문제가 생기면 승인된 다른 도구를 쓸 수 있습니다.
+
+■ AI에 금지한 일은 무엇인가
+케랄라주 고등법원은 2025년 7월 19일 지방 법원용 AI 정책을 냈습니다.
+판단과 법적 추론에 AI를 쓰지 못하게 했습니다.
+AI가 만든 번역과 판례는 사람이 확인해야 합니다. 사용 기록도 남겨야 합니다.
+인도 대법원도 2026년 6월 3일 전국 법원에 적용할 규칙 초안을 공개했습니다.
+초안이 막은 일은 다음과 같습니다.
+- 사건의 결론을 내리는 일
+- 보석을 정하거나 형을 선고하는 일
+- 증인의 말이 믿을 만한지 평가하는 일
+- 도주나 재범 위험을 점수로 매기는 일
+의견은 7월 15일까지 받은 것으로 전해집니다.
+확정됐다는 발표는 찾지 못했습니다. 지금은 '초안'으로 보는 것이 맞습니다.
+
+■ 가짜 판례가 판결에 들어간 사고
+부작용은 이미 나왔습니다.
+2월 27일 인도 대법원은 한 1심 법원이 존재하지 않는 판결을 근거로 든 일을 문제 삼았습니다.
+단순한 판단 실수가 아니라 비위에 해당한다고 지적했습니다.
+7월 2일에는 가짜 판례에 기댄 기업 도산 사건의 결정을 취소했습니다.
+대법원은 확인하지 않은 AI 판례에 '무관용'으로 대응해야 한다고 밝혔습니다.
+
+■ 한국 법원은 어디까지 왔나
+법원행정처는 2월 13일 '재판지원 AI 시스템' 시범 운영을 알렸습니다.
+판사와 직원이 질문하면 관련 판례와 법령을 찾아 정리해 줍니다.
+답이 틀릴 수 있고, 최종 판단과 책임은 이용자에게 있다고 안내했습니다.
+2월 24일에는 '법관을 위한 AI 가이드북' 발간도 발표했습니다.
+한국에서도 AI는 판결을 대신하지 않습니다.
+
+■ 한눈에 보는 핵심
+- 밀린 사건: 7월 기준 약 5,640만 건
+- AI가 하는 일: 번역, 받아쓰기, 서류 점검, 자료 찾기
+- AI가 못 하는 일: 판결, 보석, 양형, 증인 평가(대법원 초안 기준)
+- 남은 문제: 판사 부족, 전산화되지 않은 기록, 가짜 판례
+- 대법원 규칙: 초안 단계, 시행일 미정
+
+'AI가 재판한다'는 제목을 보면 판결인지 보조 업무인지부터 확인하세요. 숫자는 million과 만 단위를 한 번 바꿔 계산해 보면 실수를 줄일 수 있습니다.
+
+이 글은 12월 29일 기준으로 검색되는 인도 정부 자료와 현지 보도를 대조해 썼습니다. BBC 원문은 직접 열람하지 못해 이를 인용한 보도와 정부 수치로 확인했습니다.
+
+■ 출처·참고
+- BBC(인도 법원의 AI 활용 관련 보도): https://www.bbc.co.uk/news/articles/cj93rx4wy4dro
+- Telangana Today(7월 상원 답변, 5.64크로르 보도): https://telanganatoday.com/more-than-5-64-crore-cases-pending-across-indian-courts-rs
+- Free Press Journal(대법원 미제 사건 보도): https://www.freepressjournal.in/india/over-96000-cases-pending-in-supreme-court-26-await-disposal-for-more-than-30-years-law-minister-arjun-meghwal
+- INVC(12월 고등법원 미제 사건 보도): https://www.internationalnewsandviews.com/pending-cases-in-25-high-courts-rise-to-65-75-lakh-law-minister-2137e8cc86caa60bf7e1/
+- 인도 정부 PIB(법률 분야 AI 활용): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2202159&reg=3&lang=1
+- Morung Express(대법원 판결 번역 건수 보도): https://morungexpress.com/over-42500-supreme-court-judgments-translated-into-regional-languages-using-ai
+- LiveLaw(케랄라주 증언 AI 기록 의무화): https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-ai-based-deposition-recording-mandatory-305644
+- Deccan Chronicle(케랄라주 AI 지침 보도): https://www.deccanchronicle.com/amp/southern-states/kerala/kerala-hc-issues-guidelines-to-district-judiciary-on-ai-usage-1892598
+- 인도 대법원(AI 규칙 초안 공고): https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/06/2026060342.pdf
+- LiveLaw(7월 2일 결정 취소 보도): https://www.livelaw.in/supreme-court/supreme-court-sets-aside-nclt-judgment-for-using-ai-hallucinated-citations-asks-bci-to-examine-issue-539616
+- 머니투데이(대법원 재판지원 AI 시범 개통): https://www.mt.co.kr/society/2026/02/13/2026021311290610565
