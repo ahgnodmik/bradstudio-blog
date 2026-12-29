@@ -1,0 +1,92 @@
+제목: 미국 10년물 국채금리 5% 다시 넘었다 — 12월 FOMC 의사록 앞두고 확인된 숫자 정리
+
+미국 10년물 국채금리 5% 기사를 보고 처음 있는 일인지, 오늘 숫자는 정확히 몇인지 헷갈렸다면 날짜순으로 보면 됩니다.
+
+처음은 아닙니다. 올해 9월에 먼저 5%를 넘었습니다. 12월 초에 5% 아래로 내려갔다가 21일에 되돌아왔습니다. 12월 30일 오전까지 확인된 내용만 모았습니다.
+
+■ 핵심 숫자 먼저
+- 12월 28일 10년물 마감: 약 5.04%
+- 12월 29일 10년물: 장중 5.1% 돌파, 마감 무렵 시세 5.06% 안팎
+- 12월 29일 재무부 공식 수치: 확인 필요
+- 30년물: 28일 약 5.43~5.44%
+- 미국 기준금리: 연 4.00~4.25%
+- 12월 FOMC 의사록: 한국시간 12월 31일 새벽 4시 공개 예정, 내용은 미확정
+
+29일 숫자가 기사마다 다른 데는 이유가 있습니다.
+5.1%는 거래 도중에 찍힌 값입니다. 5.06%는 장이 끝날 무렵의 값입니다.
+어느 쪽도 틀린 숫자는 아닙니다. 잰 시각이 다릅니다.
+
+■ 9월부터 12월까지, 5%를 오간 기록
+- 9월 중순: 5% 돌파. 2007년 이후 가장 높은 수준
+- 10월: 5.31%까지 상승
+- 12월 9일: 4.92%. 연준이 기준금리를 올린 날
+- 12월 21일: 5.02%로 복귀
+- 12월 24일: 5.04%
+- 12월 28일: 약 5.04%
+지금 수준은 10월 고점보다 낮습니다.
+'5% 재돌파'는 맞는 표현이고, '사상 첫 5%'는 틀린 표현입니다.
+
+■ 미국 국채금리 상승 이유로 꼽힌 네 가지
+1. 물가입니다. 11월 개인소비지출(PCE) 물가는 1년 전보다 3.8% 올랐습니다. 연준 목표는 2%입니다.
+2. 연준의 태도입니다. 9월과 12월에 금리를 올렸고, 내년 추가 인상 가능성도 내비쳤습니다. 실제로 더 올릴지는 미확정입니다.
+3. 국채 입찰입니다. 이번 주 새 국채를 사겠다는 주문이 직전 입찰보다 줄었습니다.
+4. 물량입니다. 내년 초에도 국채 발행이 많을 것이라는 부담이 언급됐습니다.
+네 가지 중 무엇이 얼마나 영향을 줬는지 나눠 계산한 자료는 확인하지 못했습니다.
+
+■ 이번 주 국채 입찰 성적
+- 5년물 700억 달러(28일): 낙찰 금리 4.888%, 응찰률 2.26배. 직전은 2.365배
+- 7년물 440억 달러(29일): 낙찰 금리 4.985%, 응찰률 2.30배. 직전은 2.43배
+응찰률은 파는 물량의 몇 배만큼 주문이 들어왔는지를 나타냅니다.
+7년물 응찰률은 2021년 이후 가장 낮았다고 보도됐습니다.
+주문이 모자라 팔지 못했다는 뜻은 아닙니다. 물량보다 두 배 넘는 주문이 들어왔습니다. 직전보다 약했다는 의미입니다.
+
+■ 기준금리와 10년물은 다른 금리
+기준금리는 연준이 회의에서 정합니다. 아주 짧은 기간의 돈값입니다.
+10년물 금리는 시장에서 국채가 거래되며 정해집니다.
+그래서 회의가 없는 날에도 움직입니다. 12월 28일과 29일에도 연준의 금리 결정은 없었습니다.
+
+■ 같은 날 한국 시장은
+12월 29일 국고채 금리도 올랐습니다.
+- 3년물: 3.511%, 0.041%p 상승
+- 10년물: 3.688%, 0.061%p 상승
+국내 보도는 코스피 반등과 외국인의 국채선물 매도를 배경으로 들었습니다. 미국 금리만의 영향으로 보기는 어렵습니다.
+원·달러 환율은 오후 3시 30분 기준 1,330.3원이었습니다. 전날보다 5.5원 내렸습니다.
+미국 금리가 오른 날 원화가 약해진다는 공식은 이날 맞지 않았습니다. 월말 수출업체의 달러 매도가 이유로 꼽혔습니다.
+국내 대출금리도 같은 날 같은 폭으로 바뀌지 않습니다. 고정형 주택담보대출은 은행채 5년물, 변동형은 코픽스를 주로 따릅니다. 내 대출이 어느 쪽인지는 약정서에 적혀 있습니다.
+
+■ 12월 FOMC 의사록에서 볼 곳
+의사록은 12월 8~9일 회의에서 오간 말을 정리한 문서입니다. 새 금리를 정하는 발표가 아닙니다.
+회의 뒤에 나온 11월 PCE 물가와 이번 주 입찰 결과는 논의에 담겨 있지 않습니다.
+기사를 읽을 때는 물가를 어떻게 봤는지, 추가 인상에 몇 명쯤 동의했는지, 장기금리를 언급했는지 세 가지를 찾으면 됩니다.
+
+내일 아침에는 의사록 기사와 10년물 숫자를 함께 여세요. 숫자 옆에 '장중'인지 '마감'인지부터 적어 두면 제목에 덜 흔들립니다.
+
+※ 투자 권유가 아닙니다.
+
+이 글은 12월 30일(한국시간) 오전 기준으로 국내외 보도를 검색 결과로 대조해 썼습니다. 재무부 통계 화면은 직접 열지 못해 29일 공식 수치를 확인 필요로 남겼습니다.
+
+■ 출처·참고
+- CNBC(12월 21일 10년물 5% 복귀 보도): https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html
+- CNBC(9월 2007년 이후 최고 보도): https://www.cnbc.com/2026/09/15/10-year-treasury-yield-rises-to-highest-since-2007.html
+- Quartz(12월 5% 재돌파 보도): https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5
+- Crowdfunded Wealth(10년물 금리 기록): https://www.crowdfundedwealth.com/articles/10-year-treasury-yield-history-annual-monthly-1962-2026
+- Macrotrends(10년물 장기 추이): https://www.macrotrends.net/2016/10-year-treasury-bond-rate-yield-chart
+- 네이트 뉴스(12월 28일 미국 국채금리): https://news.nate.com/view/20261229n02231
+- 뉴스핌(10년물 5.1% 돌파 보도): https://www.newspim.com/news/view/20261229001212
+- 뉴스1(의사록 앞둔 국채금리 보도): https://www.news1.kr/world/international-economy/6402377
+- Kiplinger(12월 29일 미국 시장): https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today
+- StockTitan(12월 29일 미국 시장): https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026
+- 뉴스핌(입찰 부진과 금리 보도): https://www.newspim.com/news/view/20261229000027
+- TokenPost(5년물 입찰): https://www.tokenpost.com/news/investing/83162
+- Seeking Alpha(7년물 입찰): https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction
+- TokenPost(7년물 입찰): https://www.tokenpost.com/news/investing/83718
+- 스톡애널리시스(11월 PCE 물가): https://stockanalysis.com/news/us-pce-inflation-november-2026/
+- NBC뉴스(12월 연준 인상 보도): https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-rcna613372
+- 네이트 뉴스(12월 29일 국고채 금리): https://m.news.nate.com/view/20261229n26177
+- 산경투데이(국고채 금리 상승 보도): https://www.sankyungtoday.com/news/articleView.html?idxno=65130
+- 아시아경제(12월 29일 환율): https://view.asiae.co.kr/article/2026122915471981640
+- 재경일보(월말 달러 매도와 환율 마감 보도): https://news.jkn.co.kr/post/1207624
+- 아시아경제(11월 주담대 금리와 은행채 보도): https://view.asiae.co.kr/article/2026122909475318898
+- 디지털투데이(11월 코픽스 보도): https://www.digitaltoday.co.kr/news/articleView.html?idxno=722698
+- Admiral Markets(12월 의사록 미리보기): https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-preview-30-december-2026
+- Finance Calendar(12월 의사록 공개 시각): https://www.financecalendar.com/event/fomc-minutes-december-2026/
