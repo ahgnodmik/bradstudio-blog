@@ -837,5 +837,17 @@
   "abroad-now/delivered/2026-12-26-trinidad-tobago-diplomats-cuba.json": {
     "skipped": "12/28 미국의 쿠바 공습으로 상황이 바뀜. bs-20261226-001에 반영",
     "date": "2026-12-29"
+  },
+  "abroad-now/delivered/2026-12-29-us-treasury-yields-above-5-percent.json": {
+    "contentId": "bs-20261230-001",
+    "date": "2026-12-30"
+  },
+  "why-only-now/delivered/248-this-dual-plate-steam-iron-makes-ironing.json": {
+    "contentId": "bs-20261230-002",
+    "date": "2026-12-30"
+  },
+  "abroad-now/delivered/2026-12-29-trump-cuba-strikes-monroe-doctrine.json": {
+    "skipped": "쿠바 공습은 bs-20261226-001과 12/29 티스토리에서 다룸",
+    "date": "2026-12-30"
   }
 }
