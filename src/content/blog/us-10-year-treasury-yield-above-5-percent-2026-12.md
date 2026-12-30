@@ -36,6 +36,12 @@ internalLinks:
   - "bs-20260919-001"
 
 sources:
+  - title: 'Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show — CNBC'
+    url: 'https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html'
+    accessedAt: 2026-12-31
+  - title: '美 연준 의사록 "거의 모든 위원, 추가 금리 인상 적절" — 뉴스핌'
+    url: 'https://www.newspim.com/news/view/20261231000021'
+    accessedAt: 2026-12-31
   - title: '10-year Treasury yield retakes 5%. Why it''s rising before the holidays — CNBC'
     url: "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
     accessedAt: 2026-12-30
@@ -168,7 +174,7 @@ faq:
   - question: "국채금리가 오르면 왜 채권 가격이 떨어지나요?"
     answer: "이미 나온 채권의 이자는 고정돼 있기 때문입니다. 새 채권이 이자를 더 많이 주면 기존 채권은 값을 깎아야 팔립니다. 만기가 길수록 가격이 더 크게 움직이는 편입니다."
   - question: "12월 FOMC 의사록은 한국시간으로 언제 나오나요?"
-    answer: "12월 31일 새벽 4시 공개 예정입니다. 미국 동부시간으로는 12월 30일 오후 2시입니다. 12월 8~9일 회의의 논의를 담은 기록이며 새 금리 결정은 아닙니다."
+    answer: "12월 31일 새벽 4시에 공개됐습니다. 미국 동부시간으로는 12월 30일 오후 2시입니다. 12월 8~9일 회의의 논의를 담은 기록이며 새 금리 결정은 아닙니다."
   - question: "미국 국채금리가 오르면 내 주담대 금리도 바로 오르나요?"
     answer: "바로 오르지는 않습니다. 고정형은 은행채 5년물, 변동형은 코픽스 같은 국내 지표를 주로 따릅니다. 기존 변동금리 대출은 금리 재산정일이 와야 바뀝니다."
 
@@ -195,7 +201,7 @@ seo:
     <tr><td>미국 기준금리</td><td>4.00~4.25%(12월 9일 인상)</td></tr>
     <tr><td>한국 국고채</td><td>12월 29일 3년물 3.511%, 10년물 3.688%</td></tr>
     <tr><td>원·달러 환율</td><td>12월 29일 오후 3시 30분 1,330.3원, 5.5원 하락</td></tr>
-    <tr><td>의사록 공개</td><td>한국시간 12월 31일 새벽 4시 예정. 내용은 미확정</td></tr>
+    <tr><td>의사록 공개</td><td>한국시간 12월 31일 새벽 4시 공개. 거의 모든 참석자가 추가 인상이 적절할 것으로 판단</td></tr>
   </tbody>
 </table>
 
@@ -294,7 +300,7 @@ seo:
 
 ## 의사록에서 볼 것
 
-의사록은 12월 8~9일 회의에서 오간 논의를 적은 기록이다. 새 금리를 발표하는 문서가 아니다. 공개 전이라 내용은 미확정이다. 읽을 때는 세 대목을 찾으면 된다.
+의사록은 12월 8~9일 회의에서 오간 논의를 적은 기록이다. 새 금리를 발표하는 문서가 아니다. 12월 31일 새벽 공개된 내용을 전한 보도(CNBC·뉴스핌 등)에 따르면 거의 모든 참석자가 추가 인상이 적절할 것 같다고 봤다. 두어 명은 0.5%포인트 인상에도 일리가 있다고 했다. 인상 시점은 정하지 않았다. 원문을 읽을 때는 세 대목을 찾으면 된다.
 
 1. 물가가 높은 이유를 일시적 요인으로 봤는지, 오래갈 문제로 봤는지
 2. 추가 인상에 찬성한 의견을 어떤 수량 표현으로 적었는지("일부", "다수" 등)
