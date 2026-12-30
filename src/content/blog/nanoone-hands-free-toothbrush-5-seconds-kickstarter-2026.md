@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/29/nanoone-hands-free-toothbrush-aims-to-clean-your-teeth-in-just-5-seconds/'
 
-status: draft
+status: published
 
 category: world
 tags:
