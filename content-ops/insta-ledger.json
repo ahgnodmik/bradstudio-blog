@@ -849,5 +849,21 @@
   "abroad-now/delivered/2026-12-29-trump-cuba-strikes-monroe-doctrine.json": {
     "skipped": "쿠바 공습은 bs-20261226-001과 12/29 티스토리에서 다룸",
     "date": "2026-12-30"
+  },
+  "abroad-now/delivered/2026-12-30-ubiquiti-unifi-os-critical-flaw.json": {
+    "contentId": "bs-20261231-001",
+    "date": "2026-12-31"
+  },
+  "why-only-now/delivered/250-nanoone-hands-free-toothbrush-aims-to-cl.json": {
+    "contentId": "bs-20261231-002",
+    "date": "2026-12-31"
+  },
+  "abroad-now/delivered/2026-12-30-us-cuba-strike-un-emergency-meeting.json": {
+    "skipped": "민감 주제 제외 기준(전쟁·분쟁)",
+    "date": "2026-12-31"
+  },
+  "abroad-now/delivered/2026-12-28-india-courts-ai-50-million-cases.json": {
+    "skipped": "12/29 네이버·영어에서 다룸",
+    "date": "2026-12-31"
   }
 }
