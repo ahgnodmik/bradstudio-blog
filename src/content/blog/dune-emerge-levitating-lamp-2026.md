@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/30/dune-emerge-review-this-levitating-lamp-brings-sci-fi-to-life/'
 
-status: draft
+status: published
 
 category: world
 tags:
