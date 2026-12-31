@@ -865,5 +865,21 @@
   "abroad-now/delivered/2026-12-28-india-courts-ai-50-million-cases.json": {
     "skipped": "12/29 네이버·영어에서 다룸",
     "date": "2026-12-31"
+  },
+  "abroad-now/pending/2026-12-30-iss-cooling-system-repair-spacewalk.json": {
+    "contentId": "bs-20270101-001",
+    "date": "2027-01-01"
+  },
+  "why-only-now/delivered/252-dune-emerge-review-this-levitating-lamp-.json": {
+    "contentId": "bs-20270101-002",
+    "date": "2027-01-01"
+  },
+  "abroad-now/delivered/2026-12-31-rose-parade-postponed-storm.json": {
+    "skipped": "폭풍 재난 관련, 독자 실용성 낮음",
+    "date": "2027-01-01"
+  },
+  "abroad-now/delivered/2026-12-31-trump-bans-chinese-cars-until-2042.json": {
+    "skipped": "민감 주제 제외 기준(정치인·정쟁)",
+    "date": "2027-01-01"
   }
 }
