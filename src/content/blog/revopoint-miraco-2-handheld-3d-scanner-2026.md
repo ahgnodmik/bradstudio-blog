@@ -9,7 +9,7 @@ thumbnail:
   creditName: 'Yanko Design'
   creditUrl: 'https://www.yankodesign.com/2026/12/26/this-handheld-3d-scanner-could-replace-several-specialized-scanners/'
 
-status: draft
+status: published
 instagramPermalink: 'https://www.instagram.com/reel/Dhdbi3lxcD_/'
 
 category: world
