@@ -881,5 +881,29 @@
   "abroad-now/delivered/2026-12-31-trump-bans-chinese-cars-until-2042.json": {
     "skipped": "민감 주제 제외 기준(정치인·정쟁)",
     "date": "2027-01-01"
+  },
+  "abroad-now/pending/2027-01-01-uk-smoke-free-generation-law.json": {
+    "contentId": "bs-20270102-001",
+    "date": "2027-01-02"
+  },
+  "why-only-now/delivered/245-this-handheld-3d-scanner-could-replace-s.json": {
+    "contentId": "bs-20270102-002",
+    "date": "2027-01-02"
+  },
+  "abroad-now/delivered/2027-01-01-us-strikes-cuba-havana-2027.json": {
+    "skipped": "민감 기준(전쟁·분쟁)",
+    "date": "2027-01-02"
+  },
+  "abroad-now/pending/2027-01-01-ukraine-russia-new-year-ceasefire-violations.json": {
+    "skipped": "민감 기준(전쟁·분쟁)",
+    "date": "2027-01-02"
+  },
+  "abroad-now/pending/2027-01-01-kashmir-avalanche-village-buried.json": {
+    "skipped": "민감 기준(재난 사망)",
+    "date": "2027-01-02"
+  },
+  "abroad-now/pending/2027-01-01-california-newyear-storm-tornado-floods.json": {
+    "skipped": "민감 기준(재난)",
+    "date": "2027-01-02"
   }
 }
